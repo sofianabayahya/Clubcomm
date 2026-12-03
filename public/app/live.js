@@ -94,7 +94,8 @@
         const inArch = (d) => (d.archief || []).includes(L.pid); const archief = inArch(b.r.data) === inArch(b.oud) ? null : inArch(b.r.data);
         if (!gelezen && !antw.length && archief === null) { if (b.r.data.van !== L.pid) L.geweigerd.set(b.k, b.j); else L.snap.set(b.k, b.j); continue; }
         const { error } = await sb.rpc('bericht_bij', { p_id: b.r.id, p_gelezen: gelezen, p_antw: antw, p_archief: archief });
-        if (!error) L.snap.set(b.k, b.j); else offline = true;
+        // Besluit NNN: geweigerd is geen verbindingsfout; niet elke 15 seconden opnieuw proberen en geen "Geen verbinding"
+        if (!error) L.snap.set(b.k, b.j); else if (RECHTEN.test(error.message + ' ' + error.code)) { L.geweigerd.set(b.k, b.j); console.warn('Bericht niet bijgewerkt', b.k, error.message); } else offline = true;
       }
       const perSoort = {}; weg.forEach((k) => { const [s, ...id] = k.split('|'); (perSoort[s] || (perSoort[s] = [])).push(id.join('|')); });
       for (const [soort, ids] of Object.entries(perSoort)) {
