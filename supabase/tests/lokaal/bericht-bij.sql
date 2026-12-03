@@ -1,4 +1,4 @@
--- ClubComm — Besluit NNN: ontvangers kunnen een bericht lezen, beantwoorden en archiveren (via public.bericht_bij),
+-- ClubComm — Besluit 186: ontvangers kunnen een bericht lezen, beantwoorden en archiveren (via public.bericht_bij),
 -- maar niet de tekst, ontvangers of andermans gelezen/archief wijzigen. Gevonden 03-12: vóór migratie 036 weigerde de
 -- database alle vier de handelingen van een ouder. Alleen lokaal (rechtentest-lokaal.sh); alles wordt teruggedraaid.
 begin;

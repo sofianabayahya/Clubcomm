@@ -1,4 +1,4 @@
--- ClubComm — Besluit NNN: ouders (en iedereen die een bericht ontvangt) kunnen weer lezen, antwoorden en archiveren.
+-- ClubComm — Besluit 186: ouders (en iedereen die een bericht ontvangt) kunnen weer lezen, antwoorden en archiveren.
 -- Gevonden 03-12-2026: de bewaker (priv.cc_bewaak) liet bij een bericht van een ander alleen 'gelezen' en 'antw' wijzigen.
 -- public.bericht_bij (Besluit 57 en 82) schrijft daarbij ook 'gelezenOp' en 'archief'. Daardoor weigerde de database elke
 -- poging van een ontvanger die geen beheerder is: gelezen, antwoord en archief kwamen nooit aan, en de app meldde steeds
@@ -31,7 +31,7 @@ begin
   elsif new.soort = 'acts' and tg_op = 'INSERT' and not (new.team_id = any(priv.cc_staf_teams()))
         and not exists (select 1 from public.rij r where r.club_id = new.club_id and r.soort = 'acts' and r.id = new.id) then
     raise exception 'Alleen staf kan activiteiten toevoegen';
-  -- Besluit NNN: gelezen, antwoord en archief gaan via public.bericht_bij (die alleen je eigen id toevoegt of weghaalt).
+  -- Besluit 186: gelezen, antwoord en archief gaan via public.bericht_bij (die alleen je eigen id toevoegt of weghaalt).
   -- Die functie zet cc.bericht_bij op het id van dit bericht, alleen voor deze transactie; dan geen extra controle hier.
   elsif new.soort = 'msgs' and tg_op = 'UPDATE' and old.data->>'van' is distinct from ik and not priv.cc_admin()
         and coalesce(current_setting('cc.bericht_bij', true), '') is distinct from new.id then
@@ -54,7 +54,7 @@ create or replace function public.bericht_bij(p_id text, p_gelezen boolean, p_an
 returns void language plpgsql security definer set search_path = public as $$
 declare ik text := priv.cc_ik(); c text := priv.cc_club(); nieuw jsonb;
 begin
-  -- Besluit NNN: laat de bewaker weten dat deze wijziging via deze functie loopt (alleen dit bericht, alleen deze transactie)
+  -- Besluit 186: laat de bewaker weten dat deze wijziging via deze functie loopt (alleen dit bericht, alleen deze transactie)
   perform set_config('cc.bericht_bij', p_id, true);
   select coalesce(jsonb_agg(a), '[]'::jsonb) into nieuw from jsonb_array_elements(coalesce(p_antw, '[]'::jsonb)) a
     where a->>'van' = ik and not exists (select 1 from public.rij r where r.club_id = c and r.soort = 'msgs' and r.id = p_id and coalesce(r.data->'antw', '[]') @> jsonb_build_array(a));

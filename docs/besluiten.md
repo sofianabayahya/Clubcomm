@@ -3,7 +3,7 @@
 Hier leggen we vast wat we samen besluiten over hoe ClubComm (versie 2) moet werken.
 Dit is de bouwlijst: wat hier staat, bouwen we.
 
-Laatst bijgewerkt: 20 november 2026 (t/m Besluit 184)
+Laatst bijgewerkt: 3 december 2026 (t/m Besluit 186)
 
 ## Hoe dit bestand werkt (borging)
 - **Het nieuwste besluit geldt.** Verandert een nieuw besluit iets aan een ouder besluit, dan krijgt het oude besluit bovenaan de regel *"◐ Deels herzien door Besluit X"* (of *"✖ Vervangen door …"*), en passen we het **register** hieronder aan. Zo wordt een oude afspraak nooit meer los gebruikt.
@@ -21,7 +21,7 @@ Laatst bijgewerkt: 20 november 2026 (t/m Besluit 184)
 
 | Nr | Spoor | Onderwerp | Status | Herzien |
 |---|---|---|---|---|
-| NNN | 3 | Berichten: ontvangers (ook ouders) kunnen weer lezen, antwoorden en archiveren. De bewaker liet bij een bericht van een ander alleen *gelezen* en *antw* toe, terwijl `bericht_bij` ook *gelezenOp* en *archief* schrijft; daardoor werd elke poging geweigerd en meldde de app steeds *Geen verbinding*. Migratie 036: `bericht_bij` mag het (alleen eigen id, alleen dit bericht); een rechtstreekse wijziging blijft beperkt. De app probeert een geweigerde berichtwijziging niet eindeloos opnieuw | ✅ geldt |  |
+| 186 | 3 | Berichten: ontvangers (ook ouders) kunnen weer lezen, antwoorden en archiveren. De bewaker liet bij een bericht van een ander alleen *gelezen* en *antw* toe, terwijl `bericht_bij` ook *gelezenOp* en *archief* schrijft; daardoor werd elke poging geweigerd en meldde de app steeds *Geen verbinding*. Migratie 036: `bericht_bij` mag het (alleen eigen id, alleen dit bericht); een rechtstreekse wijziging blijft beperkt. De app probeert een geweigerde berichtwijziging niet eindeloos opnieuw | ✅ geldt |  |
 | 185 | 3 | Uitleg via ⓘ uit het opleidingsprofiel: in de trainingskaart naast het voetbalprobleem, gereedschap A en B en de leerniveaus, en naast *Leerniveau* in het venster van een plek (daar klapt de uitleg ter plekke open). De tekst komt alleen uit het profiel: geen invoer, geen kopie; zonder tekst geen ⓘ. Niet bij filters en keuzes | ✅ geldt | |
 | 184 | 3 | Wedstrijd verplaatsen of afgelasten, één wedstrijd met drie standen: (1) zelfde dag, andere tijd: afmeldingen en taken blijven, verzamelen schuift mee, binnen 7 dagen *Opslaan en ouders inlichten*; (2) andere dag of *verplaatst, datum volgt*: afmeldingen, taken en vervoer van de oude dag vervallen (bewaard, niet gewist) en de ouders krijgen altijd een bericht; (3) afgelast via Teams en via de teamleider hetzelfde, met bericht. De teamleider kan datum en aftrap zelf aanpassen. Label *Gewijzigd · was …* / *Verplaatst · was …* bij de ouder | ✅ geldt |  |
 | 183 | 3 | Varianten zonder verschuiven, en de variant van vandaag op het veld: een variant heeft een **vaste code** en een plek in een training bewaart die code (niet meer de plaats in de lijst); een plek met een volgnummer van vóór dit besluit blijft leesbaar en krijgt bij opslaan de code. **Weghalen = verbergen**: niet meer te kiezen voor nieuwe trainingen, wel zichtbaar waar hij al gekozen was (*niet meer in gebruik*). Geopend vanuit een training met een variant: bovenaan *Vandaag: …* met wat anders is en de tekening van de variant (of de basis als de variant geen eigen tekening heeft), de basisvorm ingeklapt; ook in het tekeningetje van de regel en op de print. Keuze in het venster van de plek: *Welke uitvoering vandaag?*. Geen migratie, geen omzetscript (productie 17-11: 0 plekken met een variant), rechten ongewijzigd. Bekend risico H5 blijft: de inhoud en tekening van een vorm of variant aanpassen verandert ook wat een gegeven training toont | ✅ geldt | |
@@ -724,7 +724,7 @@ Een idee komt in de app als het (1) helpt bij monitoren, signaleren of oplossen,
 
 ---
 
-## Besluit NNN — Berichten: ouders kunnen weer lezen, antwoorden en archiveren (Spoor 3, maat L)
+## Besluit 186 — Berichten: ouders kunnen weer lezen, antwoorden en archiveren (Spoor 3, maat L)
 > Gevonden 3 december 2026 bij het uitzoeken waarom de uitnodiging voor de voorjaarsgesprekken niet aankwam (die bleek de eerste keer niet verstuurd; de tweede keer wel). Herstelt Besluit 57 (gesprekken, archief) en 82 (gelezen op) voor iedereen die geen beheerder is.
 
 **Wat er mis was.**
