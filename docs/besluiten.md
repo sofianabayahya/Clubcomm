@@ -750,7 +750,7 @@ Een idee komt in de app als het (1) helpt bij monitoren, signaleren of oplossen,
   - Mag: lezen, archiveren, antwoorden en terughalen uit het archief.
   - Geweigerd blijft: de tekst wijzigen, het archief van een ander wijzigen, een ontvanger toevoegen, en een bericht aan een ander lezen of archiveren.
   - Daarnaast zijn alle bestaande rechtentests en de clubscheiding groen.
-- **Toepassen in productie** gebeurt alleen na akkoord van de gebruiker.
+- **Toegepast in productie** op 4 december 2026, na akkoord van de gebruiker. De controlesom van `priv.cc_bewaak` en `public.bericht_bij` in productie is gelijk aan het bestand; `anon` mag `bericht_bij` niet aanroepen.
 
 **Ook gevonden (03-12), apart voorstel nodig:**
 - Gesprekstijden (`ontwGesprek`) zijn gedeeld met het hele team. De telefoon van een ouder krijgt dus ook binnen welk kind welke tijd heeft; het scherm toont dat niet.

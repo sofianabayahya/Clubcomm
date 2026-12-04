@@ -6,7 +6,7 @@
 -- Oplossing: bericht_bij zet (alleen voor dit bericht, alleen deze transactie) cc.bericht_bij; de bewaker slaat dan de
 -- controle over. bericht_bij zelf voegt alleen je eigen id toe of haalt het weg, en alleen bij berichten aan of van jou.
 -- Een rechtstreekse wijziging (upsert) blijft beperkt tot 'gelezen' en 'antw', zoals voorheen.
--- Test: supabase/tests/lokaal/bericht-bij.sql. Pas toepassen na akkoord van de gebruiker (maat L).
+-- Test: supabase/tests/lokaal/bericht-bij.sql. Toegepast in productie op 04-12-2026 na akkoord van de gebruiker (maat L).
 
 create or replace function priv.cc_bewaak() returns trigger
 language plpgsql security definer set search_path = public as $$
