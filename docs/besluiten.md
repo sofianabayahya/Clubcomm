@@ -3,7 +3,7 @@
 Hier leggen we vast wat we samen besluiten over hoe ClubComm (versie 2) moet werken.
 Dit is de bouwlijst: wat hier staat, bouwen we.
 
-Laatst bijgewerkt: 3 december 2026 (t/m Besluit 186)
+Laatst bijgewerkt: 10 december 2026 (t/m Besluit NNN)
 
 ## Hoe dit bestand werkt (borging)
 - **Het nieuwste besluit geldt.** Verandert een nieuw besluit iets aan een ouder besluit, dan krijgt het oude besluit bovenaan de regel *"◐ Deels herzien door Besluit X"* (of *"✖ Vervangen door …"*), en passen we het **register** hieronder aan. Zo wordt een oude afspraak nooit meer los gebruikt.
@@ -21,6 +21,7 @@ Laatst bijgewerkt: 3 december 2026 (t/m Besluit 186)
 
 | Nr | Spoor | Onderwerp | Status | Herzien |
 |---|---|---|---|---|
+| NNN | 3 | Wedstrijden bijhouden uit de Sportlink-agenda (iCal) per team: de HJO/clubbeheerder koppelt de link één keer (Teams → team → *Wedstrijdagenda*); de link staat in een afgeschermde tabel en komt nooit terug in de app (migratie 038). De server haalt de agenda op woensdag, donderdag en zaterdag vanaf 07:30 op (een nieuwe link meteen). Nieuw = erbij; andere tijd of dag en afgelast = bijgewerkt via de regels van Besluit 184, met bericht aan de ouders (zelfde dag binnen 7 dagen, andere dag altijd, nieuw binnen 7 dagen); verdwenen = vraag bij *Actie nodig* van trainer en teamleider; zelf afgelast gaat nooit vanzelf weer door; lukt ophalen twee keer niet, dan een melding. Plakken (Besluit 168) blijft | ✅ geldt |  |
 | 186 | 3 | Berichten: ontvangers (ook ouders) kunnen weer lezen, antwoorden en archiveren. De bewaker liet bij een bericht van een ander alleen *gelezen* en *antw* toe, terwijl `bericht_bij` ook *gelezenOp* en *archief* schrijft; daardoor werd elke poging geweigerd en meldde de app steeds *Geen verbinding*. Migratie 036: `bericht_bij` mag het (alleen eigen id, alleen dit bericht); een rechtstreekse wijziging blijft beperkt. De app probeert een geweigerde berichtwijziging niet eindeloos opnieuw | ✅ geldt |  |
 | 185 | 3 | Uitleg via ⓘ uit het opleidingsprofiel: in de trainingskaart naast het voetbalprobleem, gereedschap A en B en de leerniveaus, en naast *Leerniveau* in het venster van een plek (daar klapt de uitleg ter plekke open). De tekst komt alleen uit het profiel: geen invoer, geen kopie; zonder tekst geen ⓘ. Niet bij filters en keuzes | ✅ geldt | |
 | 184 | 3 | Wedstrijd verplaatsen of afgelasten, één wedstrijd met drie standen: (1) zelfde dag, andere tijd: afmeldingen en taken blijven, verzamelen schuift mee, binnen 7 dagen *Opslaan en ouders inlichten*; (2) andere dag of *verplaatst, datum volgt*: afmeldingen, taken en vervoer van de oude dag vervallen (bewaard, niet gewist) en de ouders krijgen altijd een bericht; (3) afgelast via Teams en via de teamleider hetzelfde, met bericht. De teamleider kan datum en aftrap zelf aanpassen. Label *Gewijzigd · was …* / *Verplaatst · was …* bij de ouder | ✅ geldt |  |
@@ -721,6 +722,36 @@ Doel: de HJO voert niet elke training in; het werk ligt waar het hoort.
 
 ### Vuistregel voor nieuwe ideeën
 Een idee komt in de app als het (1) helpt bij monitoren, signaleren of oplossen, (2) duidelijk maakt wie het doet, (3) de ouder geen extra werk kost en (4) klein is of als module aan/uit kan. Anders gaat het naar "Later / ideeën".
+
+---
+
+## Besluit NNN — Wedstrijden bijhouden uit de Sportlink-agenda (Spoor 3, maat L)
+> Akkoord 10 december 2026 op het voorstel in de chat (voorstel D, versie 5: `docs/onderzoek/sportlink-agenda/voorstel.md`; versie 4 van 20-11 met *andere dag als vraag* is nooit besloten). Aanleiding: de wedstrijden van 12 en 19 december stonden niet in ClubComm. Het programma was op 17 oktober één keer ingeladen; een koppeling bestond niet. De gebruiker vroeg om ophalen op woensdag en donderdag. Vult Besluit 136 en 168 aan (plakken blijft) en gebruikt Besluit 184 (verplaatsen, afgelasten).
+
+**Wat.**
+1. **Instellen, één keer per seizoen:** Teams → team → *Wedstrijdagenda*. Alleen de HJO of clubbeheerder plakt de agenda-link van voetbal.nl of de Sportlink-app (`https://data.sportlink.com/…`; `webcal://` wordt `https://`). Daarna toont ClubComm alleen *gekoppeld sinds … · laatst opgehaald … · uitkomst*, nooit de link. *Andere link* (nieuw seizoen) en *Ontkoppelen* blijven mogelijk.
+2. **Ophalen:** de bestaande automaat (Besluit 77, elk kwartier) haalt de agenda op **woensdag, donderdag en zaterdag vanaf 07:30**, één keer per dag (dus na de nachtrust: berichten gaan nooit 's nachts). Een net gekoppelde link meteen (overdag), zodat de beheerder ziet dat het werkt.
+3. **Vergelijken** per team, alleen wedstrijden van vandaag en later zonder uitslag: (a) zelfde dag en tegenstander, (b) zelfde kenmerk uit Sportlink, (c) zelfde dag, (d) zelfde tegenstander en thuis/uit op een andere dag (alleen als er precies één past). Het kenmerk alleen is niet genoeg: het kan per export veranderen.
+4. **Wat ClubComm zelf doet** (feiten van de bond), namens de teamleider (anders de trainer) en met de regels van Besluit 184 (`CC.wedOpslaan`):
+   - **nieuw:** erbij, verzamelen volgens de clubregel (Besluit 110), uitadres uit de agenda; binnen 7 dagen een bericht aan de ouders;
+   - **andere tijd, zelfde dag:** bijwerken, verzamelen schuift mee; binnen 7 dagen een bericht;
+   - **andere dag:** bijwerken; afmeldingen, taken en vervoer van de oude dag vervallen (bewaard) en de ouders krijgen altijd een bericht;
+   - **afgelast in Sportlink:** afgelast met bericht.
+   - Elk bericht zegt *Bijgewerkt vanuit het wedstrijdprogramma op voetbal.nl.*
+5. **Wat ClubComm níet zelf doet** (*ClubComm signaleert, mensen beslissen*):
+   - een wedstrijd uit Sportlink die verdwijnt zonder reden: regel bij *Actie nodig* van trainer en teamleider, *Staat niet meer in het programma*, met *Verplaatst, datum volgt* · *Afgelast* · *Gaat gewoon door*;
+   - een zelf afgelaste wedstrijd gaat nooit vanzelf weer door;
+   - zelf toegevoegde wedstrijden (oefenwedstrijden, zonder kenmerk uit Sportlink) blijven buiten beeld;
+   - lukt ophalen twee keer achter elkaar niet: regel *Wedstrijdagenda … werkt niet meer* bij *Actie nodig* en een melding in het teamvenster. De wedstrijden blijven zoals ze waren.
+
+**Gegevens en rechten (maat L).**
+- **Welke gegevens:** alleen het wedstrijdprogramma (datum, tijd, tegenstander, adres van het sportpark, kenmerk). Geen namen van kinderen of ouders. De link is geheim (er zit een code in).
+- **Waar en wie:** tabel `agenda_link` met rijbeveiliging aan en zonder leesregels; alleen de server leest de link. Zetten en weghalen via `agenda_link_zetten` en `agenda_link_weg` (alleen HJO/clubbeheerder, alleen een team van de eigen club, alleen een Sportlink-adres, zodat de server geen willekeurig adres ophaalt). De staf van het team ziet de stand via `agenda_stand` (zonder link).
+- **Hoe lang:** tot de beheerder de link vervangt of ontkoppelt. Per team één regel uitkomst (bijv. *1 nieuw, 1 gewijzigd*); de rest staat bij de wedstrijd zelf (label *Gewijzigd · was …*).
+- **Server:** schrijft naast wedstrijden en berichten alleen de afmeldingen en taken van een wedstrijd die hij in deze ronde naar een andere dag zette, en haalt alleen het vervoer van die wedstrijd weg.
+- **Rechtentest lokaal:** `supabase/tests/lokaal/agenda-link.sql`, 25 van 25. Tests: `tests/agenda.test.mjs` (nagemaakte agenda: lezen, nieuw, andere tijd, andere dag, afgelast, verdwenen, twee keer hetzelfde, op tijd) en `tests/wedstrijdagenda.spec.js` (koppelen, link komt niet terug, vraag bij Actie nodig).
+
+**Niet.** Geen automatisch afgelasten of weghalen bij een verdwenen wedstrijd. Geen wedstrijden van andere teams (de link is per team). Geen import van spelers of ouders (dat blijft Besluit 2, *Later*).
 
 ---
 

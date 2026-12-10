@@ -4,8 +4,10 @@
 // Gebruikt DEZELFDE regels als de app: de bestanden worden bij elke run van de website gehaald (één plek voor de regels).
 // Nachtrust: tussen 21:00 en 07:30 (Nederlandse tijd) doet de functie niets; wat dan aan de beurt is, gaat om 07:30.
 // { proef: true } = alleen uitrekenen en laten zien, niets opslaan; { altijd: true } = ook tijdens de nachtrust.
+// Besluit NNN: op woensdag, donderdag en zaterdag (vanaf 07:30) ook de wedstrijdagenda (Sportlink) per gekoppeld team.
+// { agendaNu: true } = de agenda nu ophalen, ook op een andere dag (samen met proef: eerst kijken wat er zou gebeuren).
 import { createClient } from "npm:@supabase/supabase-js@2";
-import { maakMotor, draaiClub, BESTANDEN } from "./motor.mjs";
+import { maakMotor, draaiClub, BESTANDEN, agendaAanDeBeurt } from "./motor.mjs";
 
 const SITE = "https://mijnclubcomm.nl/app/";
 const json = (x: unknown, status = 200) => new Response(JSON.stringify(x), { status, headers: { "Content-Type": "application/json" } });
@@ -32,6 +34,20 @@ Deno.serve(async (req) => {
     bron[b] = await r.text();
   }
 
+  // Besluit NNN: wedstrijdagenda's die aan de beurt zijn ophalen (de link leest alleen de server; hij komt nergens in een antwoord)
+  const agenda: Record<string, Record<string, { tekst?: string; fout?: string }>> = {};
+  const { data: links } = await sb.from("agenda_link").select("club_id,team_id,url,laatst_poging,fouten");
+  for (const l of links || []) {
+    if (!body.agendaNu && !agendaAanDeBeurt(Date.now(), l.laatst_poging)) continue;
+    let uit: { tekst?: string; fout?: string };
+    try {
+      const r = await fetch(l.url, { signal: AbortSignal.timeout(20000), headers: { "User-Agent": "ClubComm-wedstrijdagenda" } });
+      const tekst = r.ok ? await r.text() : "";
+      uit = r.ok && /BEGIN:VCALENDAR/i.test(tekst) ? { tekst } : { fout: r.ok ? "geen agenda ontvangen" : `Sportlink antwoordde ${r.status}` };
+    } catch (e) { uit = { fout: `niet bereikbaar (${(e as Error).name})` }; }
+    (agenda[l.club_id] = agenda[l.club_id] || {})[l.team_id] = uit;
+  }
+
   const { data: clubs, error: ce } = await sb.from("rij").select("club_id").eq("soort", "club");
   if (ce) return json({ fout: ce.message }, 500);
   const uitkomst: Record<string, unknown> = {};
@@ -45,14 +61,21 @@ Deno.serve(async (req) => {
         rijen.push(...data); if (data.length < 1000) break;
       }
       const CC = maakMotor(bron); // per club een schone motor
-      const { opslaan, weg, verslag } = draaiClub(CC, rijen, club);
+      const { opslaan, weg, wegRijen, verslag, agenda: agendaUit } = draaiClub(CC, rijen, club, agenda[club] || {});
       // Proefrun: alleen laten zien wat er zou gebeuren, niets opslaan
-      if (body.proef) { uitkomst[club] = { proef: true, opslaan: opslaan.map((r: any) => `${r.soort}|${r.id}${r.soort === "msgs" ? ` · ${r.data.onderwerp}` : ""}`), weg, verslag }; continue; }
+      if (body.proef) { uitkomst[club] = { proef: true, opslaan: opslaan.map((r: any) => `${r.soort}|${r.id}${r.soort === "msgs" ? ` · ${r.data.onderwerp}` : r.soort === "acts" ? ` · ${r.data.datum} ${r.data.tijd} ${r.data.tegen || ""}` : ""}`), weg, wegRijen, verslag, agenda: agendaUit }; continue; }
       for (let i = 0; i < opslaan.length; i += 200) {
         const { error } = await sb.from("rij").upsert(opslaan.slice(i, i + 200), { onConflict: "club_id,soort,id" });
         if (error) throw error;
       }
       if (weg.length) { const { error } = await sb.from("rij").delete().eq("club_id", club).eq("soort", "ontwGesprek").in("id", weg); if (error) throw error; }
+      for (const w of wegRijen) { const { error } = await sb.from("rij").delete().eq("club_id", club).eq("soort", w.soort).eq("id", w.id); if (error) throw error; }
+      // Besluit NNN: stand van de agenda per team bijwerken (lukt het twee keer niet, dan ziet de staf dat bij Actie nodig)
+      for (const [tid, u] of Object.entries(agendaUit) as [string, any][]) {
+        const oud = (links || []).find((l: any) => l.club_id === club && l.team_id === tid);
+        await sb.from("agenda_link").update(u.ok ? { laatst_poging: new Date().toISOString(), laatst_ok: new Date().toISOString(), fouten: 0, uitkomst: String(u.samenvatting).slice(0, 300) }
+          : { laatst_poging: new Date().toISOString(), fouten: ((oud && oud.fouten) || 0) + 1, uitkomst: String(u.samenvatting).slice(0, 300) }).eq("club_id", club).eq("team_id", tid);
+      }
       samenvatting = `${opslaan.length} opgeslagen, ${weg.length} weg${verslag.length ? ` · ${verslag.join(", ")}` : ""}`;
       if (verslag.some((v) => v.startsWith("fout"))) ok = false;
     } catch (e) { ok = false; samenvatting = `fout: ${(e as Error).message}`; }
