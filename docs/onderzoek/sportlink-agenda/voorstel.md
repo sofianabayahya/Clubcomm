@@ -22,7 +22,15 @@ Hoort bij `docs/onderzoek/wedstrijd-bijhouden/voorstel.md` (stap D).
 >
 > **Stap 1 gebouwd (14-11, Besluit 184):** zie `docs/besluiten.md`. Afwijking: bij *afgelast* blijven taken en vervoer bewaard, zodat ze terug zijn bij *Gaat toch door*.
 >
-> Waar hieronder iets anders staat, geldt versie 3.
+> **Versie 5 (10-12, akkoord, Besluit NNN):** gebouwd na *Ja, bouw het zo*. (Versie 4 van 20-11 staat op branch `voorstel/sportlink-d4`, is nooit samengevoegd of besloten: ophalen 04:00 en 18:00, een andere dag als vraag aan de teamleider. Versie 5 volgt het akkoord van 10-12: ook een andere dag gaat vanzelf, met de regels van Besluit 184.) Verschillen met versie 3:
+> - ophalen op **woensdag, donderdag en zaterdag vanaf 07:30** (vraag van de gebruiker: wo en do; za als laatste controle), niet elke nacht;
+> - via de bestaande automaat, geen eigen Edge Function `agenda`; migratie **038** (036 en 037 waren al gebruikt);
+> - een **nieuwe** wedstrijd komt er vanzelf bij (de link is per team, dus geen wedstrijden van andere teams);
+> - de vraag bij een verdwenen wedstrijd staat bij trainer én teamleider;
+> - vergelijken niet alleen op het kenmerk uit Sportlink (dat kan per export veranderen) maar ook op dag en tegenstander.
+> Nog te doen bij toepassen (D3): eerst een proefronde met de echte link (`{ proef: true, agendaNu: true }`), omdat de echte export hier niet op te halen was.
+
+Waar hieronder iets anders staat, geldt versie 5.
 
 ## 1. Aanleiding
 - De wedstrijd van za 14-11 (O13 talententeam, uit bij Sporting Martinus O13-4) is op voetbal.nl verplaatst: aftrap 12:45 → **11:35**. ClubComm wist dat niet. Op 13-11 met een eenmalig script aangepast (`supabase/scripts/2026-11-13_dcg_wedstrijd_1411_tijd.sql`, na akkoord). De ouders hebben daarvan nog geen bericht van ClubComm gekregen.

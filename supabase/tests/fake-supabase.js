@@ -65,6 +65,11 @@
     if (naam === 'club_vullen') { a.p_rijen.forEach((r) => { if (r.soort === 'club' || (['people', 'contact'].includes(r.soort) && r.id === ik())) return; db.rows[`dcg|${r.soort}|${r.id}`] = { ...r, club_id: 'dcg' }; }); bewaar(); return antw(a.p_rijen.length); }
     if (naam === 'club_leegmaken') { let n = 0; Object.entries(db.rows).forEach(([k, r]) => { if (r.soort !== 'club' && !(['people', 'contact'].includes(r.soort) && r.id === ik())) { delete db.rows[k]; n++; } }); bewaar(); return antw(n); }
     if (naam === 'automaat_laatst') return antw(db.automaat || null);
+    // Besluit NNN: wedstrijdagenda (de link wordt bewaard maar nooit teruggegeven, zoals in de echte database)
+    if (naam === 'agenda_link_zetten') { if (!/^(https|webcal):\/\/data\.sportlink\.com\//i.test(a.p_url || '')) return antw(null, { message: 'Dit is geen agenda-link van Sportlink' });
+      db.agenda = db.agenda || {}; db.agenda[a.p_team] = { team_id: a.p_team, url: a.p_url, ingesteld_op: new Date().toISOString(), laatst_poging: null, laatst_ok: null, fouten: 0, uitkomst: null }; bewaar(); return antw(null); }
+    if (naam === 'agenda_link_weg') { if (db.agenda) delete db.agenda[a.p_team]; bewaar(); return antw(null); }
+    if (naam === 'agenda_stand') return antw(Object.values(db.agenda || {}).map(({ url, ...r }) => r));
     if (naam === 'fout_melden') { (db.fouten = db.fouten || []).push(a.p_bericht); bewaar(); return antw(null); }
     if (naam === 'fouten_lijst') return antw((db.fouten || []).map((b) => ({ bericht: b, aantal: 1, tijd: new Date().toISOString() })));
     // Pushmeldingen (Besluit 53)

@@ -25,6 +25,7 @@
         const n = M.ongelezen(S, me.id); if (n) acties.push(h.rij({ ic: 'message-circle', titel: `${n} ${n === 1 ? 'nieuw bericht' : 'nieuwe berichten'}`, act: 'tab', attrs: 'data-tab="berichten"', kleur: 'blauw' })); { const w = CC.wachtRij && CC.wachtRij(); if (w) acties.push(w); }
         if (CC.vervangerRijen) acties.unshift(...CC.mijnVervangingen(S), ...CC.vervangerRijen(S, [tid]));
         if (volgtSpelers(tid)) acties.push(...CC.signaalRegels(S, tid, false));
+        if (CC.agendaRegels) acties.unshift(...CC.agendaRegels(S, [tid])); // Besluit NNN: wedstrijd verdwenen uit het programma
         if (!a) return h.leeg('Geen wedstrijden gepland') + (acties.length ? `${h.sectie('Actie nodig')}<div class="lijst">${acties.join('')}</div>` : '');
         const sp = M.spelers(S, tid); const komt = sp.filter((pl) => M.status(S, pl, a).code === 'verwacht').length;
         const t = takenInfo(S, a);

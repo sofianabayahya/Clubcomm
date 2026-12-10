@@ -46,8 +46,15 @@
     // Besluit 83: wie krijgt pushmeldingen (alleen aan/uit, alleen voor de staf van het team)
     try { const { data: pa, error: pe } = await sb.rpc('push_status'); CC.pushAan = pe ? null : new Set(pa || []); } catch (e) { CC.pushAan = null; }
     try { const { data: t } = await sb.rpc('automaat_laatst', { p_club: club }); CC.opServer = !!t && Date.now() - new Date(t).getTime() < 2 * 3600e3; } catch (e) { CC.opServer = false; }
+    await CC.agendaLaden();
     return S;
   };
+
+  // Besluit NNN: wedstrijdagenda (Sportlink). De app ziet alleen de stand per team, nooit de link zelf.
+  CC.agendaKan = true;
+  CC.agendaLaden = async () => { try { const { data, error } = await sb.rpc('agenda_stand'); CC.agendaStand = new Map(error ? [] : (data || []).map((r) => [r.team_id, r])); } catch (e) { CC.agendaStand = new Map(); } };
+  CC.agendaZetten = async (team, url) => { const { error } = await sb.rpc('agenda_link_zetten', { p_team: team, p_url: url }); if (error) throw new Error(error.message); await CC.agendaLaden(); };
+  CC.agendaOntkoppelen = async (team) => { const { error } = await sb.rpc('agenda_link_weg', { p_team: team }); if (error) throw new Error(error.message); await CC.agendaLaden(); };
 
   // ---------- Opslaan: alleen wat veranderd is ----------
   CC.save = () => { clearTimeout(L.timer); L.timer = setTimeout(() => { L.timer = null; sync(); }, 400); };

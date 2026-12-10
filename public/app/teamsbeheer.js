@@ -70,7 +70,9 @@
       <button class="knop licht vol" data-act="roosterTeam" data-team="${esc(t.id)}">${icon('calendar-days')}Trainingsdagen ${(t.rooster || []).length ? 'aanpassen' : 'instellen'}</button>
       ${h.sectie(`Wedstrijden (${komend.length})`)}
       ${komend.length ? `${h.eerst(komend.map((a) => wedRij(S, a)), 4)}<p class="zacht klein">Tik op een wedstrijd om hem aan te passen.</p>` : '<p class="zacht klein">Nog geen wedstrijden.</p>'}
-      <div class="knoppen"><button class="knop licht" data-act="wedNieuw" data-team="${esc(t.id)}">${icon('plus')}Wedstrijd</button><button class="knop" data-act="wedPlak" data-team="${esc(t.id)}">${icon('list-checks')}Wedstrijden plakken</button></div>`, { groot: true }); };
+      <div class="knoppen"><button class="knop licht" data-act="wedNieuw" data-team="${esc(t.id)}">${icon('plus')}Wedstrijd</button><button class="knop" data-act="wedPlak" data-team="${esc(t.id)}">${icon('list-checks')}Wedstrijden plakken</button></div>
+      ${CC.agendaBlok ? CC.agendaBlok(S, t) : ''}`, { groot: true }); };
+  CC.teamOpen = (tid) => openTeam(tid); // Besluit NNN: na koppelen of ontkoppelen van de wedstrijdagenda
   CC.on('teamBeheer', (el) => openTeam(el.dataset.team));
   CC.autosave.teamGeg = (f) => { const S = CC.S(); const t = M.team(S, f.dataset.team); if (!t) return; const n = f.n.value.trim().replace(/\s+/g, ' ');
     if (n && !S.teams.some((x) => x !== t && norm(x.naam) === norm(n))) t.naam = n; t.cat = f.c.value; t.type = f.y.value; };
@@ -129,6 +131,7 @@
   const vzVan = (S, t, tijd, thuis) => CC.plusMin(tijd, -M.verzamelMin(S, t.id, thuis));
   const nieuweWed = (S, t, x) => ({ id: x.id, teamId: t.id, soort: 'wedstrijd', datum: x.datum, tijd: x.tijd, eind: eindVan(S, t, x.tijd), verzamel: vzVan(S, t, x.tijd, x.thuis),
     tegen: x.tegen, thuis: x.thuis, veld: '', adres: x.thuis ? (S.club.sportpark || '') : '', afgelast: false, uitslag: null });
+  CC.nieuweWed = (S, t, x) => nieuweWed(S, t, x); // Besluit NNN: ook voor de Sportlink-agenda (sportlink.js)
   CC.on('wedNieuw', (el) => { const S = CC.S(); const t = M.team(S, el.dataset.team);
     CC.sheet(`Wedstrijd · ${t.naam}`, `<form data-submit="wedNieuwOk" data-team="${esc(t.id)}" class="codeform"><label for="wn-t">Tegenstander</label><input id="wn-t" name="tegen" required placeholder="Bijv. AFC O16-2">
       <div class="twee"><div><label for="wn-d">Datum</label><input id="wn-d" name="datum" type="date" required></div><div><label for="wn-a">Aftrap</label><input id="wn-a" name="tijd" type="time" required value="11:00"></div></div>
