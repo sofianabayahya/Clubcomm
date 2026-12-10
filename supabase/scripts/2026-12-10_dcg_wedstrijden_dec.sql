@@ -1,6 +1,7 @@
 -- DCG O13 talententeam (O12-1, in de competitie DCG Rksv O13-8): twee wedstrijden uit het programma van voetbal.nl,
 -- door de gebruiker geplakt op 10-12-2026. Beide thuis (DCG staat voorop), Sportpark Ookmeer.
 -- Verzamelen 60 minuten voor de aftrap (clubregel vanaf O13, Besluit 110). Einde = aftrap + 2 x 30 + 15.
+-- Uitgevoerd 10-12-2026 ~21:57 (NL) na akkoord van de gebruiker: 2 rijen toegevoegd.
 -- Nieuwe rijen; bestaat de rij al, dan verandert er niets (on conflict do nothing). De afgelaste wedstrijd van 28-11 blijft staan.
 insert into rij (club_id, soort, id, scope, team_id, act_id, data)
 select 'dcg', 'acts', w.id, 'team', 'O12-1', w.id, jsonb_build_object(
