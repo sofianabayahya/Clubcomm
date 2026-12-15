@@ -1,0 +1,120 @@
+/* Leerlijn Sofian 1.3 — eigen stijl (concept). Koppen: Big Shoulders Display (stadionborden). Tekst: Atkinson Hyperlegible (ontworpen voor leesbaarheid). */
+@font-face { font-family: 'Kop'; src: url('fonts/BigShouldersDisplay-800-normal.woff2') format('woff2'); font-weight: 600 900; }
+@font-face { font-family: 'Tekst'; src: url('fonts/AtkinsonHyperlegible-400-normal.woff2') format('woff2'); font-weight: 400; }
+@font-face { font-family: 'Tekst'; src: url('fonts/AtkinsonHyperlegible-700-normal.woff2') format('woff2'); font-weight: 700; }
+@font-face { font-family: 'Tekst'; src: url('fonts/AtkinsonHyperlegible-400-italic.woff2') format('woff2'); font-style: italic; }
+:root {
+  --inkt: #14211b; --zacht: #4a5a52; --papier: #f8f6f0; --veld: #0f3d2e; --veld-l: #e4efe8;
+  --gras: #2f7a4f; --gras2: #2a6f48; --kalk: #ffffff; --rood: #c8243a; --tegen: #a9cfee; --geel: #f2c230; --cyaan: #4fd1dd;
+  --zand: #f1e6cc; --zand-d: #8a6a1f; --lijn: #d9d3c4;
+}
+@page { size: A4; margin: 0; }
+* { box-sizing: border-box; }
+html, body { margin: 0; background: #ccc; }
+body { font-family: 'Tekst', sans-serif; color: var(--inkt); font-size: 10.5pt; line-height: 1.45; }
+.pagina { width: 210mm; height: 297mm; padding: 22mm 18mm 20mm; margin: 0 auto 8mm; background: var(--papier); position: relative; overflow: hidden; page-break-after: always; break-after: page; }
+@media print { html, body { background: none; } .pagina { margin: 0; } }
+.kop, .voet { position: absolute; left: 18mm; right: 18mm; display: flex; justify-content: space-between; font-size: 8pt; letter-spacing: .08em; text-transform: uppercase; color: var(--zacht); }
+.kop { top: 9mm; border-bottom: 1.5px solid var(--veld); padding-bottom: 2mm; }
+.kop span:first-child { color: var(--veld); font-weight: 700; }
+.voet { bottom: 8mm; }
+.voet span:last-child { font-family: 'Kop'; font-size: 14pt; color: var(--veld); letter-spacing: 0; }
+h1, h2, .paginatitel, .code { font-family: 'Kop', sans-serif; font-weight: 800; letter-spacing: .01em; line-height: .92; margin: 0; }
+.paginatitel { font-size: 40pt; color: var(--veld); margin: 2mm 0 5mm; text-transform: uppercase; }
+.paginatitel.groot { font-size: 58pt; }
+.eyebrow { font-size: 8.5pt; letter-spacing: .14em; text-transform: uppercase; font-weight: 700; color: var(--rood); margin: 4mm 0 0; }
+.lead { font-size: 12.5pt; line-height: 1.4; max-width: 150mm; margin: 0 0 6mm; }
+h3 { font-size: 11pt; text-transform: uppercase; letter-spacing: .06em; margin: 0 0 2.5mm; color: var(--veld); }
+h4 { font-size: 9pt; text-transform: uppercase; letter-spacing: .08em; color: var(--zacht); margin: 3.5mm 0 1mm; }
+p { margin: 0 0 2mm; }
+ul, ol { margin: 0; padding-left: 4.5mm; }
+li { margin-bottom: 1mm; }
+/* omslag */
+.omslag { background: var(--veld); color: #fff; display: grid; grid-template-columns: minmax(0,1fr) 74mm; gap: 10mm; padding: 26mm 18mm; }
+.omslag h1 { font-size: 84pt; text-transform: uppercase; color: #fff; margin: 8mm 0 8mm; }
+.omslag .eyebrow { color: var(--geel); }
+.omslag .ondertitel { font-size: 15pt; line-height: 1.35; max-width: 95mm; }
+.omslag .versie { position: absolute; bottom: 20mm; left: 18mm; font-size: 9pt; letter-spacing: .12em; text-transform: uppercase; opacity: .8; }
+.omslag-veld { align-self: end; margin-bottom: 18mm; }
+.omslag .bijschrift { font-size: 9pt; margin-top: 3mm; opacity: .9; }
+/* veld */
+.veld { display: block; border-radius: 3mm; }
+.veld .nr { font: 700 10px 'Tekst'; fill: #fff; text-anchor: middle; }
+.veld .vaklabel { font: 700 10px 'Tekst'; fill: #fff; letter-spacing: .06em; text-transform: uppercase; }
+figure { margin: 0; }
+figcaption { font-size: 9pt; color: var(--zacht); margin-top: 2mm; }
+.legenda { display: flex; flex-wrap: wrap; gap: 1mm 4mm; font-size: 7.5pt; color: var(--zacht); margin-top: 2mm; }
+.legenda span { display: inline-flex; align-items: center; gap: 1.5mm; }
+.sw { width: 3mm; height: 3mm; border-radius: 50%; display: inline-block; }
+.sw.rood { background: var(--rood); } .sw.blauw { background: var(--tegen); border: 1px solid #7aa; }
+.ln { width: 7mm; height: 0; display: inline-block; border-top: 2px solid #333; }
+.ln.loop { border-top: 2px dashed var(--zand-d); } .ln.drib { border-top: 2px dotted #1a9aa5; }
+/* inhoud */
+.inhoud { list-style: none; padding: 0; columns: 1; }
+.inhoud li { display: grid; grid-template-columns: 12mm 1fr; padding: 1.3mm 0; border-bottom: 1px solid var(--lijn); margin: 0; }
+.inhoud .hnr { font-family: 'Kop'; font-size: 20pt; color: var(--rood); line-height: 1; }
+.inhoud b { display: block; font-size: 11.5pt; }
+.inhoud small { color: var(--zacht); font-size: 9pt; }
+.kader { background: var(--veld-l); border-radius: 3mm; padding: 3.5mm 5mm; margin-top: 4mm; }
+.tabel { width: 100%; border-collapse: collapse; font-size: 9.5pt; margin-top: 2mm; }
+.tabel th { text-align: left; font-size: 8pt; text-transform: uppercase; letter-spacing: .08em; color: var(--zacht); border-bottom: 2px solid var(--veld); padding: 1.5mm 2mm; }
+.tabel td { border-bottom: 1px solid var(--lijn); padding: 1.6mm 2mm; vertical-align: top; }
+.tabel .totaal td { font-weight: 700; border-top: 2px solid var(--veld); }
+.tabel.reg td { padding: 1.1mm 2mm; font-size: 9pt; }
+.tabel .c { font-family: 'Kop'; font-size: 12pt; color: var(--veld); }
+.chip { font-size: 7.5pt; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; padding: .6mm 2mm; border-radius: 9mm; }
+.chip.direct { background: #d6ecdc; color: #165a33; } .chip.indirect { background: var(--zand); color: #6d5212; } .chip.ontbreekt { background: #f6d6da; color: #8f1d2c; } .chip.concept { background: #e2e2ea; color: #333; }
+/* twee lagen */
+.lagen { display: grid; grid-template-columns: 1fr 1fr; gap: 5mm; }
+.laag { border-radius: 3mm; padding: 4.5mm 5mm; }
+.laag.trainer { background: var(--veld-l); border-top: 4px solid var(--veld); }
+.laag.speler { background: var(--zand); border-top: 4px solid var(--geel); }
+.laag ol li b { display: block; }
+.laag .noot { font-style: italic; margin-top: 3mm; color: var(--zand-d); font-weight: 700; }
+.statusbalk { margin-top: 7mm; }
+.statusbalk h3 small { text-transform: none; letter-spacing: 0; color: var(--zacht); font-weight: 400; margin-left: 2mm; }
+.statusbalk ol { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(5, 1fr); gap: 2mm; }
+.statusbalk li { background: #fff; border: 1px solid var(--lijn); border-radius: 2.5mm; padding: 3mm; margin: 0; }
+.statusbalk li span { font-family: 'Kop'; font-size: 22pt; color: var(--rood); line-height: 1; display: block; }
+.statusbalk li b { display: block; font-size: 10pt; } .statusbalk li small { font-size: 8pt; color: var(--zacht); line-height: 1.3; display: block; }
+/* vaardigheid */
+.vkop { display: grid; grid-template-columns: auto 1fr; gap: 4mm; align-items: center; margin: 3mm 0 3mm; }
+.vkop .code { font-size: 44pt; color: #fff; background: var(--veld); padding: 2mm 3.5mm; border-radius: 2.5mm; }
+.vkop h2 { font-size: 34pt; color: var(--veld); text-transform: uppercase; }
+.meta { font-size: 9pt; color: var(--zacht); margin: 1.5mm 0 0; }
+.raster { display: grid; grid-template-columns: 70mm 1fr; gap: 6mm; margin-bottom: 4mm; }
+.laag.compact { padding: 4mm; }
+.vragen { list-style: none; padding: 0; } .vragen li { margin-bottom: 2mm; } .vragen b { display: block; font-size: 10pt; } .vragen span { font-size: 9.5pt; }
+.twee { display: grid; grid-template-columns: 1fr 1fr; gap: 6mm; }
+.twee.klein { gap: 4mm; } .twee.klein .kader { margin-top: 4mm; }
+.acc { padding-left: 5mm; } .acc li b { color: var(--veld); }
+dl { margin: 0; } dt { font-weight: 700; font-size: 9pt; margin-top: 1.5mm; } dd { margin: 0; font-size: 9.5pt; }
+.coach { font-family: 'Kop'; font-size: 17pt; color: var(--rood); line-height: 1.05; margin-top: 4mm; }
+.bron { position: absolute; bottom: 15mm; left: 18mm; right: 18mm; font-size: 7.5pt; color: var(--zacht); border-top: 1px solid var(--lijn); padding-top: 1.5mm; }
+/* spelerspagina */
+.spelerspagina { background: #fffdf6; }
+.spelerspagina body, .spelerspagina p { font-size: 12pt; }
+.vraagblok { display: grid; gap: 3mm; align-content: start; }
+.vraag { display: grid; grid-template-columns: 11mm 1fr; gap: 2mm; background: var(--zand); border-radius: 3mm; padding: 3mm; }
+.vraag span { font-family: 'Kop'; font-size: 26pt; color: var(--rood); line-height: 1; }
+.vraag b { font-size: 12.5pt; display: block; } .vraag p { font-size: 11pt; margin: 0; }
+.vraagrij { display: grid; grid-template-columns: repeat(3, 1fr); gap: 3mm; }
+.spelerslint { margin-top: 6mm; background: var(--veld); color: #fff; border-radius: 3mm; padding: 4mm 5mm; font-size: 12pt; }
+.spelerslint b { color: var(--geel); text-transform: uppercase; letter-spacing: .08em; margin-right: 2mm; }
+/* praktijk */
+figure.breed { margin-bottom: 4mm; }
+.tijdlijn { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 3mm; margin-top: 5mm; }
+.tijdlijn li { border-top: 4px solid var(--veld); background: #fff; padding: 3mm; border-radius: 0 0 2.5mm 2.5mm; margin: 0; }
+.tijdlijn .tijd { font-family: 'Kop'; font-size: 18pt; color: var(--rood); display: block; line-height: 1; }
+.tijdlijn b { display: block; } .tijdlijn p { font-size: 9.5pt; margin: 1mm 0 0; }
+
+.vaardigheidspagina .lead { font-size: 11.5pt; margin-bottom: 4mm; }
+.vaardigheidspagina .laag.trainer { font-size: 9.2pt; line-height: 1.38; padding: 3.5mm 4.5mm; }
+.vaardigheidspagina .laag.trainer h4 { margin-top: 2.5mm; }
+.vaardigheidspagina .vragen li { margin-bottom: 1.4mm; }
+.vaardigheidspagina .coach { font-size: 14pt; margin-top: 2.5mm; }
+.inhoud .hnr { font-size: 17pt; }
+
+.inhoud { columns: 2; column-gap: 8mm; } .inhoud li { break-inside: avoid; }
+.drie { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4mm; font-size: 9.5pt; } .drie b { display: block; color: var(--veld); }
+.trainerblad { font-size: 10pt; } .trainerblad h4:first-child { margin-top: 0; }

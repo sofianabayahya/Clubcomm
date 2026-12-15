@@ -16,6 +16,10 @@
 - **Niets gewijzigd** aan het handboek, het profiel, de database of de app.
 - **Wacht op:** de inhoudelijke vergelijking met een andere reviewer en daarna de antwoorden op de vijf vragen (D2). Pas daarna wordt besloten wat er verandert.
 - **Aandachtspunt vóór verspreiding buiten DCG:** sommige kaartteksten zijn vrijwel letterlijk AZ-materiaal. Eerst eigen woorden gebruiken of om toestemming vragen (E8).
+- **16-12-2026 (zelfde branch):**
+  - De keuzes van de initiatiefnemer op de vijf vragen staan in `keuzes-versie-1.3.md`: A29 als concept, collectief verdedigen zonder H7, vijf ontwikkelstatussen, eigen formuleringen met positienamen, en twee trainingsmodellen.
+  - Gemaakt: het **methodiekregister 0.1** (`register/`, 53 + A29 concept, te controleren) en een **stijlvoorbeeld** (`handboek/voorbeeld.pdf`, eigen stijl en niet de KNVB-huisstijl; zie § 6 van het keuzedocument).
+  - **Wacht op:** akkoord op de stijl en de controle van het register. Daarna volgen stap 1–8 uit de werkvolgorde, nog geen volledige opmaak.
 
 ## Drie sporen (afspraak 29-10)
 - **Spoor 1 – de persoonlijke voetbalmethodiek van de initiatiefnemer (DCG).** Daar gaat deze chat over: profiel, periodisering, vaardigheden, oefenvormen.

@@ -1,0 +1,4076 @@
+{
+ "titel": "Methodiekregister Leerlijn Sofian (versie 0.1, concept)",
+ "toelichting": "Eén inhoudsbron voor alle uitgaven. Gebouwd uit Clubeditie 1.2 (PDF en tekstexport), de review (ronde 1 en 2) en de keuzes van 15-12-2026. Oude codes blijven ongewijzigd.",
+ "hoofdvaardigheden": {
+  "H1": "Aannemen en meenemen",
+  "H2": "Passen",
+  "H3": "Passeren",
+  "H4": "Beschermen en vrijmaken",
+  "H5": "Vrijkomen",
+  "H6": "Afwerken",
+  "H7": "1 tegen 1 verdedigen"
+ },
+ "collectieve_verantwoordelijkheid": {
+  "CV": "Collectief verdedigen (geen hoofdvaardigheid; collectieve tactische verantwoordelijkheid)"
+ },
+ "voetbalproblemen": {
+  "P1": "Bal behouden onder druk",
+  "P2": "Vooruitgang creëren",
+  "P3": "Voordeel uitspelen",
+  "P4": "Een scoringskans creëren",
+  "P5": "Een scoringskans benutten",
+  "P6": "Vooruitgang voorkomen",
+  "P7": "De bal veroveren",
+  "P8a": "Na balverlies",
+  "P8b": "Na balwinst"
+ },
+ "leerniveaus_methodisch": [
+  "Uitvoeren",
+  "Herkennen",
+  "Kiezen",
+  "Afstemmen",
+  "Aanpassen"
+ ],
+ "ontwikkelstatus_speler": [
+  {
+   "nr": 1,
+   "naam": "Geïntroduceerd",
+   "betekenis": "De speler heeft het begrip of wedstrijdbeeld gezien."
+  },
+  {
+   "nr": 2,
+   "naam": "Aangeboden",
+   "betekenis": "De speler heeft de situatie zelf in de relevante rol meegemaakt."
+  },
+  {
+   "nr": 3,
+   "naam": "Herkend",
+   "betekenis": "De speler herkent de situatie en mogelijke oplossingen."
+  },
+  {
+   "nr": 4,
+   "naam": "Toegepast",
+   "betekenis": "De speler past een passende oplossing zelfstandig toe."
+  },
+  {
+   "nr": 5,
+   "naam": "Overgedragen",
+   "betekenis": "Het gedrag is zelfstandig zichtbaar in wedstrijden onder wisselende omstandigheden."
+  }
+ ],
+ "spelersvragen": [
+  "Wat zie je?",
+  "Wat willen we bereiken?",
+  "Waar ligt de ruimte?",
+  "Welke mogelijkheden heb je?",
+  "Wat zou jij kiezen?",
+  "Wat gebeurde er na jouw keuze?"
+ ],
+ "trainingsmodellen": {
+  "A1-B1-A2-B2": {
+   "tijd": "4 × 6 minuten",
+   "vertrekpunt": "Ontwikkeling van vaardigheden",
+   "accent": "Herhaling en variatie",
+   "weerstand": "Geleidelijk opbouwen"
+  },
+  "P-blok": {
+   "tijd": "4 + 8 + 12 minuten",
+   "vertrekpunt": "Oplossen van een voetbalprobleem",
+   "accent": "Herkennen, kiezen en toepassen",
+   "weerstand": "Afhankelijk van het probleem"
+  }
+ },
+ "posities": {
+  "1": "Keeper – Goalkeeper (1)",
+  "2": "Rechtsback – Right-back (2)",
+  "3": "Centrale verdediger – Centre-back (3)",
+  "4": "Centrale verdediger – Centre-back (4)",
+  "5": "Linksback – Left-back (5)",
+  "6": "Controlerende middenvelder – Defensive midfielder (6)",
+  "8": "Centrale middenvelder – Central midfielder (8)",
+  "10": "Aanvallende middenvelder – Attacking midfielder (10)",
+  "7": "Rechtsbuiten – Right winger (7)",
+  "9": "Spits – Centre-forward (9)",
+  "11": "Linksbuiten – Left winger (11)"
+ },
+ "vaardigheden": {
+  "A01": {
+   "code": "A01",
+   "naam": "Passlijn openzetten",
+   "soort": "aanvallen",
+   "status_code": "vastgelegd",
+   "betekenis": "Door uit de lijn van je tegenstander te stappen, maak je de weg vrij voor een pass naar jou.",
+   "rol": "beoogde ontvanger",
+   "p_primair": "P2",
+   "p_ook": [
+    "P1"
+   ],
+   "h_primair": "H5",
+   "h_ook": [
+    "H1"
+   ],
+   "p_h_1_2": "P2 / H5",
+   "verwant": "A07, A11, A22; tegen V01",
+   "beslismoment": "eigen (hoofddefinitie *uit de schaduw*)",
+   "signaal": "Ontvanger stapt zijwaarts uit de schaduwlijn terwijl de bal naar de passer gaat. De lijn is open op het passmoment",
+   "tegenvoorbeeld": "Ontvanger komt naar de bal en neemt zijn man mee; de lijn blijft dicht",
+   "advies": "behouden, hoofddefinitie",
+   "cluster": "Bereikbaar worden",
+   "vergelijkingskaart": null,
+   "trainer": {
+    "wedstrijdmoment": "De 6 staat achter de spits tijdens de opbouw van de 3",
+    "wat_ik_wil_zien": "Stap tijdens de pass schuin buiten de dekking en kijk over de verre schouder",
+    "als_situatie_verandert": "Volgt de spits, laat dan de dribbelroute voor de 3 vrij",
+    "coachvraag": "Wanneer kon de 3 jou écht inspelen?",
+    "waar_ik_op_let": "Is de lijn open bij het passmoment of alleen daarvoor?",
+    "oefenvorm": "4 tegen 2 met keeper naar twee poortjes",
+    "variatie": "Laat de spits kiezen tussen volgen en de as bewaken",
+    "spelerstaal": "Laat je zien naast hem"
+   },
+   "handelingsaccenten": [
+    {
+     "titel": "Kijk achter je",
+     "tekst": "Zoek de tweede verdediger vóór de bal gaat rollen."
+    },
+    {
+     "titel": "Zie de bal",
+     "tekst": "Kijk langs welke schouder van de jager je de bal ziet."
+    },
+    {
+     "titel": "Verander je hoek",
+     "tekst": "Stap schuin opzij terwijl de bal naar je maat gaat."
+    },
+    {
+     "titel": "Sta halfopen",
+     "tekst": "Draai je heupen zodat je ook vooruit kunt kijken."
+    },
+    {
+     "titel": "Blijf helpen",
+     "tekst": "Volgt de jager jou, laat de weg vrij voor de dribbel van 3."
+    }
+   ],
+   "bijschrift_tekening": "6 stapt opzij en opent de lijn voor 3.",
+   "eigen_formulering_nodig": false,
+   "dekking": {
+    "status": "direct",
+    "plekken": {
+     "jaarplanning": [
+      80
+     ],
+     "dcg_weken": [
+      82
+     ],
+     "trainingsweek": [
+      74
+     ],
+     "themales": [
+      84,
+      86
+     ],
+     "p_hoofdstuk": [
+      45,
+      46,
+      48,
+      56
+     ],
+     "woordenboek": [
+      19,
+      25
+     ]
+    },
+    "maanden": [
+     "augustus"
+    ]
+   },
+   "bron_1_2": {
+    "paginas": [
+     102,
+     103
+    ]
+   }
+  },
+  "A02": {
+   "code": "A02",
+   "naam": "Een tegenstander lokken",
+   "soort": "aanvallen",
+   "status_code": "vastgelegd",
+   "betekenis": "Door een verdediger naar je toe te lokken, open je de ruimte die hij eerst afschermde.",
+   "rol": "balbezitter + vrije speler",
+   "p_primair": "P2",
+   "p_ook": [],
+   "h_primair": "H2",
+   "h_ook": [
+    "H1"
+   ],
+   "p_h_1_2": "P2 / H1",
+   "verwant": "A06 (bijna gelijk), A15, A21",
+   "beslismoment": "zelfde als A06",
+   "signaal": "Nu niet te onderscheiden van A06",
+   "tegenvoorbeeld": "—",
+   "advies": "hoofdbegrip *lokken* (05): herschrijven als lokken zonder dribbel (bal vasthouden, rondspelen, keeper); A06 en A21 zijn toepassingen",
+   "cluster": "Lokken",
+   "vergelijkingskaart": null,
+   "trainer": {
+    "wedstrijdmoment": "De 4 krijgt de bal terwijl de spits de 6 afschermt",
+    "wat_ik_wil_zien": "Neem rustig vooruit mee en houd de 6 in beeld. Speel zodra de spits zijn lijn verlaat",
+    "als_situatie_verandert": "Blijft hij staan, win dan zelf terrein tot de volgende keuze",
+    "coachvraag": "Welke ruimte gaf de spits weg toen hij kwam?",
+    "waar_ik_op_let": "Volgt de pass op het uitstappen of ging hij al eerder weg?",
+    "oefenvorm": "3 tegen 2 vanuit een achterlijn",
+    "variatie": "Laat de eerste jager later starten",
+    "spelerstaal": "Laat hem naar jou komen"
+   },
+   "handelingsaccenten": [
+    {
+     "titel": "Vind de vrije speler",
+     "tekst": "Kijk wie achter de eerste jager staat."
+    },
+    {
+     "titel": "Neem de bal mee",
+     "tekst": "Speel de bal kort voor je en houd je hoofd omhoog."
+    },
+    {
+     "titel": "Laat hem kiezen",
+     "tekst": "Nader de jager tot hij je tegemoetkomt."
+    },
+    {
+     "titel": "Speel langs hem",
+     "tekst": "Geef de pass zodra hij de lijn naar je maat verlaat."
+    },
+    {
+     "titel": "Ga zelf door",
+     "tekst": "Blijft hij bij je maat, neem dan de ruimte vóór je."
+    }
+   ],
+   "bijschrift_tekening": "4 lokt de spits. 6 kiest een nieuwe hoek.",
+   "eigen_formulering_nodig": false,
+   "dekking": {
+    "status": "ontbreekt",
+    "plekken": {},
+    "maanden": []
+   },
+   "bron_1_2": {
+    "paginas": [
+     104,
+     105
+    ]
+   }
+  },
+  "A03": {
+   "code": "A03",
+   "naam": "Driehoek maken",
+   "soort": "aanvallen",
+   "status_code": "vastgelegd",
+   "betekenis": "Door op drie verschillende plekken aanspeelbaar te zijn, geven we de speler aan de bal twee passrichtingen.",
+   "rol": "twee helpers",
+   "p_primair": "P2",
+   "p_ook": [
+    "P1"
+   ],
+   "h_primair": "H5",
+   "h_ook": [],
+   "p_h_1_2": "P2 / H5",
+   "verwant": "A17, A18, A07",
+   "beslismoment": "ander (verdeling van de steun)",
+   "signaal": "Twee helpers op verschillende lijnen, niet achter dezelfde jager",
+   "tegenvoorbeeld": "Twee helpers op één lijn",
+   "advies": "behouden",
+   "cluster": null,
+   "vergelijkingskaart": null,
+   "trainer": {
+    "wedstrijdmoment": "De back heeft aan de lijn twee medespelers achter dezelfde jager",
+    "wat_ik_wil_zien": "Bied als 8 schuin binnenin steun terwijl de centrale verdediger achter de bal blijft",
+    "als_situatie_verandert": "Volgt de 8 van de tegenpartij, beweeg dieper zodat de korte steun vrij blijft",
+    "coachvraag": "Welke twee passes kon de back tegelijk spelen?",
+    "waar_ik_op_let": "Zijn beide steunspelers via verschillende lijnen bereikbaar?",
+    "oefenvorm": "3 tegen 2 langs de zijlijn naar een eindvak",
+    "variatie": "Versmal het vak aan de binnenkant",
+    "spelerstaal": "Geef hem twee kanten"
+   },
+   "handelingsaccenten": [
+    {
+     "titel": "Bekijk je maat",
+     "tekst": "Kijk waar de andere speler zonder bal al staat."
+    },
+    {
+     "titel": "Verdeel de ruimte",
+     "tekst": "Komt hij kort, kies dan een plek verder vooruit."
+    },
+    {
+     "titel": "Stap uit de lijn",
+     "tekst": "Zorg dat één verdediger jullie niet allebei afschermt."
+    },
+    {
+     "titel": "Blijf bereikbaar",
+     "tekst": "Kies een afstand waarop de pass je nog kan bereiken."
+    },
+    {
+     "titel": "Vorm opnieuw een driehoek",
+     "tekst": "Verander na je pass van hoek en geef opnieuw steun."
+    }
+   ],
+   "bijschrift_tekening": "2 kan vooruit naar 8 of terug naar 3.",
+   "eigen_formulering_nodig": false,
+   "dekking": {
+    "status": "direct",
+    "plekken": {
+     "jaarplanning": [
+      80
+     ],
+     "themales": [
+      85
+     ]
+    },
+    "maanden": [
+     "augustus"
+    ]
+   },
+   "bron_1_2": {
+    "paginas": [
+     106,
+     107
+    ]
+   }
+  },
+  "A04": {
+   "code": "A04",
+   "naam": "Derde man worden",
+   "soort": "aanvallen",
+   "status_code": "vastgelegd",
+   "betekenis": "Als je de bal via een tweede speler krijgt, kun je achter de druk met je gezicht naar voren verder spelen.",
+   "rol": "derde speler",
+   "p_primair": "P2",
+   "p_ook": [],
+   "h_primair": "H5",
+   "h_ook": [
+    "H1"
+   ],
+   "p_h_1_2": "P2 / H5",
+   "verwant": "A08, A12, A09",
+   "beslismoment": "zelfde als A08, andere rol",
+   "signaal": "Vertrekt vóór de aanname van het tussenstation en ontvangt de kaats met het gezicht vooruit",
+   "tegenvoorbeeld": "Vertrekt na de aanname. Of de combinatie wordt geforceerd terwijl de directe lijn open was (01)",
+   "advies": "behouden, cluster *Derde man*",
+   "cluster": "Derde man",
+   "vergelijkingskaart": null,
+   "trainer": {
+    "wedstrijdmoment": "De 8 is afgeschermd voor de 3. De 6 kan wel ontvangen",
+    "wat_ik_wil_zien": "Beweeg als 8 zodra de bal naar de 6 gaat uit de schaduw van de jager",
+    "als_situatie_verandert": "Draait de 6 zelf vrij, geef hem diepte in plaats van de kaats op te eisen",
+    "coachvraag": "Wanneer vertrok je zodat de 6 je in één keer kon vinden?",
+    "waar_ik_op_let": "Komt de 8 op tijd in het zicht van de 6?",
+    "oefenvorm": "3 tegen 2 naar een doellijn",
+    "variatie": "Laat een jager na de eerste pass van tegenstander wisselen",
+    "spelerstaal": "Word bereikbaar via hem"
+   },
+   "handelingsaccenten": [
+    {
+     "titel": "Lees de eerste pass",
+     "tekst": "Kijk naar wie de balbezitter wil inspelen."
+    },
+    {
+     "titel": "Kijk achter de druk",
+     "tekst": "Zoek de ruimte waar je straks kunt opendraaien."
+    },
+    {
+     "titel": "Verras je tegenstander",
+     "tekst": "Beweeg eerst buiten zijn zicht en versnel dan weg."
+    },
+    {
+     "titel": "Kom op tijd vrij",
+     "tekst": "Laat je zien vóór de tweede speler de bal ontvangt."
+    },
+    {
+     "titel": "Ontvang naar voren",
+     "tekst": "Kies een hoek waarin de kaats direct voor je uit kan."
+    }
+   ],
+   "bijschrift_tekening": "8 komt al vrij terwijl de bal naar 6 rolt.",
+   "eigen_formulering_nodig": true,
+   "dekking": {
+    "status": "direct",
+    "plekken": {
+     "jaarplanning": [
+      80
+     ],
+     "dcg_weken": [
+      82
+     ],
+     "trainingsweek": [
+      74
+     ],
+     "p_hoofdstuk": [
+      48
+     ]
+    },
+    "maanden": [
+     "november"
+    ]
+   },
+   "bron_1_2": {
+    "paginas": [
+     108,
+     109
+    ]
+   }
+  },
+  "A05": {
+   "code": "A05",
+   "naam": "Breedte bieden",
+   "soort": "aanvallen",
+   "status_code": "vastgelegd",
+   "betekenis": "Door het veld breed te maken, rek je de verdediging uit en geef je de balbezitter een uitweg.",
+   "rol": "buitenspeler",
+   "p_primair": "P2",
+   "p_ook": [
+    "P3"
+   ],
+   "h_primair": "H5",
+   "h_ook": [],
+   "p_h_1_2": "P2 / H5",
+   "verwant": "A19, A13/A14, A17",
+   "beslismoment": "ander",
+   "signaal": "Aan de zijlijn, binnen passbereik",
+   "tegenvoorbeeld": "Breed maar onbereikbaar, of met twee spelers op dezelfde lijn",
+   "advies": "behouden",
+   "cluster": null,
+   "vergelijkingskaart": null,
+   "trainer": {
+    "wedstrijdmoment": "De 11 komt naar binnen terwijl het midden al vol staat",
+    "wat_ik_wil_zien": "Ga aan de buitenkant staan waar de passer je nog kan bereiken. Kijk vóór de pass naar binnen",
+    "als_situatie_verandert": "Staat de back al breed, bezet dan een andere hoogte aan de binnenkant",
+    "coachvraag": "Wie kreeg er ruimte toen jij breder ging staan?",
+    "waar_ik_op_let": "Kan de passer de flank bereiken en blijft de as bezet?",
+    "oefenvorm": "4 tegen 4 met twee zijstroken",
+    "variatie": "Haal de stroken weg",
+    "spelerstaal": "Maak het veld groot"
+   },
+   "handelingsaccenten": [
+    {
+     "titel": "Kijk naar binnen",
+     "tekst": "Zie hoeveel tegenstanders al in de as staan."
+    },
+    {
+     "titel": "Kies de vrije flank",
+     "tekst": "Ga naar de zijlijn als je maat binnen blijft."
+    },
+    {
+     "titel": "Houd afstand",
+     "tekst": "Laat ruimte tussen jou en de dichtstbijzijnde verdediger."
+    },
+    {
+     "titel": "Ontvang halfopen",
+     "tekst": "Kijk vóór de pass of je langs de lijn verder kunt."
+    },
+    {
+     "titel": "Benut de reactie",
+     "tekst": "Komt de back naar buiten, zoek de vrije speler binnenin."
+    }
+   ],
+   "bijschrift_tekening": "11 maakt het veld breed naast het blok.",
+   "eigen_formulering_nodig": false,
+   "dekking": {
+    "status": "ontbreekt",
+    "plekken": {},
+    "maanden": []
+   },
+   "bron_1_2": {
+    "paginas": [
+     110,
+     111
+    ]
+   }
+  },
+  "A06": {
+   "code": "A06",
+   "naam": "Indribbelen om te lokken",
+   "soort": "aanvallen",
+   "status_code": "vastgelegd",
+   "betekenis": "Door met de bal vooruit te dribbelen, dwing je een verdediger om zijn plek te verlaten of jou door te laten.",
+   "rol": "opbouwer",
+   "p_primair": "P2",
+   "p_ook": [],
+   "h_primair": "H1",
+   "h_ook": [
+    "H3"
+   ],
+   "p_h_1_2": "P2 / H1",
+   "verwant": "A02, A21",
+   "beslismoment": "zie A02",
+   "signaal": "Wint terrein tot een tegenstander uitstapt en speelt dan langs hem",
+   "tegenvoorbeeld": "Dribbelt door terwijl de medespeler al vrij was",
+   "advies": "behouden (dribbelvariant)",
+   "cluster": "Lokken",
+   "vergelijkingskaart": null,
+   "trainer": {
+    "wedstrijdmoment": "De 3 heeft de bal voor zich en de eerste tegenstander wijkt terug",
+    "wat_ik_wil_zien": "Drijf richting de vrije ruimte met de bal binnen speelafstand. Kijk na ieder contact naar de verdediger",
+    "als_situatie_verandert": "Komt hij naar je toe, speel langs hem. Wijkt hij, blijf terrein winnen",
+    "coachvraag": "Wanneer werd passen beter dan doorlopen?",
+    "waar_ik_op_let": "Blijft de medespeler bereikbaar op het moment van uitstappen?",
+    "oefenvorm": "3 tegen 2 vanuit het midden naar twee doelen",
+    "variatie": "Verander de startdiepte van de verdedigers",
+    "spelerstaal": "Neem de ruimte mee"
+   },
+   "handelingsaccenten": [
+    {
+     "titel": "Kijk vooruit",
+     "tekst": "Zoek de vrije strook tussen jou en de volgende linie."
+    },
+    {
+     "titel": "Win terrein",
+     "tekst": "Neem de bal vooruit mee zolang niemand uitstapt."
+    },
+    {
+     "titel": "Blijf in balans",
+     "tekst": "Houd de bal dichterbij als je de verdediger nadert."
+    },
+    {
+     "titel": "Lees zijn keuze",
+     "tekst": "Kijk of hij jou aanvalt of de pass blijft afschermen."
+    },
+    {
+     "titel": "Speel op tijd",
+     "tekst": "Stapt hij uit, speel dan vóór zijn tackle langs hem."
+    }
+   ],
+   "bijschrift_tekening": "3 wint meters tot de jager uitstapt.",
+   "eigen_formulering_nodig": false,
+   "dekking": {
+    "status": "direct",
+    "plekken": {
+     "jaarplanning": [
+      80
+     ],
+     "themales": [
+      84,
+      94
+     ],
+     "p_hoofdstuk": [
+      50
+     ]
+    },
+    "maanden": [
+     "september"
+    ]
+   },
+   "bron_1_2": {
+    "paginas": [
+     112,
+     113
+    ]
+   }
+  },
+  "A07": {
+   "code": "A07",
+   "naam": "Achter de eerste druk positioneren",
+   "soort": "aanvallen",
+   "status_code": "vastgelegd",
+   "betekenis": "Achter de eerste jagers kun je met één goede pass meerdere tegenstanders uitspelen.",
+   "rol": "ontvanger (6)",
+   "p_primair": "P2",
+   "p_ook": [],
+   "h_primair": "H5",
+   "h_ook": [],
+   "p_h_1_2": "P2 / H5",
+   "verwant": "A01, A11",
+   "beslismoment": "zelfde handeling als A01, andere zone",
+   "signaal": "Ontvangt voorbij de eerste jagers met zicht vooruit",
+   "tegenvoorbeeld": "6 zakt naast de opbouwers; er wordt geen linie overgespeeld",
+   "advies": "variant van A01 (zone 1); toets 05: verandert de tweede linie de les?",
+   "cluster": "Bereikbaar worden",
+   "vergelijkingskaart": null,
+   "trainer": {
+    "wedstrijdmoment": "Twee spitsen jagen op de centrale verdedigers. De 6 zakt naar de bal",
+    "wat_ik_wil_zien": "Blijf als 6 net achter de jagers en beweeg zijwaarts mee met de pass",
+    "als_situatie_verandert": "Sluit de volgende middenvelder aan, maak ruimte voor een kaats via de back",
+    "coachvraag": "Waar kon je staan om met één pass twee spelers voorbij te zijn?",
+    "waar_ik_op_let": "Ontvangt de 6 voorbij de druk met zicht op het vervolg?",
+    "oefenvorm": "Keeper en drie opbouwers tegen twee jagers",
+    "variatie": "Voeg achter de jagers een middenvelder toe",
+    "spelerstaal": "Kijk achter de jagers"
+   },
+   "handelingsaccenten": [
+    {
+     "titel": "Tel de jagers",
+     "tekst": "Kijk wie druk geeft en wie de ruimte erachter bewaakt."
+    },
+    {
+     "titel": "Blijf achter de druk",
+     "tekst": "Zak niet naast de opbouwers als daar al hulp is."
+    },
+    {
+     "titel": "Volg de bal",
+     "tekst": "Schuif opzij tot de bal tussen of langs de jagers kan."
+    },
+    {
+     "titel": "Kijk over je schouder",
+     "tekst": "Zoek de eerstvolgende tegenstander vóór je ontvangt."
+    },
+    {
+     "titel": "Kies je vervolg",
+     "tekst": "Draai door bij ruimte en kaats als iemand doorstapt."
+    }
+   ],
+   "bijschrift_tekening": "6 is tussen beide jagers bereikbaar.",
+   "eigen_formulering_nodig": false,
+   "dekking": {
+    "status": "direct",
+    "plekken": {
+     "jaarplanning": [
+      80
+     ],
+     "dcg_weken": [
+      82
+     ],
+     "p_hoofdstuk": [
+      45
+     ],
+     "woordenboek": [
+      20
+     ]
+    },
+    "maanden": [
+     "oktober"
+    ]
+   },
+   "bron_1_2": {
+    "paginas": [
+     114,
+     115
+    ]
+   }
+  },
+  "A08": {
+   "code": "A08",
+   "naam": "Derde-mancombinatie",
+   "soort": "aanvallen",
+   "status_code": "vastgelegd",
+   "betekenis": "Met twee passes via een tussenstation bereiken we een ploeggenoot die rechtstreeks moeilijk te vinden is.",
+   "rol": "passer en tussenstation",
+   "p_primair": "P2",
+   "p_ook": [
+    "P3"
+   ],
+   "h_primair": "H2",
+   "h_ook": [],
+   "p_h_1_2": "P3 / H2",
+   "verwant": "A04, A12",
+   "beslismoment": "zelfde als A04, andere rol",
+   "signaal": "Twee passes eindigen bij een ontvanger die vooruit kan",
+   "tegenvoorbeeld": "Combinatie terwijl de directe lijn open was",
+   "advies": "behouden, cluster; P2 toevoegen (p. 49)",
+   "cluster": "Derde man",
+   "vergelijkingskaart": null,
+   "trainer": {
+    "wedstrijdmoment": "De 3 ziet de 10 achter een gesloten passlijn. De 8 staat schuin vrij",
+    "wat_ik_wil_zien": "Speel de 8 op de voet waarmee hij naar de 10 kan doorspelen. De 10 verandert tijdens de pass van hoek",
+    "als_situatie_verandert": "Loopt de jager door naar de 10, laat de 8 zelf vooruit draaien",
+    "coachvraag": "Wat moest de eerste pass mogelijk maken?",
+    "waar_ik_op_let": "Leveren twee passes een ontvanger op die vooruit kan?",
+    "oefenvorm": "3 tegen 2 richting een diep eindvak",
+    "variatie": "Laat de laatste verdediger de 10 loslaten",
+    "spelerstaal": "Speel via de vrije speler"
+   },
+   "handelingsaccenten": [
+    {
+     "titel": "Zie de derde speler",
+     "tekst": "Kijk vóór de eerste pass wie er achter de druk vrij kan komen."
+    },
+    {
+     "titel": "Maak de kaats mogelijk",
+     "tekst": "Speel het tussenstation op de voet waarmee hij verder kan."
+    },
+    {
+     "titel": "Beweeg tijdens de pass",
+     "tekst": "De derde speler komt schuin in het zicht van de tweede."
+    },
+    {
+     "titel": "Leg de bal in de loop",
+     "tekst": "Speel zo terug dat de derde speler vooruit kan."
+    },
+    {
+     "titel": "Herken de andere oplossing",
+     "tekst": "Volgt de jager de derde speler, draai dan zelf door."
+    }
+   ],
+   "bijschrift_tekening": "3 speelt via 8 naar de bewegende 10.",
+   "eigen_formulering_nodig": false,
+   "dekking": {
+    "status": "direct",
+    "plekken": {
+     "jaarplanning": [
+      81
+     ],
+     "trainingsweek": [
+      74,
+      76
+     ],
+     "p_hoofdstuk": [
+      48
+     ],
+     "woordenboek": [
+      21
+     ]
+    },
+    "maanden": [
+     "maart"
+    ]
+   },
+   "bron_1_2": {
+    "paginas": [
+     116,
+     117
+    ]
+   }
+  },
+  "A09": {
+   "code": "A09",
+   "naam": "Pass-and-go",
+   "soort": "aanvallen",
+   "status_code": "vastgelegd",
+   "betekenis": "Door na je pass direct door te lopen, kun je achter de uitstappende verdediger opnieuw de bal krijgen.",
+   "rol": "passer",
+   "p_primair": "P3",
+   "p_ook": [
+    "P7 (tegenpartij",
+    "p. 45)"
+   ],
+   "h_primair": "H5",
+   "h_ook": [
+    "H2"
+   ],
+   "p_h_1_2": "P3 / H5",
+   "verwant": "A13, A04",
+   "beslismoment": "ander",
+   "signaal": "Versnelt direct na de pass achter de uitstappende verdediger",
+   "tegenvoorbeeld": "Blijft staan, of loopt door terwijl zijn man meeloopt",
+   "advies": "behouden; p. 119 zin herstellen",
+   "cluster": null,
+   "vergelijkingskaart": null,
+   "trainer": {
+    "wedstrijdmoment": "De 7 speelt binnen naar de 8. De back stapt naar de bal",
+    "wat_ik_wil_zien": "Versnel direct achter de uitstappende back en blijf zichtbaar voor de",
+    "als_situatie_verandert": "Loopt de back mee, rem dan af en bied steun naast de bal",
+    "coachvraag": "Waar kon de 8 jou terugvinden?",
+    "waar_ik_op_let": "Verplaatst de passer zich voordat de 8 vast komt te staan?",
+    "oefenvorm": "2 tegen 1 met een teruglopende tweede verdediger",
+    "variatie": "Laat de tweede verdediger eerder vertrekken",
+    "spelerstaal": "Speel en ga weer"
+   },
+   "handelingsaccenten": [
+    {
+     "titel": "Kijk voorbij je man",
+     "tekst": "Zoek ruimte achter hem voordat je inspeelt."
+    },
+    {
+     "titel": "Speel strak in",
+     "tekst": "Geef je maat de kans om direct terug te spelen."
+    },
+    {
+     "titel": "Vertrek na je pass",
+     "tekst": "Versnel langs de schouder van je tegenstander."
+    },
+    {
+     "titel": "Vraag de bal vooruit",
+     "tekst": "Wijs naar de ruimte waar je hem wilt ontvangen."
+    },
+    {
+     "titel": "Blijf aanspeelbaar",
+     "tekst": "Loopt je man mee, rem af en geef schuin steun."
+    }
+   ],
+   "bijschrift_tekening": "7 speelt in en sprint achter de back.",
+   "eigen_formulering_nodig": false,
+   "dekking": {
+    "status": "indirect",
+    "plekken": {
+     "p_hoofdstuk": [
+      45
+     ]
+    },
+    "maanden": []
+   },
+   "bron_1_2": {
+    "paginas": [
+     118,
+     119
+    ]
+   }
+  },
+  "A10": {
+   "code": "A10",
+   "naam": "Diepte aanvallen",
+   "soort": "aanvallen",
+   "status_code": "vastgelegd",
+   "betekenis": "Met een loopactie achter de laatste lijn geven we de passer een weg naar het doel.",
+   "rol": "diepste loper",
+   "p_primair": "P3",
+   "p_ook": [
+    "P8b"
+   ],
+   "h_primair": "H5",
+   "h_ook": [],
+   "p_h_1_2": "P3 / H5",
+   "verwant": "A20, A22, A27; tegen V13, V15",
+   "beslismoment": "ander",
+   "signaal": "Start als de passer vrij vooruit kan en staat bij de pass niet buitenspel",
+   "tegenvoorbeeld": "Start terwijl de passer onder druk staat",
+   "advies": "behouden",
+   "cluster": null,
+   "vergelijkingskaart": null,
+   "trainer": {
+    "wedstrijdmoment": "De balbezitter kijkt op en de laatste verdediger stapt door",
+    "wat_ik_wil_zien": "Start vanuit het zicht van de passer schuin achter de lijn en stem je vertrek af op de pass",
+    "als_situatie_verandert": "Krijgt de passer druk, breek af en kom kort voor steun",
+    "coachvraag": "Wanneer kon hij de bal achter de lijn geven?",
+    "waar_ik_op_let": "Zijn vertrek en pass op elkaar afgestemd en blijft de loper bij de pass onside?",
+    "oefenvorm": "4 tegen 4 met keeper en buitenspellijn",
+    "variatie": "Laat de verdediging zelf de lijnhoogte kiezen",
+    "spelerstaal": "Kijk eerst of hij kan spelen"
+   },
+   "handelingsaccenten": [
+    {
+     "titel": "Zoek de ruimte",
+     "tekst": "Kijk waar de laatste verdediger en de keeper staan."
+    },
+    {
+     "titel": "Lees de passer",
+     "tekst": "Start als hij tijd heeft om vooruit te kijken."
+    },
+    {
+     "titel": "Let op buitenspel",
+     "tekst": "Kijk langs de lijn en vertrek op tijd zonder buitenspel te staan."
+    },
+    {
+     "titel": "Loop schuin weg",
+     "tekst": "Kom uit de rug van je man in de baan van de pass."
+    },
+    {
+     "titel": "Breek af bij druk",
+     "tekst": "Kom weer in beeld als je maat niet diep kan spelen."
+    }
+   ],
+   "bijschrift_tekening": "9 start op tijd en gaat diep.",
+   "eigen_formulering_nodig": false,
+   "dekking": {
+    "status": "indirect",
+    "plekken": {
+     "p_hoofdstuk": [
+      62
+     ]
+    },
+    "maanden": []
+   },
+   "bron_1_2": {
+    "paginas": [
+     120,
+     121
+    ]
+   }
+  },
+  "A11": {
+   "code": "A11",
+   "naam": "Tussen de linies vrijkomen",
+   "soort": "aanvallen",
+   "status_code": "vastgelegd",
+   "betekenis": "Tussen middenveld en verdediging kun je de bal ontvangen achter de ene linie en de volgende aanvallen.",
+   "rol": "10",
+   "p_primair": "P2",
+   "p_ook": [],
+   "h_primair": "H5",
+   "h_ook": [
+    "H1"
+   ],
+   "p_h_1_2": "P2 / H5",
+   "verwant": "A01, A07; tegen V08",
+   "beslismoment": "zelfde handeling als A01, andere zone",
+   "signaal": "Ontvangt achter de middenveldlinie met zicht op de laatste lijn",
+   "tegenvoorbeeld": "Staat tussen de linies, maar in de schaduw",
+   "advies": "variant van A01 (zone 2); toets 05 zoals A07",
+   "cluster": "Bereikbaar worden",
+   "vergelijkingskaart": null,
+   "trainer": {
+    "wedstrijdmoment": "De 10 staat tussen twee linies maar achter een middenvelder",
+    "wat_ik_wil_zien": "Verplaats je enkele passen opzij en kijk vóór ontvangst naar de centrale verdediger",
+    "als_situatie_verandert": "Stapt die door, kaats en laat een ander de vrijgekomen diepte benutten",
+    "coachvraag": "Wat zag je achter je voordat de bal kwam?",
+    "waar_ik_op_let": "Is er na ontvangst ruimte voor de gekozen vervolgactie?",
+    "oefenvorm": "4 tegen 4 met twee verdedigende linies",
+    "variatie": "Laat een verdediger doordekken",
+    "spelerstaal": "Zoek het gat tussen hen"
+   },
+   "handelingsaccenten": [
+    {
+     "titel": "Zoek het gat",
+     "tekst": "Kijk tussen welke twee tegenstanders de pass kan komen."
+    },
+    {
+     "titel": "Kijk achter je",
+     "tekst": "Zie of een verdediger naar je toe wil stappen."
+    },
+    {
+     "titel": "Blijf uit de schaduw",
+     "tekst": "Schuif mee als de balbezitter opzij beweegt."
+    },
+    {
+     "titel": "Open je lichaam",
+     "tekst": "Zet je voeten zo dat je ook het doel kunt zien."
+    },
+    {
+     "titel": "Speel met de druk",
+     "tekst": "Draai vrij door of kaats op een speler met zicht vooruit."
+    }
+   ],
+   "bijschrift_tekening": "10 zoekt ruimte tussen twee linies.",
+   "eigen_formulering_nodig": false,
+   "dekking": {
+    "status": "ontbreekt",
+    "plekken": {},
+    "maanden": []
+   },
+   "bron_1_2": {
+    "paginas": [
+     122,
+     123
+    ]
+   }
+  },
+  "A12": {
+   "code": "A12",
+   "naam": "Kaatsen onder druk",
+   "soort": "aanvallen",
+   "status_code": "vastgelegd",
+   "betekenis": "Met een kaats speel je een ploeggenoot direct vrij wanneer je zelf met de rug naar het doel onder druk staat.",
+   "rol": "ontvanger met de rug naar het doel",
+   "p_primair": "P1",
+   "p_ook": [],
+   "h_primair": "H4",
+   "h_ook": [
+    "H2"
+   ],
+   "p_h_1_2": "P1 / H2",
+   "verwant": "A04/A08 (tussenstation); tegen V04",
+   "beslismoment": "eigen",
+   "signaal": "Eén contact naar een steunspeler die verder kan",
+   "tegenvoorbeeld": "Kaatst terwijl wegdraaien vrij was (p. 46)",
+   "advies": "behouden; H4 toevoegen (p. 24, 45)",
+   "cluster": "Derde man",
+   "vergelijkingskaart": null,
+   "trainer": {
+    "wedstrijdmoment": "De spits krijgt een harde inspeelbal met een verdediger in de rug",
+    "wat_ik_wil_zien": "Zet het lichaam tussen bal en druk. Leg met gedoseerd contact af op de steunspeler",
+    "als_situatie_verandert": "Is de steunspeler gedekt, scherm af tot een nieuwe passhoek ontstaat",
+    "coachvraag": "Op welke voet kon je maat meteen verder?",
+    "waar_ik_op_let": "Kan de steunspeler door zonder de bal eerst te herstellen?",
+    "oefenvorm": "3 tegen 2 met aanspeelpunt voorin",
+    "variatie": "Wijzig de kant van de steunspeler",
+    "spelerstaal": "Leg hem klaar voor je maat"
+   },
+   "handelingsaccenten": [
+    {
+     "titel": "Voel waar de druk zit",
+     "tekst": "Kijk vóór de pass over je schouder."
+    },
+    {
+     "titel": "Zoek steun",
+     "tekst": "Zie wie schuin achter je in de bal komt."
+    },
+    {
+     "titel": "Bescherm de bal",
+     "tekst": "Houd je lichaam tussen de verdediger en de bal."
+    },
+    {
+     "titel": "Doseer het contact",
+     "tekst": "Leg de bal met één aanraking voor de juiste voet."
+    },
+    {
+     "titel": "Draai weg na de kaats",
+     "tekst": "Maak meteen ruimte voor de volgende pass."
+    }
+   ],
+   "bijschrift_tekening": "9 kaatst naar 6 en draait weg.",
+   "eigen_formulering_nodig": false,
+   "dekking": {
+    "status": "direct",
+    "plekken": {
+     "jaarplanning": [
+      80
+     ],
+     "dcg_weken": [
+      82
+     ],
+     "themales": [
+      88
+     ],
+     "p_hoofdstuk": [
+      45,
+      46,
+      62
+     ],
+     "woordenboek": [
+      24
+     ]
+    },
+    "maanden": [
+     "oktober",
+     "december",
+     "januari"
+    ]
+   },
+   "bron_1_2": {
+    "paginas": [
+     124,
+     125
+    ]
+   }
+  },
+  "A13": {
+   "code": "A13",
+   "naam": "Overlap maken",
+   "soort": "aanvallen",
+   "status_code": "vastgelegd",
+   "betekenis": "Met een overlap loop je buiten je ploeggenoot om. De back moet kiezen tussen jou en de speler met de bal.",
+   "rol": "back, buitenste loper",
+   "p_primair": "P3",
+   "p_ook": [],
+   "h_primair": "H5",
+   "h_ook": [],
+   "p_h_1_2": "P3 / H5",
+   "verwant": "A14, T01, A17, A09",
+   "beslismoment": "zelfde als A14 (keuze van de route)",
+   "signaal": "Loopt buitenom, achter de balbezitter langs",
+   "tegenvoorbeeld": "Kruist de dribbelroute",
+   "advies": "behouden; variant onder T01 (bij AZ één vaardigheid)",
+   "cluster": "Over- of underlap",
+   "vergelijkingskaart": "T01",
+   "trainer": {
+    "wedstrijdmoment": "De rechtsbuiten neemt de bal mee naar binnen en de buitenbaan opent",
+    "wat_ik_wil_zien": "Versnel als back buitenom zodra de buitenspeler controle heeft. Kijk of de pass langs de lijn kan",
+    "als_situatie_verandert": "Volgt de verdediger jouw loopactie, laat de buitenspeler zelf naar binnen gaan",
+    "coachvraag": "Wat leverde jouw loopactie op zonder de bal te krijgen?",
+    "waar_ik_op_let": "Ontstaan er twee verschillende routes naar voren?",
+    "oefenvorm": "3 tegen 2 vanaf de flank naar doel",
+    "variatie": "Laat de verdediger de buitenbaan eerst vrijlaten en dan sluiten",
+    "spelerstaal": "Ga buitenom als hij binnenkomt"
+   },
+   "handelingsaccenten": [
+    {
+     "titel": "Herken de ruimte",
+     "tekst": "Kijk of de buitenspeler naar binnen gaat en de lijn vrijkomt."
+    },
+    {
+     "titel": "Kies het moment",
+     "tekst": "Versnel zodra je maat de bal onder controle heeft."
+    },
+    {
+     "titel": "Ga achter hem langs",
+     "tekst": "Kruis zijn dribbelroute niet en blijf binnen de zijlijn."
+    },
+    {
+     "titel": "Maak een passhoek",
+     "tekst": "Loop schuin voorbij de verdediger en laat je horen."
+    },
+    {
+     "titel": "Lees de back",
+     "tekst": "Volgt hij jou, blijf dan doorlopen zodat je maat binnen kan versnellen."
+    }
+   ],
+   "bijschrift_tekening": "2 gaat achter 7 langs en komt buitenom.",
+   "eigen_formulering_nodig": false,
+   "dekking": {
+    "status": "indirect",
+    "plekken": {},
+    "maanden": []
+   },
+   "bron_1_2": {
+    "paginas": [
+     126,
+     127
+    ]
+   }
+  },
+  "A14": {
+   "code": "A14",
+   "naam": "Underlap maken",
+   "soort": "aanvallen",
+   "status_code": "vastgelegd",
+   "betekenis": "Met een underlap loop je binnendoor in de opening tussen de back en de centrale verdediger.",
+   "rol": "binnenste loper",
+   "p_primair": "P3",
+   "p_ook": [],
+   "h_primair": "H5",
+   "h_ook": [],
+   "p_h_1_2": "P3 / H5",
+   "verwant": "A13, T01",
+   "beslismoment": "zelfde als A13",
+   "signaal": "Loopt binnendoor tussen back en centrale verdediger; de looplijn blijft gescheiden",
+   "tegenvoorbeeld": "Loopt in de dribbelroute",
+   "advies": "behouden; variant onder T01 (bij AZ één vaardigheid)",
+   "cluster": "Over- of underlap",
+   "vergelijkingskaart": "T01",
+   "trainer": {
+    "wedstrijdmoment": "De 7 houdt de zijlijn breed en de ruimte tussen back en centrale verdediger opent",
+    "wat_ik_wil_zien": "Versnel vanuit de tweede lijn binnendoor en laat de balbezitter ruimte om zelf te dribbelen",
+    "als_situatie_verandert": "Sluit het gat, blijf dan schuin achter de bal aanspeelbaar",
+    "coachvraag": "Wie hield de buitenkant vrij voor jou?",
+    "waar_ik_op_let": "Blijft de looplijn gescheiden van die van de balbezitter?",
+    "oefenvorm": "3 tegen 2 met brede start van de 7",
+    "variatie": "Laat de centrale verdediger dichter bij de back starten",
+    "spelerstaal": "Ga door het gat binnenin"
+   },
+   "handelingsaccenten": [
+    {
+     "titel": "Houd de flank vrij",
+     "tekst": "Laat de buitenspeler breed aan de bal blijven."
+    },
+    {
+     "titel": "Vind de opening",
+     "tekst": "Kijk of de back naar buiten stapt en er binnen ruimte ontstaat."
+    },
+    {
+     "titel": "Vertrek op tijd",
+     "tekst": "Start zodra je maat naar binnen kan spelen."
+    },
+    {
+     "titel": "Loop achter de back",
+     "tekst": "Versnel schuin door het gat en blijf in het zicht van de passer."
+    },
+    {
+     "titel": "Geef het moment aan",
+     "tekst": "Wijs waar de bal moet komen en roep zodra de lijn open is."
+    }
+   ],
+   "bijschrift_tekening": "2 loopt door het gat tussen back en centrum.",
+   "eigen_formulering_nodig": false,
+   "dekking": {
+    "status": "indirect",
+    "plekken": {},
+    "maanden": []
+   },
+   "bron_1_2": {
+    "paginas": [
+     128,
+     129
+    ]
+   }
+  },
+  "A15": {
+   "code": "A15",
+   "naam": "Je pass verbergen",
+   "soort": "aanvallen",
+   "status_code": "vastgelegd",
+   "betekenis": "Door een andere pass te laten zien dan je speelt, kun je een tegenstander uit de echte passlijn lokken.",
+   "rol": "passer met meerdere opties",
+   "p_primair": "P2",
+   "p_ook": [],
+   "h_primair": "H2",
+   "h_ook": [],
+   "p_h_1_2": "P2 / H2",
+   "verwant": "A02",
+   "beslismoment": "ander",
+   "signaal": "Verdediger verplaatst zich op de lichaamsoriëntatie; de pass gaat door de andere lijn",
+   "tegenvoorbeeld": "Schijnbeweging terwijl de lijn al open was",
+   "advies": "behouden; hoog leerniveau",
+   "cluster": null,
+   "vergelijkingskaart": null,
+   "trainer": {
+    "wedstrijdmoment": "De 6 heeft twee opties en de tegenstander reageert op zijn schouders",
+    "wat_ik_wil_zien": "Toon één passrichting met je lichaam en speel met een kort contact door de andere opening",
+    "als_situatie_verandert": "Reageert hij niet, gebruik dan de eerste open lijn zonder extra schijnbeweging",
+    "coachvraag": "Aan welke beweging zag je dat hij je geloofde?",
+    "waar_ik_op_let": "Verplaatst de jager zich en blijft de pass nauwkeurig?",
+    "oefenvorm": "3 tegen 1 naar twee ontvangers",
+    "variatie": "Geef de jager een andere invalshoek",
+    "spelerstaal": "Laat hem de andere kant zien"
+   },
+   "handelingsaccenten": [
+    {
+     "titel": "Zoek twee opties",
+     "tekst": "Weet vóór ontvangst naar wie je links en rechts kunt spelen."
+    },
+    {
+     "titel": "Toon één richting",
+     "tekst": "Kijk naar de eerste speler en draai je schouders mee."
+    },
+    {
+     "titel": "Let op zijn voeten",
+     "tekst": "Zie of de verdediger naar die kant stapt."
+    },
+    {
+     "titel": "Verander laat van richting",
+     "tekst": "Speel met een korte beweging door de nieuwe opening."
+    },
+    {
+     "titel": "Houd het eenvoudig",
+     "tekst": "Reageert hij niet, gebruik dan de lijn die open bleef."
+    }
+   ],
+   "bijschrift_tekening": "6 kijkt naar 8 en speelt naar 10.",
+   "eigen_formulering_nodig": false,
+   "dekking": {
+    "status": "ontbreekt",
+    "plekken": {},
+    "maanden": []
+   },
+   "bron_1_2": {
+    "paginas": [
+     130,
+     131
+    ]
+   }
+  },
+  "A16": {
+   "code": "A16",
+   "naam": "Versnellen na het uitspelen van druk",
+   "soort": "aanvallen",
+   "status_code": "vastgelegd",
+   "betekenis": "Na het uitspelen van druk versnellen we voordat de tegenstanders weer tussen ons en hun doel staan.",
+   "rol": "ontvanger voorbij de druk",
+   "p_primair": "P3",
+   "p_ook": [
+    "P8b"
+   ],
+   "h_primair": "H1",
+   "h_ook": [
+    "H3"
+   ],
+   "p_h_1_2": "P3 / H1",
+   "verwant": "A10, A19",
+   "beslismoment": "ander",
+   "signaal": "Tempo omhoog in de eerste contacten na ontvangst",
+   "tegenvoorbeeld": "Wacht of speelt terug terwijl er ruimte is",
+   "advies": "behouden",
+   "cluster": null,
+   "vergelijkingskaart": null,
+   "trainer": {
+    "wedstrijdmoment": "De 8 ontvangt achter de eerste druk en een middenvelder sprint terug",
+    "wat_ik_wil_zien": "Neem het eerste contact in de open ruimte en verhoog het tempo vóór de tegenstander herstelt",
+    "als_situatie_verandert": "Staat een ploeggenoot verder vrij, versnel het spel met een pass",
+    "coachvraag": "Wie kon nog terugkomen als je wachtte?",
+    "waar_ik_op_let": "Wordt de open ruimte benut vóór de terugkeer van de jager?",
+    "oefenvorm": "3 tegen 2 met een herstellende jager",
+    "variatie": "Verkort de terugloopafstand",
+    "spelerstaal": "Gebruik de ruimte nu"
+   },
+   "handelingsaccenten": [
+    {
+     "titel": "Kijk vóór ontvangst",
+     "tekst": "Zoek de vrije ruimte achter de eerste jager."
+    },
+    {
+     "titel": "Raak vooruit",
+     "tekst": "Leg het eerste contact buiten zijn bereik."
+    },
+    {
+     "titel": "Verhoog je tempo",
+     "tekst": "Zet direct een paar snelle passen in de vrije ruimte."
+    },
+    {
+     "titel": "Laat anderen meelopen",
+     "tekst": "De spelers naast je bieden breedte en diepte."
+    },
+    {
+     "titel": "Speel de snellere optie",
+     "tekst": "Staat iemand al verder vrij, geef de bal in zijn loop."
+    }
+   ],
+   "bijschrift_tekening": "8 versnelt voordat de jager terug is.",
+   "eigen_formulering_nodig": false,
+   "dekking": {
+    "status": "direct",
+    "plekken": {
+     "dcg_weken": [
+      82
+     ],
+     "p_hoofdstuk": [
+      45,
+      62
+     ]
+    },
+    "maanden": []
+   },
+   "bron_1_2": {
+    "paginas": [
+     132,
+     133
+    ]
+   }
+  },
+  "A17": {
+   "code": "A17",
+   "naam": "Roteren",
+   "soort": "aanvallen",
+   "status_code": "vastgelegd",
+   "betekenis": "Bij een rotatie nemen spelers elkaars ruimte of taak over. Zo openen we een weg vooruit en blijven we klaar voor balverlies.",
+   "rol": "initiatiefnemer en overnemer",
+   "p_primair": "P2",
+   "p_ook": [],
+   "h_primair": "H5",
+   "h_ook": [],
+   "p_h_1_2": "P2 / H5",
+   "verwant": "A13, A14, A03, V23",
+   "beslismoment": "ander (teamhandeling)",
+   "signaal": "Breedte, diepte of steun wordt binnen enkele seconden overgenomen",
+   "tegenvoorbeeld": "Twee spelers op dezelfde lijn; niemand neemt de taak over",
+   "advies": "behouden; sjabloon voor clusters; onderscheid met A27: hier neemt iemand een functie over (05)",
+   "cluster": null,
+   "vergelijkingskaart": null,
+   "trainer": {
+    "wedstrijdmoment": "3 kan vooruit spelen. 7 komt naar binnen en 2 ziet een vrije buitenbaan.",
+    "wat_ik_wil_zien": "2 neemt de breedte over. 8 komt schuin onder de bal. 6 blijft bereikbaar en bewaakt de as.",
+    "als_situatie_verandert": "Blijft 7 breed of staat 3 onder druk, dan blijft 2 eerst aanspeelbaar in de buurt.",
+    "coachvraag": "Wie hield ons breed en wie kon helpen als de bal verloren ging?",
+    "waar_ik_op_let": "Kan 3 vooruit én terugspelen? Wie sluit de eerste counterroute als de pass mislukt?",
+    "oefenvorm": "4 tegen 4 met twee poorten per achterlijn. Scoor door een poort te dribbelen. Speel door na balverlies.",
+    "variatie": "Laat de back van de tegenpartij eerst volgen en daarna zelf kiezen. Is roteren nog zinvol?",
+    "spelerstaal": "Jij gaat, ik neem over."
+   },
+   "handelingsaccenten": [
+    {
+     "titel": "Kijk vóór je vertrekt",
+     "tekst": "Zie wie breed blijft, wie diep staat en wie de ruimte achter de bal bewaakt."
+    },
+    {
+     "titel": "Geef een teken",
+     "tekst": "Kom naar binnen als de buitenkant vrijkomt voor je back. Kijk of hij kan gaan."
+    },
+    {
+     "titel": "Stem af",
+     "tekst": "Start buitenom als de vleugel naar binnen komt. Blijft hij breed, geef dan steun onder de bal."
+    },
+    {
+     "titel": "Neem de taak over",
+     "tekst": "Kom schuin achter de aanval zodat de passer terug kan en de tegenstander niet vrij kan uitbreken."
+    },
+    {
+     "titel": "Kijk opnieuw",
+     "tekst": "Blijf staan als jij de enige vrije uitweg bent. Verdeel na de actie opnieuw de ruimte."
+    }
+   ],
+   "bijschrift_tekening": "7 komt binnen, 2 gaat buitenom en 8 biedt steun.",
+   "eigen_formulering_nodig": false,
+   "dekking": {
+    "status": "indirect",
+    "plekken": {
+     "woordenboek": [
+      19,
+      28,
+      29,
+      30,
+      31
+     ]
+    },
+    "maanden": []
+   },
+   "bron_1_2": {
+    "paginas": [
+     134,
+     135
+    ]
+   }
+  },
+  "A18": {
+   "code": "A18",
+   "naam": "Overtal creëren aan de balkant",
+   "soort": "aanvallen",
+   "status_code": "vastgelegd",
+   "betekenis": "Door op het juiste moment bij te sluiten maken we aan de balkant van twee tegen twee een drie tegen twee.",
+   "rol": "aansluitende speler",
+   "p_primair": "P3",
+   "p_ook": [],
+   "h_primair": "H5",
+   "h_ook": [],
+   "p_h_1_2": "P3 / H5",
+   "verwant": "A03, A19, A21",
+   "beslismoment": "ander",
+   "signaal": "3 tegen 2 aan de flank met behoud van de terugpass",
+   "tegenvoorbeeld": "Te vol (\"te vol\" → A19)",
+   "advies": "behouden",
+   "cluster": null,
+   "vergelijkingskaart": null,
+   "trainer": {
+    "wedstrijdmoment": "De back en buitenspeler staan aan de zijlijn tegenover twee verdedigers",
+    "wat_ik_wil_zien": "Sluit als 8 schuin aan met zicht op de andere flank. Houd afstand tot beide medespelers",
+    "als_situatie_verandert": "Komt een derde verdediger mee, zoek dan de vrije kant via de achterste speler",
+    "coachvraag": "Wanneer werd het aan deze kant te vol?",
+    "waar_ik_op_let": "Ontstaat een vrije speler en blijft terugspelen mogelijk?",
+    "oefenvorm": "5 tegen 5 met brede doelen",
+    "variatie": "Sta een extra verdediger toe om door te schuiven",
+    "spelerstaal": "Maak er drie tegen twee van"
+   },
+   "handelingsaccenten": [
+    {
+     "titel": "Tel aan de balkant",
+     "tekst": "Kijk wie van je ploeg vaststaat bij de zijlijn."
+    },
+    {
+     "titel": "Sluit schuin aan",
+     "tekst": "Kom vanuit het midden in een nieuwe passhoek."
+    },
+    {
+     "titel": "Houd afstand",
+     "tekst": "Blijf buiten het bereik van de verdediger van je maat."
+    },
+    {
+     "titel": "Speel de vrije speler in",
+     "tekst": "Kijk welke tegenstander naar je toe komt."
+    },
+    {
+     "titel": "Houd de andere kant open",
+     "tekst": "Komt er nog een jager, verplaats via de speler achter de bal."
+    }
+   ],
+   "bijschrift_tekening": "8 maakt aan de flank drie tegen twee.",
+   "eigen_formulering_nodig": false,
+   "dekking": {
+    "status": "ontbreekt",
+    "plekken": {},
+    "maanden": []
+   },
+   "bron_1_2": {
+    "paginas": [
+     136,
+     137
+    ]
+   }
+  },
+  "A19": {
+   "code": "A19",
+   "naam": "Spel verplaatsen naar de vrije kant",
+   "soort": "aanvallen",
+   "status_code": "vastgelegd",
+   "betekenis": "We trekken de tegenstander naar één kant en brengen de bal naar een ploeggenoot met meer ruimte aan de overkant.",
+   "rol": "passer en verre speler",
+   "p_primair": "P3",
+   "p_ook": [
+    "P2",
+    "P8b"
+   ],
+   "h_primair": "H2",
+   "h_ook": [],
+   "p_h_1_2": "P3 / H2",
+   "verwant": "A05, A18; tegen V10, V07",
+   "beslismoment": "ander",
+   "signaal": "De bal is aan de vrije kant vóór de tegenstander kantelt",
+   "tegenvoorbeeld": "Wissel terwijl vooruit spelen kon",
+   "advies": "behouden",
+   "cluster": null,
+   "vergelijkingskaart": null,
+   "trainer": {
+    "wedstrijdmoment": "Drie tegenstanders sluiten de rechterkant af en links blijft een speler vrij",
+    "wat_ik_wil_zien": "Kijk vóór ontvangst naar de andere kant en speel via de as of direct naar de vrije voet",
+    "als_situatie_verandert": "Wordt de diagonale lijn onderschept, gebruik een tussenstation achter de bal",
+    "coachvraag": "Hoe kreeg de verre speler tijd om vooruit te gaan?",
+    "waar_ik_op_let": "Bereikt de bal de andere kant vóór de tegenstander kantelt?",
+    "oefenvorm": "5 tegen 5 naar twee brede doeltjes",
+    "variatie": "Vergroot de onderlinge afstand tussen de doelen",
+    "spelerstaal": "Kijk aan de overkant"
+   },
+   "handelingsaccenten": [
+    {
+     "titel": "Kijk naar de verre kant",
+     "tekst": "Zoek de vrije buitenspeler voordat je ontvangt."
+    },
+    {
+     "titel": "Blijf daar breed",
+     "tekst": "De verre speler wacht buiten het drukke gebied."
+    },
+    {
+     "titel": "Open naar de overkant",
+     "tekst": "Neem de bal mee weg van de eerste jager."
+    },
+    {
+     "titel": "Kies de route",
+     "tekst": "Speel direct als het kan of gebruik een vrij tussenstation."
+    },
+    {
+     "titel": "Versnel na de wissel",
+     "tekst": "Neem op de vrije flank de eerste bal vooruit mee."
+    }
+   ],
+   "bijschrift_tekening": "6 verplaatst via het midden naar 11.",
+   "eigen_formulering_nodig": false,
+   "dekking": {
+    "status": "direct",
+    "plekken": {
+     "jaarplanning": [
+      81
+     ],
+     "p_hoofdstuk": [
+      45,
+      62
+     ]
+    },
+    "maanden": [
+     "maart"
+    ]
+   },
+   "bron_1_2": {
+    "paginas": [
+     138,
+     139
+    ]
+   }
+  },
+  "A20": {
+   "code": "A20",
+   "naam": "Uit de rug van een verdediger bewegen",
+   "soort": "aanvallen",
+   "status_code": "vastgelegd",
+   "betekenis": "Door uit de rug van je tegenstander te vertrekken, zie jij de bal terwijl hij jou even kwijt is.",
+   "rol": "loper",
+   "p_primair": "P4",
+   "p_ook": [
+    "P2"
+   ],
+   "h_primair": "H5",
+   "h_ook": [],
+   "p_h_1_2": "P4 / H5",
+   "verwant": "A22, A23, A24, A10",
+   "beslismoment": "familie *loskomen*, ander signaal",
+   "signaal": "Start op het moment dat de verdediger naar de bal kijkt",
+   "tegenvoorbeeld": "Start terwijl de verdediger hem ziet",
+   "advies": "behouden",
+   "cluster": null,
+   "vergelijkingskaart": null,
+   "trainer": {
+    "wedstrijdmoment": "De verdediger draait zijn hoofd naar de voorzetgever en verliest de spits uit zicht",
+    "wat_ik_wil_zien": "Start aan de blinde kant en versnel in de ruimte die de verdediger niet meer ziet",
+    "als_situatie_verandert": "Kijkt hij opnieuw naar jou, verander de loophoek en kom voor hem",
+    "coachvraag": "Op welk moment zag hij jou niet meer?",
+    "waar_ik_op_let": "Komt de aanvaller los op het moment van de pass?",
+    "oefenvorm": "2 tegen 2 voor doel met een aangever",
+    "variatie": "Verplaats de aangever naar de andere flank",
+    "spelerstaal": "Ga als hij naar de bal kijkt"
+   },
+   "handelingsaccenten": [
+    {
+     "titel": "Kies zijn blinde kant",
+     "tekst": "Ga schuin achter de schouder van de verdediger staan."
+    },
+    {
+     "titel": "Houd de bal in beeld",
+     "tekst": "Verander van plek als je de passer niet meer ziet."
+    },
+    {
+     "titel": "Lees zijn hoofdbeweging",
+     "tekst": "Versnel zodra hij naar de bal kijkt."
+    },
+    {
+     "titel": "Kruis zijn looplijn",
+     "tekst": "Kom vóór hem of ga juist achter hem de diepte in."
+    },
+    {
+     "titel": "Laat je zien",
+     "tekst": "Kom vrij op het moment dat je maat kan passen."
+    }
+   ],
+   "bijschrift_tekening": "9 verdwijnt achter de verre schouder.",
+   "eigen_formulering_nodig": false,
+   "dekking": {
+    "status": "ontbreekt",
+    "plekken": {},
+    "maanden": []
+   },
+   "bron_1_2": {
+    "paginas": [
+     140,
+     141
+    ]
+   }
+  },
+  "A21": {
+   "code": "A21",
+   "naam": "Een verdediger lokken in 2 tegen 1",
+   "soort": "aanvallen",
+   "status_code": "vastgelegd",
+   "betekenis": "In een twee tegen één lok je de verdediger naar je toe zodat je maat met ruimte verder kan.",
+   "rol": "balbezitter en tweede aanvaller",
+   "p_primair": "P3",
+   "p_ook": [],
+   "h_primair": "H3",
+   "h_ook": [
+    "H2"
+   ],
+   "p_h_1_2": "P3 / H2",
+   "verwant": "A06, A02",
+   "beslismoment": "ander (overtal)",
+   "signaal": "Pass op het moment dat de verdediger kiest, of zelf door als hij de pass afdekt",
+   "tegenvoorbeeld": "Te vroeg (verdediger loopt door) of te laat",
+   "advies": "behouden; H3 toevoegen (p. 23, 50)",
+   "cluster": "Lokken",
+   "vergelijkingskaart": null,
+   "trainer": {
+    "wedstrijdmoment": "Twee aanvallers naderen één verdediger met ruimte aan weerszijden",
+    "wat_ik_wil_zien": "Drijf op de verdediger af tot hij een kant kiest. Speel op tijd buiten zijn bereik",
+    "als_situatie_verandert": "Blijft hij de pass afsluiten, ga dan zelf door richting doel",
+    "coachvraag": "Wat deed zijn eerste stap met jouw keuze?",
+    "waar_ik_op_let": "Behoudt de vrije aanvaller tempo na de pass?",
+    "oefenvorm": "2 tegen 1 op doel met keeper",
+    "variatie": "Laat een terugkerende verdediger aansluiten",
+    "spelerstaal": "Laat hem kiezen"
+   },
+   "handelingsaccenten": [
+    {
+     "titel": "Maak het veld breed",
+     "tekst": "De speler zonder bal blijft buiten het bereik van de verdediger."
+    },
+    {
+     "titel": "Drijf op hem af",
+     "tekst": "Ga richting zijn binnenste schouder en houd de bal dichtbij."
+    },
+    {
+     "titel": "Wacht op zijn stap",
+     "tekst": "Laat hem kiezen tussen jou en de ander."
+    },
+    {
+     "titel": "Speel buiten bereik",
+     "tekst": "Geef de bal vóór je maat zodra de verdediger naar jou komt."
+    },
+    {
+     "titel": "Ga zelf",
+     "tekst": "Blijft hij de pass afdekken, versnel dan richting doel."
+    }
+   ],
+   "bijschrift_tekening": "8 lokt de verdediger en geeft mee aan 7.",
+   "eigen_formulering_nodig": false,
+   "dekking": {
+    "status": "direct",
+    "plekken": {
+     "jaarplanning": [
+      80
+     ],
+     "trainingsweek": [
+      74
+     ],
+     "themales": [
+      87
+     ],
+     "p_hoofdstuk": [
+      45,
+      50
+     ],
+     "woordenboek": [
+      23
+     ]
+    },
+    "maanden": [
+     "september"
+    ]
+   },
+   "bron_1_2": {
+    "paginas": [
+     142,
+     143
+    ]
+   }
+  },
+  "A22": {
+   "code": "A22",
+   "naam": "Vooractie maken",
+   "soort": "aanvallen",
+   "status_code": "vastgelegd",
+   "betekenis": "Met een eerste beweging lok je je bewaker weg van de plek waar je de bal wilt krijgen.",
+   "rol": "speler die wil loskomen",
+   "p_primair": "P2",
+   "p_ook": [
+    "P4"
+   ],
+   "h_primair": "H5",
+   "h_ook": [],
+   "p_h_1_2": "P2 / H5",
+   "verwant": "A20, A01; techniek 16 (p. 66)",
+   "beslismoment": "familie *loskomen*, ander middel",
+   "signaal": "Eerst weg, dan los op het passmoment",
+   "tegenvoorbeeld": "Vooractie zonder verdediger in de buurt",
+   "advies": "behouden; verwijzen naar accent 16",
+   "cluster": null,
+   "vergelijkingskaart": null,
+   "trainer": {
+    "wedstrijdmoment": "De 9 staat met een verdediger dichtbij en de 8 kan bijna passen",
+    "wat_ik_wil_zien": "Zet eerst enkele passen van de gewenste ruimte af. Verander van tempo als de verdediger volgt",
+    "als_situatie_verandert": "Blijft hij staan, benut dan de ruimte van je eerste beweging",
+    "coachvraag": "Wat deed je tegenstander na jouw eerste stap?",
+    "waar_ik_op_let": "Is de speler vrij bij de pass in plaats van pas erna?",
+    "oefenvorm": "2 tegen 2 met centrale aangever",
+    "variatie": "Wissel de afstand tussen aangever en spits",
+    "spelerstaal": "Eerst weg en dan los"
+   },
+   "handelingsaccenten": [
+    {
+     "titel": "Bepaal je eindplek",
+     "tekst": "Zoek eerst de vrije hoek voor de pass."
+    },
+    {
+     "titel": "Neem je man mee",
+     "tekst": "Beweeg een paar passen van die plek af."
+    },
+    {
+     "titel": "Voel zijn reactie",
+     "tekst": "Kijk of hij zijn gewicht naar jouw kant verplaatst."
+    },
+    {
+     "titel": "Wissel van tempo",
+     "tekst": "Zet krachtig af en kom los als de passer opkijkt."
+    },
+    {
+     "titel": "Gebruik de eerste ruimte",
+     "tekst": "Volgt hij niet, blijf dan bereikbaar waar je al staat."
+    }
+   ],
+   "bijschrift_tekening": "9 start diep en komt dan in de bal.",
+   "eigen_formulering_nodig": false,
+   "dekking": {
+    "status": "ontbreekt",
+    "plekken": {},
+    "maanden": []
+   },
+   "bron_1_2": {
+    "paginas": [
+     144,
+     145
+    ]
+   }
+  },
+  "A23": {
+   "code": "A23",
+   "naam": "Eerste paal aanvallen",
+   "soort": "aanvallen",
+   "status_code": "vastgelegd",
+   "betekenis": "Door vóór je verdediger naar de eerste paal te versnellen, kun je de voorzet als eerste raken.",
+   "rol": "loper bij de nabije paal",
+   "p_primair": "P4",
+   "p_ook": [],
+   "h_primair": "H5",
+   "h_ook": [
+    "H6"
+   ],
+   "p_h_1_2": "P4 / H5",
+   "verwant": "A24, A25, T02; tegen V19",
+   "beslismoment": "zelfde (zones verdelen), andere rol",
+   "signaal": "Raakt de bal vóór de verdediger in de nabije zone",
+   "tegenvoorbeeld": "Twee lopers naar dezelfde paal",
+   "advies": "behouden; variant onder T02 (bij AZ één vaardigheid)",
+   "cluster": "Scoringszone",
+   "vergelijkingskaart": "T02",
+   "trainer": {
+    "wedstrijdmoment": "De buitenspeler kan voorzetten en de spits staat naast de centrale verdediger",
+    "wat_ik_wil_zien": "Versnel schuin vóór de verdediger naar de nabije paal als de aangever opkijkt",
+    "als_situatie_verandert": "Is de route al bezet, houd ruimte voor een teruggetrokken bal",
+    "coachvraag": "Wanneer moest je versnellen om tegelijk met de bal aan te komen?",
+    "waar_ik_op_let": "Bereikt de loper de voorzet in beweging zonder te vroeg stil te staan?",
+    "oefenvorm": "3 tegen 2 met flankaanvoer en keeper",
+    "variatie": "Laat de aangever vroeg of laat voorzetten",
+    "spelerstaal": "Kom vóór je man"
+   },
+   "handelingsaccenten": [
+    {
+     "titel": "Zoek je man",
+     "tekst": "Begin net buiten zijn zicht en houd de bal in beeld."
+    },
+    {
+     "titel": "Laat ruimte voor je",
+     "tekst": "Blijf even weg van de plek waar de bal moet komen."
+    },
+    {
+     "titel": "Lees de voorzet",
+     "tekst": "Versnel wanneer de aangever de bal klaarlegt."
+    },
+    {
+     "titel": "Kom vóór de verdediger",
+     "tekst": "Snijd schuin naar de paal aan de kant van de bal."
+    },
+    {
+     "titel": "Raak in beweging",
+     "tekst": "Blijf tussen de palen en stuur de bal richting doel."
+    }
+   ],
+   "bijschrift_tekening": "9 versnelt vóór zijn man naar de eerste paal.",
+   "eigen_formulering_nodig": false,
+   "dekking": {
+    "status": "indirect",
+    "plekken": {
+     "p_hoofdstuk": [
+      52
+     ]
+    },
+    "maanden": []
+   },
+   "bron_1_2": {
+    "paginas": [
+     146,
+     147
+    ]
+   }
+  },
+  "A24": {
+   "code": "A24",
+   "naam": "Tweede paal aanvallen",
+   "soort": "aanvallen",
+   "status_code": "vastgelegd",
+   "betekenis": "Bij de tweede paal benut je de ruimte achter de verdedigers die naar de bal toe bewegen.",
+   "rol": "verre loper",
+   "p_primair": "P4",
+   "p_ook": [],
+   "h_primair": "H5",
+   "h_ook": [
+    "H6"
+   ],
+   "p_h_1_2": "P4 / H5",
+   "verwant": "A23, A25, T02",
+   "beslismoment": "zelfde als A23",
+   "signaal": "Komt achter de naar de bal bewegende verdedigers",
+   "tegenvoorbeeld": "Loopt te vroeg in en wordt gezien",
+   "advies": "behouden; variant onder T02 (bij AZ één vaardigheid)",
+   "cluster": "Scoringszone",
+   "vergelijkingskaart": "T02",
+   "trainer": {
+    "wedstrijdmoment": "De bal komt van rechts en beide verdedigers trekken naar de eerste paal",
+    "wat_ik_wil_zien": "Blijf als 11 aan de verre kant uit het zicht en versnel bij de voorzet naar de tweede paal",
+    "als_situatie_verandert": "Wordt de bal kort teruggelegd, bied steun voor de volgende actie",
+    "coachvraag": "Wie zag jou nog toen de bal werd voorgegeven?",
+    "waar_ik_op_let": "Is de verre zone bezet zonder dat beide lopers elkaar kruisen?",
+    "oefenvorm": "3 tegen 2 met twee lopers voor doel",
+    "variatie": "Wissel de kant van de aanvoer",
+    "spelerstaal": "Blijf aan de verre kant"
+   },
+   "handelingsaccenten": [
+    {
+     "titel": "Kijk langs de lijn",
+     "tekst": "Zie wie naar de eerste paal gaat."
+    },
+    {
+     "titel": "Blijf uit het zicht",
+     "tekst": "Wacht aan de verre schouder van de laatste verdediger."
+    },
+    {
+     "titel": "Bewaar de afstand",
+     "tekst": "Laat de ruimte bij de tweede paal eerst open."
+    },
+    {
+     "titel": "Val de voorzet aan",
+     "tekst": "Kom bij de pass schuin naar binnen tussen de palen."
+    },
+    {
+     "titel": "Blijf klaar",
+     "tekst": "Reageer ook als de eerste loper de bal alleen maar raakt."
+    }
+   ],
+   "bijschrift_tekening": "11 valt de verre paal aan achter de verdediging.",
+   "eigen_formulering_nodig": false,
+   "dekking": {
+    "status": "indirect",
+    "plekken": {
+     "p_hoofdstuk": [
+      52
+     ]
+    },
+    "maanden": []
+   },
+   "bron_1_2": {
+    "paginas": [
+     148,
+     149
+    ]
+   }
+  },
+  "A25": {
+   "code": "A25",
+   "naam": "Vrij voor de teruggetrokken voorzet",
+   "soort": "aanvallen",
+   "status_code": "vastgelegd",
+   "betekenis": "Bij een teruggetrokken voorzet blijf je achter de eerste lopers vrij voor een schot uit de tweede lijn.",
+   "rol": "speler achter de lopers",
+   "p_primair": "P4",
+   "p_ook": [
+    "P5"
+   ],
+   "h_primair": "H5",
+   "h_ook": [
+    "H6"
+   ],
+   "p_h_1_2": "P4 / H5",
+   "verwant": "A23, A24, T02; tegen V20",
+   "beslismoment": "zelfde als A23",
+   "signaal": "Remt af achter de eerste lopers en heeft een vrije schotkans",
+   "tegenvoorbeeld": "Loopt mee tot bij de keeper",
+   "advies": "behouden; variant onder T02 (bij AZ één vaardigheid)",
+   "cluster": "Scoringszone",
+   "vergelijkingskaart": "T02",
+   "trainer": {
+    "wedstrijdmoment": "De buitenspeler haalt de achterlijn en de laatste lijn zakt tot bij de keeper",
+    "wat_ik_wil_zien": "Rem als 10 af achter de eerste lopers en open je lichaam naar de bal",
+    "als_situatie_verandert": "Komt een middenvelder terug in de passlijn, stap dan zijwaarts uit zijn schaduw",
+    "coachvraag": "Waar ontstond ruimte toen iedereen naar doel liep?",
+    "waar_ik_op_let": "Ontvangt de speler met vrij zicht op doel?",
+    "oefenvorm": "4 tegen 3 met een achterlijnactie",
+    "variatie": "Laat een extra middenvelder terugkomen",
+    "spelerstaal": "Blijf even achter de lopers"
+   },
+   "handelingsaccenten": [
+    {
+     "titel": "Lees de dribbel",
+     "tekst": "Kijk of je maat de achterlijn kan halen."
+    },
+    {
+     "titel": "Laat de spitsen gaan",
+     "tekst": "Geef de eerste en tweede paal aan de diepe lopers."
+    },
+    {
+     "titel": "Rem op tijd",
+     "tekst": "Blijf achter de verdedigers die naar hun eigen doel sprinten."
+    },
+    {
+     "titel": "Maak de terugpass vrij",
+     "tekst": "Stap opzij als een middenvelder de lijn afschermt."
+    },
+    {
+     "titel": "Sta klaar voor het schot",
+     "tekst": "Draai naar de bal en houd het doel in beeld."
+    }
+   ],
+   "bijschrift_tekening": "10 blijft achter de lopers vrij voor de terugpass.",
+   "eigen_formulering_nodig": false,
+   "dekking": {
+    "status": "indirect",
+    "plekken": {
+     "p_hoofdstuk": [
+      52
+     ]
+    },
+    "maanden": []
+   },
+   "bron_1_2": {
+    "paginas": [
+     150,
+     151
+    ]
+   }
+  },
+  "A26": {
+   "code": "A26",
+   "naam": "Het juiste schotmoment herkennen",
+   "soort": "aanvallen",
+   "status_code": "vastgelegd",
+   "betekenis": "Door te schieten zodra de lijn naar het doel open is, voorkom je dat een verdediger nog kan blokkeren.",
+   "rol": "schutter",
+   "p_primair": "P5",
+   "p_ook": [],
+   "h_primair": "H6",
+   "h_ook": [
+    "H1"
+   ],
+   "p_h_1_2": "P5 / H6",
+   "verwant": "A28; tegen V16",
+   "beslismoment": "eigen",
+   "signaal": "Schiet terwijl de lijn open is",
+   "tegenvoorbeeld": "Een extra contact sluit de lijn",
+   "advies": "behouden",
+   "cluster": null,
+   "vergelijkingskaart": null,
+   "trainer": {
+    "wedstrijdmoment": "De spits ontvangt voor doel terwijl een verdediger de schietlijn nadert",
+    "wat_ik_wil_zien": "Kijk naar keeper en blokkade. Werk direct af als het venster sluit",
+    "als_situatie_verandert": "Is het schot al geblokkeerd, verleg de bal met één contact of bedien een vrije speler",
+    "coachvraag": "Wat veranderde er door nog een keer te raken?",
+    "waar_ik_op_let": "Was de schietlijn open bij de keuze, ongeacht de uitkomst?",
+    "oefenvorm": "2 tegen 1 met keeper en wisselende aanvoer",
+    "variatie": "Verander de hoek van de verdediger",
+    "spelerstaal": "Is er nu een gaatje?"
+   },
+   "handelingsaccenten": [
+    {
+     "titel": "Kijk naar de keeper",
+     "tekst": "Zoek de vrije kant vóór je de bal ontvangt."
+    },
+    {
+     "titel": "Zie het blok",
+     "tekst": "Kijk met welk been de verdediger de lijn kan sluiten."
+    },
+    {
+     "titel": "Leg de bal schietklaar",
+     "tekst": "Raak opzij als je daarmee de schietlijn opent."
+    },
+    {
+     "titel": "Bepaal het moment",
+     "tekst": "Schiet direct wanneer een extra contact de kans laat verdwijnen."
+    },
+    {
+     "titel": "Blijf een maat zien",
+     "tekst": "Is de lijn dicht, bedien dan de vrijstaande aanvaller."
+    }
+   ],
+   "bijschrift_tekening": "9 legt opzij en schiet langs het blok.",
+   "eigen_formulering_nodig": false,
+   "dekking": {
+    "status": "direct",
+    "plekken": {
+     "jaarplanning": [
+      80,
+      81
+     ],
+     "dcg_weken": [
+      82
+     ],
+     "p_hoofdstuk": [
+      45,
+      54
+     ],
+     "woordenboek": [
+      26
+     ]
+    },
+    "maanden": [
+     "december",
+     "april"
+    ]
+   },
+   "bron_1_2": {
+    "paginas": [
+     152,
+     153
+    ]
+   }
+  },
+  "A27": {
+   "code": "A27",
+   "naam": "Ruimte maken voor een medespeler",
+   "soort": "aanvallen",
+   "status_code": "vastgelegd",
+   "betekenis": "Door een verdediger mee te nemen open je de weg naar doel voor een ploeggenoot.",
+   "rol": "lokloper",
+   "p_primair": "P4",
+   "p_ook": [
+    "P3"
+   ],
+   "h_primair": "H5",
+   "h_ook": [],
+   "p_h_1_2": "P4 / H5",
+   "verwant": "A10, A20; p. 12 *wegblijven*",
+   "beslismoment": "ander",
+   "signaal": "Verdediger volgt; de tweede loper benut de ruimte",
+   "tegenvoorbeeld": "Loopt weg terwijl niemand de ruimte gebruikt",
+   "advies": "behouden; variant *Ruimte laten voor het duel* toevoegen; geen rotatie als niemand een taak overneemt (05)",
+   "cluster": null,
+   "vergelijkingskaart": null,
+   "trainer": {
+    "wedstrijdmoment": "De spits staat in de looproute van een opkomende middenvelder",
+    "wat_ik_wil_zien": "Beweeg weg uit de centrale strook en kijk of de verdediger je volgt",
+    "als_situatie_verandert": "Blijft hij in de as, vraag de bal in de ruimte die hij vrijlaat",
+    "coachvraag": "Wie had voordeel van jouw loopactie?",
+    "waar_ik_op_let": "Kan de tweede loper de vrijgekomen ruimte tijdig gebruiken?",
+    "oefenvorm": "3 tegen 2 met een loper uit de tweede lijn",
+    "variatie": "Laat de verdediger kiezen tussen volgen en blijven",
+    "spelerstaal": "Maak de weg vrij voor je maat"
+   },
+   "handelingsaccenten": [
+    {
+     "titel": "Kijk achter je",
+     "tekst": "Zie wie vanuit de tweede lijn naar voren komt."
+    },
+    {
+     "titel": "Vertrek uit zijn baan",
+     "tekst": "Loop schuin weg uit de ruimte die hij nodig heeft."
+    },
+    {
+     "titel": "Neem je man mee",
+     "tekst": "Blijf dreigend zodat de verdediger moet kiezen."
+    },
+    {
+     "titel": "Laat de loper aansluiten",
+     "tekst": "De tweede speler versnelt pas als het gat opengaat."
+    },
+    {
+     "titel": "Blijf zelf een optie",
+     "tekst": "Volgt de verdediger niet, vraag dan de bal in je eigen ruimte."
+    }
+   ],
+   "bijschrift_tekening": "9 neemt zijn man mee. 8 komt door de as.",
+   "eigen_formulering_nodig": false,
+   "dekking": {
+    "status": "ontbreekt",
+    "plekken": {},
+    "maanden": []
+   },
+   "bron_1_2": {
+    "paginas": [
+     154,
+     155
+    ]
+   }
+  },
+  "A28": {
+   "code": "A28",
+   "naam": "Anticiperen op de tweede bal",
+   "soort": "aanvallen",
+   "status_code": "vastgelegd",
+   "betekenis": "Door al vóór het schot een plek voor de tweede bal te kiezen, kun je na een redding opnieuw scoren.",
+   "rol": "speler rond de scoringszone",
+   "p_primair": "P5",
+   "p_ook": [],
+   "h_primair": "H5",
+   "h_ook": [
+    "H6"
+   ],
+   "p_h_1_2": "P5 / H6",
+   "verwant": "A25; tegen V20",
+   "beslismoment": "eigen",
+   "signaal": "Staat vóór de redding op een bruikbare plek, buiten de schietlijn",
+   "tegenvoorbeeld": "Staat in de schietlijn",
+   "advies": "behouden; H5 toevoegen",
+   "cluster": null,
+   "vergelijkingskaart": null,
+   "trainer": {
+    "wedstrijdmoment": "Een schot kan terugkomen van de keeper of een verdediger",
+    "wat_ik_wil_zien": "Ga buiten de eerste schietlijn staan en reageer op de richting van de terugkomende bal",
+    "als_situatie_verandert": "Krijgt de tegenstander controle, sluit dan meteen de eerste pass af",
+    "coachvraag": "Waar kon de bal terugkomen?",
+    "waar_ik_op_let": "Beweegt de speler al vóór de redding naar een bruikbare plek?",
+    "oefenvorm": "3 tegen 2 met keeper en doorlopend spel",
+    "variatie": "Varieer de schiethoek",
+    "spelerstaal": "Blijf meedoen na het schot"
+   },
+   "handelingsaccenten": [
+    {
+     "titel": "Lees de schiethoek",
+     "tekst": "Kijk waar de keeper of verdediger de bal kan raken."
+    },
+    {
+     "titel": "Blijf uit de lijn",
+     "tekst": "Geef de schutter vrij zicht op doel."
+    },
+    {
+     "titel": "Verdeel de ruimte",
+     "tekst": "Kies de andere kant dan de eerste loper."
+    },
+    {
+     "titel": "Reageer op het contact",
+     "tekst": "Beweeg mee zodra de bal van richting verandert."
+    },
+    {
+     "titel": "Handel direct",
+     "tekst": "Schiet bij een vrije lijn of sluit bij balverlies de eerste pass."
+    }
+   ],
+   "bijschrift_tekening": "11 is onderweg als de keeper de bal loslaat.",
+   "eigen_formulering_nodig": false,
+   "dekking": {
+    "status": "direct",
+    "plekken": {
+     "jaarplanning": [
+      81
+     ],
+     "p_hoofdstuk": [
+      45,
+      54
+     ],
+     "woordenboek": [
+      19
+     ]
+    },
+    "maanden": [
+     "april"
+    ]
+   },
+   "bron_1_2": {
+    "paginas": [
+     156,
+     157
+    ]
+   }
+  },
+  "V01": {
+   "code": "V01",
+   "naam": "Passlijn dichtzetten",
+   "soort": "verdedigen",
+   "status_code": "vastgelegd",
+   "betekenis": "Door een passlijn dicht te zetten nemen we de tegenstander aan de bal een afspeelmogelijkheid weg. Zo voorkomen we dat hij via die speler vooruit speelt.",
+   "rol": "speler tussen bal en ontvanger",
+   "p_primair": "P6",
+   "p_ook": [],
+   "h_primair": "Collectief verdedigen",
+   "h_ook": [],
+   "p_h_1_2": "P6 / H7",
+   "verwant": "V08, V22, V03; tegen A01",
+   "beslismoment": "eigen (hoofddefinitie)",
+   "signaal": "Ontvanger is via deze lijn niet bereikbaar, ook als de passer zich verplaatst",
+   "tegenvoorbeeld": "Kijkt alleen naar de bal; de ontvanger in zijn rug komt vrij (p. 56)",
+   "advies": "behouden, hoofddefinitie; spelerstaal herschrijven",
+   "cluster": "Passlijn dicht",
+   "vergelijkingskaart": null,
+   "trainer": {
+    "wedstrijdmoment": "De spits van de tegenpartij biedt zich centraal achter onze 6 aan",
+    "wat_ik_wil_zien": "Stap als 6 tussen passer en spits. Kijk over je schouder en schuif mee met de bal",
+    "als_situatie_verandert": "Is de pass al onderweg, verklein dan de ruimte bij de ontvanger",
+    "coachvraag": "Welke pass maakte jij moeilijk?",
+    "waar_ik_op_let": "Blijft de lijn dicht als de balbezitter zijwaarts beweegt?",
+    "oefenvorm": "3 tegen 3 met diep aanspeelpunt",
+    "variatie": "Laat het aanspeelpunt vrij van kant wisselen",
+    "spelerstaal": "Houd hun spits achter je"
+   },
+   "handelingsaccenten": [
+    {
+     "titel": "Creëer een verdedigende uitgangspositie",
+     "tekst": "Sta goed ingedraaid, licht op je voorvoeten en klaar om te reageren."
+    },
+    {
+     "titel": "Herken de afspeelopties vooruit",
+     "tekst": "Kijk over je schouder naar de tegenstanders in je rug."
+    },
+    {
+     "titel": "Lees de bedoeling van de balbezitter",
+     "tekst": "Let op zijn blik, lichaamshouding en eerste balcontact."
+    },
+    {
+     "titel": "Blijf tussen de bal en de afspeeloptie",
+     "tekst": "Pas je positie aan zodra de bal of de ontvanger beweegt."
+    },
+    {
+     "titel": "Communiceer effectief",
+     "tekst": "Coach de medespeler voor je en luister naar de medespeler achter je."
+    }
+   ],
+   "bijschrift_tekening": "6 stapt tussen de bal en de diepe speler.",
+   "eigen_formulering_nodig": true,
+   "dekking": {
+    "status": "direct",
+    "plekken": {
+     "jaarplanning": [
+      81
+     ],
+     "themales": [
+      84,
+      91
+     ],
+     "p_hoofdstuk": [
+      45,
+      48,
+      56
+     ],
+     "woordenboek": [
+      19
+     ]
+    },
+    "maanden": [
+     "mei"
+    ]
+   },
+   "bron_1_2": {
+    "paginas": [
+     158,
+     159
+    ]
+   }
+  },
+  "V02": {
+   "code": "V02",
+   "naam": "Tegenstander naar een kant dwingen",
+   "soort": "verdedigen",
+   "status_code": "vastgelegd",
+   "betekenis": "Door één route af te schermen, sturen we de tegenstander naar de kant waar we samen kunnen jagen.",
+   "rol": "eerste verdediger",
+   "p_primair": "P6",
+   "p_ook": [
+    "P7"
+   ],
+   "h_primair": "H7",
+   "h_ook": [],
+   "p_h_1_2": "P6 / H7",
+   "verwant": "V03, V18, V12, T03",
+   "beslismoment": "ander",
+   "signaal": "De bal gaat naar de gekozen kant, waar steun staat",
+   "tegenvoorbeeld": "Stuurt naar een kant zonder steun",
+   "advies": "behouden",
+   "cluster": "Ruimte verkleinen",
+   "vergelijkingskaart": "T03",
+   "trainer": {
+    "wedstrijdmoment": "De centrale verdediger ontvangt en onze buitenspeler staat klaar om op de flank te jagen",
+    "wat_ik_wil_zien": "Benader vanaf de as en laat alleen de geplande buitenkant open",
+    "als_situatie_verandert": "Is er geen steun aan de buitenkant, vertraag dan en houd de as dicht",
+    "coachvraag": "Wie stond klaar aan de kant die je openliet?",
+    "waar_ik_op_let": "Gaat de bal naar de gekozen kant met steun in de buurt?",
+    "oefenvorm": "4 tegen 4 met twee uitgangen",
+    "variatie": "Verplaats de steunspeler naar de andere kant",
+    "spelerstaal": "Laat hem naar onze hulp spelen"
+   },
+   "handelingsaccenten": [
+    {
+     "titel": "Kies samen de kant",
+     "tekst": "Kijk waar je ploeggenoten klaarstaan om te helpen."
+    },
+    {
+     "titel": "Begin aan de binnenkant",
+     "tekst": "Zet je lichaam tussen de bal en de as."
+    },
+    {
+     "titel": "Laat één weg open",
+     "tekst": "Benader schuin zodat de pass naar de zijlijn mogelijk blijft."
+    },
+    {
+     "titel": "Ga mee met de pass",
+     "tekst": "Sluit de weg terug als je maat druk op de ontvanger zet."
+    },
+    {
+     "titel": "Herstel bij een kap",
+     "tekst": "Kom terug voor de bal als hij toch naar binnen draait."
+    }
+   ],
+   "bijschrift_tekening": "9 sluit binnen af. 7 wacht bij de zijlijn.",
+   "eigen_formulering_nodig": false,
+   "dekking": {
+    "status": "indirect",
+    "plekken": {
+     "p_hoofdstuk": [
+      45
+     ]
+    },
+    "maanden": []
+   },
+   "bron_1_2": {
+    "paginas": [
+     160,
+     161
+    ]
+   }
+  },
+  "V03": {
+   "code": "V03",
+   "naam": "Drukzetten vanuit een gebogen looplijn",
+   "soort": "verdedigen",
+   "status_code": "vastgelegd",
+   "betekenis": "Met een gebogen looplijn geef je druk en houd je tegelijk een tweede tegenstander uit het spel.",
+   "rol": "jager",
+   "p_primair": "P6",
+   "p_ook": [],
+   "h_primair": "H7",
+   "h_ook": [],
+   "p_h_1_2": "P6 / H7",
+   "verwant": "V01, V02",
+   "beslismoment": "techniek voor V01 + V02",
+   "signaal": "De terugpass blijft dicht tijdens het drukzetten",
+   "tegenvoorbeeld": "Rechte looplijn; de terugpass is open",
+   "advies": "behouden (of variant van V02)",
+   "cluster": null,
+   "vergelijkingskaart": null,
+   "trainer": {
+    "wedstrijdmoment": "De spits wil de centrale verdediger storen en de terugpass naar de andere centrale verdediger verhinderen",
+    "wat_ik_wil_zien": "Loop met een boog vanuit de terugpasslijn naar de bal. Rem af bij aankomst",
+    "als_situatie_verandert": "Speelt hij al terug, herstel dan de centrale positie voor een volgende poging",
+    "coachvraag": "Welke lijn sloot je onderweg af?",
+    "waar_ik_op_let": "Kan de opbouwer met één pass alsnog terug naar de andere kant?",
+    "oefenvorm": "Keeper en twee opbouwers tegen twee jagers",
+    "variatie": "Verander de positie van de keeper",
+    "spelerstaal": "Neem die pass mee in je loopje"
+   },
+   "handelingsaccenten": [
+    {
+     "titel": "Kies de pass die je wilt sluiten",
+     "tekst": "Kijk eerst waar de andere opbouwer staat."
+    },
+    {
+     "titel": "Begin naast de rechte lijn",
+     "tekst": "Zet je eerste passen richting de afspeeloptie."
+    },
+    {
+     "titel": "Buig af naar de bal",
+     "tekst": "Houd de speler die je afschermt achter je."
+    },
+    {
+     "titel": "Rem de laatste meters af",
+     "tekst": "Blijf in balans als de balbezitter plotseling kapt."
+    },
+    {
+     "titel": "Houd de boog gesloten",
+     "tekst": "Verplaats mee als hij de bal naar zijn andere voet legt."
+    }
+   ],
+   "bijschrift_tekening": "9 loopt in een boog en sluit de terugpass.",
+   "eigen_formulering_nodig": false,
+   "dekking": {
+    "status": "indirect",
+    "plekken": {
+     "p_hoofdstuk": [
+      56
+     ]
+    },
+    "maanden": []
+   },
+   "bron_1_2": {
+    "paginas": [
+     162,
+     163
+    ]
+   }
+  },
+  "V04": {
+   "code": "V04",
+   "naam": "Drukmoment herkennen",
+   "soort": "verdedigen",
+   "status_code": "vastgelegd",
+   "betekenis": "Als we op het juiste moment jagen, bereiken we de balbezitter voordat hij weer vooruit kan spelen.",
+   "rol": "eerste verdediger",
+   "p_primair": "P7",
+   "p_ook": [],
+   "h_primair": "H7",
+   "h_ook": [],
+   "p_h_1_2": "P7 / H7",
+   "verwant": "V21; tegen A12, A09",
+   "beslismoment": "zelfde signaal als V21, andere fase",
+   "signaal": "Versnelt bij een los contact of een stuiterbal en remt bij controle",
+   "tegenvoorbeeld": "Duikt in terwijl de bal onder controle is",
+   "advies": "behouden; verwijzen naar V21",
+   "cluster": null,
+   "vergelijkingskaart": null,
+   "trainer": {
+    "wedstrijdmoment": "De back ontvangt een stuiterende bal vlak bij de zijlijn",
+    "wat_ik_wil_zien": "Versnel tijdens de slechte aanname en rem af als de bal weer onder controle komt",
+    "als_situatie_verandert": "Kom je te laat, sluit dan de binnenkant en wacht op steun",
+    "coachvraag": "Wat zag je vóór je begon te jagen?",
+    "waar_ik_op_let": "Start de versnelling bij een zichtbaar signaal en kan de speler nog remmen?",
+    "oefenvorm": "3 tegen 3 in een flankvak",
+    "variatie": "Wissel strakke en stuiterende inspeelballen af",
+    "spelerstaal": "Ga als de bal van zijn voet is"
+   },
+   "handelingsaccenten": [
+    {
+     "titel": "Herken de aanleiding",
+     "tekst": "Let op een terugspeelbal, stuiterbal of te grote aanname."
+    },
+    {
+     "titel": "Controleer je steun",
+     "tekst": "Kijk of een maat de volgende pass kan afsluiten."
+    },
+    {
+     "titel": "Vertrek tijdens de pass",
+     "tekst": "Versnel al voordat de ontvanger de bal onder controle heeft."
+    },
+    {
+     "titel": "Pas je snelheid aan",
+     "tekst": "Rem als hij de bal weer dichtbij heeft."
+    },
+    {
+     "titel": "Val de losse bal aan",
+     "tekst": "Stap in als je eerder bij de bal kunt zijn."
+    }
+   ],
+   "bijschrift_tekening": "7 vertrekt terwijl de bal naar de back gaat.",
+   "eigen_formulering_nodig": false,
+   "dekking": {
+    "status": "direct",
+    "plekken": {
+     "jaarplanning": [
+      80
+     ],
+     "themales": [
+      84,
+      90
+     ],
+     "p_hoofdstuk": [
+      45,
+      46,
+      58
+     ]
+    },
+    "maanden": [
+     "november"
+    ]
+   },
+   "bron_1_2": {
+    "paginas": [
+     164,
+     165
+    ]
+   }
+  },
+  "V05": {
+   "code": "V05",
+   "naam": "Samen doordekken",
+   "soort": "verdedigen",
+   "status_code": "vastgelegd",
+   "betekenis": "Wanneer één speler druk geeft, sluiten de anderen door naar de volgende ontvangers. Zo kan de tegenstander moeilijk onder onze druk uitspelen.",
+   "rol": "volgende verdedigers",
+   "p_primair": "P7",
+   "p_ook": [
+    "P6"
+   ],
+   "h_primair": "Collectief verdedigen",
+   "h_ook": [],
+   "p_h_1_2": "P6 / H7",
+   "verwant": "V10, T03, V06",
+   "beslismoment": "ander",
+   "signaal": "De volgende ontvangers zijn gedekt terwijl de pass onderweg is",
+   "tegenvoorbeeld": "De jager staat alleen",
+   "advies": "behouden; P7 primair",
+   "cluster": "Ruimte verkleinen",
+   "vergelijkingskaart": "T03",
+   "trainer": {
+    "wedstrijdmoment": "Onze spits jaagt door op de 3 en de tegenstander zoekt zijn vrije 6",
+    "wat_ik_wil_zien": "Sluit als middenvelder aan op de 6 terwijl de volgende speler rugdekking geeft",
+    "als_situatie_verandert": "Ontbreekt dekking achter je, scherm de lijn af en meld dat je blijft",
+    "coachvraag": "Wie nam jouw ruimte over toen je ging?",
+    "waar_ik_op_let": "Sluiten de volgende spelers aan zonder centraal een vrije route te laten?",
+    "oefenvorm": "4 tegen 4 vanuit de opbouw",
+    "variatie": "Laat een opbouwer uitzakken naast de keeper",
+    "spelerstaal": "Ga mee als je maat gaat"
+   },
+   "handelingsaccenten": [
+    {
+     "titel": "Zie de eerste jager",
+     "tekst": "Kijk welke richting hij de balbezitter op stuurt."
+    },
+    {
+     "titel": "Vind je volgende man",
+     "tekst": "Zoek de ontvanger die via die kant bereikbaar wordt."
+    },
+    {
+     "titel": "Schuif tijdens de pass",
+     "tekst": "Verklein de afstand voordat de bal aankomt."
+    },
+    {
+     "titel": "Regel de rugdekking",
+     "tekst": "Laat de speler achter je weten dat je doorstapt."
+    },
+    {
+     "titel": "Blijf verbonden",
+     "tekst": "Komt de achterste lijn niet mee, houd dan eerst de passlijn dicht."
+    }
+   ],
+   "bijschrift_tekening": "9 jaagt. 8 en 7 sluiten bij hun tegenstander aan.",
+   "eigen_formulering_nodig": false,
+   "dekking": {
+    "status": "direct",
+    "plekken": {
+     "jaarplanning": [
+      80
+     ],
+     "p_hoofdstuk": [
+      45,
+      58
+     ]
+    },
+    "maanden": [
+     "december"
+    ]
+   },
+   "bron_1_2": {
+    "paginas": [
+     166,
+     167
+    ]
+   }
+  },
+  "V06": {
+   "code": "V06",
+   "naam": "Rugdekking geven",
+   "soort": "verdedigen",
+   "status_code": "vastgelegd",
+   "betekenis": "Met rugdekking kun je ingrijpen als de speler voor je wordt uitgespeeld.",
+   "rol": "helper",
+   "p_primair": "P6",
+   "p_ook": [
+    "P7"
+   ],
+   "h_primair": "Collectief verdedigen",
+   "h_ook": [],
+   "p_h_1_2": "P6 / H7",
+   "verwant": "V11, V18, V02",
+   "beslismoment": "ander",
+   "signaal": "Staat schuin erachter en dekt de doorbraakroute",
+   "tegenvoorbeeld": "Staat naast de eerste verdediger",
+   "advies": "behouden",
+   "cluster": null,
+   "vergelijkingskaart": null,
+   "trainer": {
+    "wedstrijdmoment": "De back stapt uit op de buitenspeler die naar binnen kan passeren",
+    "wat_ik_wil_zien": "Ga als centrale verdediger schuin achter de back staan met zicht op bal en spits",
+    "als_situatie_verandert": "Trekt de spits dieper weg, stem met de andere centrale verdediger af wie hem volgt",
+    "coachvraag": "Waar kon je ingrijpen als de back werd gepasseerd?",
+    "waar_ik_op_let": "Bereikt de tweede verdediger de doorbraakroute zonder naast de eerste te staan?",
+    "oefenvorm": "2 tegen 2 in een brede strook naar doel",
+    "variatie": "Vergroot de startafstand tussen de verdedigers",
+    "spelerstaal": "Ik ben achter je"
+   },
+   "handelingsaccenten": [
+    {
+     "titel": "Kijk achter de eerste jager",
+     "tekst": "Zoek de weg waarlangs de aanvaller kan ontsnappen."
+    },
+    {
+     "titel": "Sta schuin erachter",
+     "tekst": "Blijf dichter bij je eigen doel dan je maat."
+    },
+    {
+     "titel": "Kies een bruikbare afstand",
+     "tekst": "Ga zo staan dat je de volgende dribbel kunt opvangen."
+    },
+    {
+     "titel": "Laat je horen",
+     "tekst": "Zeg welke kant je maat kan afsluiten en welke jij bewaakt."
+    },
+    {
+     "titel": "Neem het duel over",
+     "tekst": "Stapt de aanvaller langs je maat, kom dan tussen hem en het doel."
+    }
+   ],
+   "bijschrift_tekening": "3 schuift schuin achter de uitstappende 2.",
+   "eigen_formulering_nodig": false,
+   "dekking": {
+    "status": "direct",
+    "plekken": {
+     "jaarplanning": [
+      81
+     ],
+     "dcg_weken": [
+      82
+     ],
+     "themales": [
+      84
+     ],
+     "p_hoofdstuk": [
+      45,
+      56,
+      58
+     ]
+    },
+    "maanden": [
+     "mei"
+    ]
+   },
+   "bron_1_2": {
+    "paginas": [
+     168,
+     169
+    ]
+   }
+  },
+  "V07": {
+   "code": "V07",
+   "naam": "Knijpen naar de as",
+   "soort": "verdedigen",
+   "status_code": "vastgelegd",
+   "betekenis": "Als de bal ver weg is, schuif je naar binnen om de ruimte tussen jou en de dichtstbijzijnde verdediger te verkleinen.",
+   "rol": "verre back",
+   "p_primair": "P6",
+   "p_ook": [],
+   "h_primair": "Collectief verdedigen",
+   "h_ook": [],
+   "p_h_1_2": "P6 / H7",
+   "verwant": "V10, T03, V24",
+   "beslismoment": "variant van V10 (verre kant)",
+   "signaal": "Het gat naast de centrale verdediger is klein en de verre man blijft in zicht",
+   "tegenvoorbeeld": "Knijpt en verliest de verre man",
+   "advies": "behouden",
+   "cluster": "Ruimte verkleinen",
+   "vergelijkingskaart": "T03",
+   "trainer": {
+    "wedstrijdmoment": "De bal is rechts en de linksback staat nog bij de verre zijlijn",
+    "wat_ik_wil_zien": "Schuif naar binnen en kijk regelmatig naar de verre buitenspeler",
+    "als_situatie_verandert": "Bereidt de passer de wissel voor, open dan naar buiten om tijdens de pass te vertrekken",
+    "coachvraag": "Wanneer moest je weer naar buiten?",
+    "waar_ik_op_let": "Zijn de as en de verre tegenstander beide in beeld?",
+    "oefenvorm": "5 tegen 5 met brede flanken",
+    "variatie": "Geef de verre aanvaller vrijheid om diep te gaan",
+    "spelerstaal": "Help binnen en kijk buiten"
+   },
+   "handelingsaccenten": [
+    {
+     "titel": "Bekijk de balkant",
+     "tekst": "Zie waar je maat naartoe moet schuiven."
+    },
+    {
+     "titel": "Kijk naar de verre loper",
+     "tekst": "Onthoud wie achter je kan vertrekken."
+    },
+    {
+     "titel": "Sluit naar binnen",
+     "tekst": "Verklein het gat naast de centrale verdediger."
+    },
+    {
+     "titel": "Blijf halfopen",
+     "tekst": "Zie de bal én de buitenspeler aan jouw kant."
+    },
+    {
+     "titel": "Ga op tijd terug naar buiten",
+     "tekst": "Vertrek tijdens de verplaatsing naar jouw flank."
+    }
+   ],
+   "bijschrift_tekening": "5 verkleint het gat naast 4 en ziet de verre loper.",
+   "eigen_formulering_nodig": false,
+   "dekking": {
+    "status": "indirect",
+    "plekken": {},
+    "maanden": []
+   },
+   "bron_1_2": {
+    "paginas": [
+     170,
+     171
+    ]
+   }
+  },
+  "V08": {
+   "code": "V08",
+   "naam": "Passlijn tussen de linies afsluiten",
+   "soort": "verdedigen",
+   "status_code": "vastgelegd",
+   "betekenis": "Door de lijn naar de speler tussen onze linies te sluiten, voorkomen we dat hij vrij kan opendraaien.",
+   "rol": "6",
+   "p_primair": "P6",
+   "p_ook": [],
+   "h_primair": "Collectief verdedigen",
+   "h_ook": [],
+   "p_h_1_2": "P6 / H7",
+   "verwant": "V01; tegen A11",
+   "beslismoment": "zelfde handeling als V01, andere zone",
+   "signaal": "De 10 kan niet vrij opendraaien",
+   "tegenvoorbeeld": "Kijkt naar de bal; de 10 draait vrij",
+   "advies": "variant van V01",
+   "cluster": "Passlijn dicht",
+   "vergelijkingskaart": null,
+   "trainer": {
+    "wedstrijdmoment": "De 10 van de tegenstander zoekt ruimte achter onze middenvelders",
+    "wat_ik_wil_zien": "Scherm als 6 de diagonale lijn af en stem met de centrale verdediger af wie druk geeft",
+    "als_situatie_verandert": "Ontvangt de 10 toch, sluit dan de draaikant terwijl de ander dekking geeft",
+    "coachvraag": "Wie zag de 10 toen jij naar de bal keek?",
+    "waar_ik_op_let": "Kan de 10 tussen de linies ontvangen en vrij vooruit kijken?",
+    "oefenvorm": "4 tegen 4 met een vrije 10 in de tussenruimte",
+    "variatie": "Laat de 10 ook uitzakken",
+    "spelerstaal": "Laat hem niet vrij draaien"
+   },
+   "handelingsaccenten": [
+    {
+     "titel": "Zoek hun 10",
+     "tekst": "Kijk achter je voordat de passer vooruit kijkt."
+    },
+    {
+     "titel": "Kies de juiste hoogte",
+     "tekst": "Blijf tussen de passer en de ontvanger, met steun achter je."
+    },
+    {
+     "titel": "Volg de passhoek",
+     "tekst": "Schuif mee als de bal naar een andere opbouwer gaat."
+    },
+    {
+     "titel": "Spreek de draaikant af",
+     "tekst": "Laat je centrale verdediger aangeven aan welke kant de 10 staat."
+    },
+    {
+     "titel": "Reageer als de pass toch komt",
+     "tekst": "Sluit aan en voorkom dat de ontvanger vrij naar doel draait."
+    }
+   ],
+   "bijschrift_tekening": "6 schermt hun 10 af en 3 geeft rugdekking.",
+   "eigen_formulering_nodig": false,
+   "dekking": {
+    "status": "direct",
+    "plekken": {
+     "themales": [
+      84,
+      89
+     ]
+    },
+    "maanden": []
+   },
+   "bron_1_2": {
+    "paginas": [
+     172,
+     173
+    ]
+   }
+  },
+  "V09": {
+   "code": "V09",
+   "naam": "Tegenstander opvangen en overgeven",
+   "soort": "verdedigen",
+   "status_code": "vastgelegd",
+   "betekenis": "Door een tegenstander bewust over te geven, houden we hem onder controle terwijl we onze eigen ruimte blijven bewaken.",
+   "rol": "huidige en volgende bewaker",
+   "p_primair": "P6",
+   "p_ook": [],
+   "h_primair": "Collectief verdedigen",
+   "h_ook": [],
+   "p_h_1_2": "P6 / H7",
+   "verwant": "V14",
+   "beslismoment": "zelfde mechanisme als V14",
+   "signaal": "Overdracht met hardop bevestiging",
+   "tegenvoorbeeld": "Laat los zonder bevestiging",
+   "advies": "behouden; hoofddefinitie *Overnemen* (kort komen)",
+   "cluster": "Overnemen",
+   "vergelijkingskaart": null,
+   "trainer": {
+    "wedstrijdmoment": "De spits zakt uit de laatste lijn naar het middenveld",
+    "wat_ik_wil_zien": "Noem de naam van de overnemer en blijf erbij tot die antwoordt en positie heeft",
+    "als_situatie_verandert": "Komt er geen bevestiging, blijf dan volgen zolang de diepte gedekt is",
+    "coachvraag": "Wanneer wist je zeker dat je los kon laten?",
+    "waar_ik_op_let": "Is de aanvaller tijdens de overdracht steeds bereikbaar voor een verdediger?",
+    "oefenvorm": "3 tegen 3 in twee aansluitende zones",
+    "variatie": "Laat een tweede aanvaller tegengesteld lopen",
+    "spelerstaal": "Heb jij hem over?"
+   },
+   "handelingsaccenten": [
+    {
+     "titel": "Volg de beweging",
+     "tekst": "Kijk welke tegenstander jouw gebied uitloopt."
+    },
+    {
+     "titel": "Zoek de overnemer",
+     "tekst": "Controleer of je maat de loper én de bal ziet."
+    },
+    {
+     "titel": "Noem zijn naam",
+     "tekst": "Wijs de loper aan en zeg wie hem overneemt."
+    },
+    {
+     "titel": "Wacht op bevestiging",
+     "tekst": "Laat pas los als je maat antwoordt en erbij staat."
+    },
+    {
+     "titel": "Herstel je positie",
+     "tekst": "Sluit de ruimte die je tijdens het volgen verliet."
+    }
+   ],
+   "bijschrift_tekening": "De spits zakt uit. 6 neemt hem van 3 over.",
+   "eigen_formulering_nodig": false,
+   "dekking": {
+    "status": "ontbreekt",
+    "plekken": {},
+    "maanden": []
+   },
+   "bron_1_2": {
+    "paginas": [
+     174,
+     175
+    ]
+   }
+  },
+  "V10": {
+   "code": "V10",
+   "naam": "Kantelen met de bal",
+   "soort": "verdedigen",
+   "status_code": "vastgelegd",
+   "betekenis": "Als de bal van kant wisselt, schuiven we samen mee om de ruimte rond de nieuwe balbezitter kleiner te maken.",
+   "rol": "linie",
+   "p_primair": "P6",
+   "p_ook": [],
+   "h_primair": "Collectief verdedigen",
+   "h_ook": [],
+   "p_h_1_2": "P6 / H7",
+   "verwant": "V07; tegen A19",
+   "beslismoment": "ander",
+   "signaal": "Schuift terwijl de pass onderweg is",
+   "tegenvoorbeeld": "Schuift pas na de aanname",
+   "advies": "behouden",
+   "cluster": "Ruimte verkleinen",
+   "vergelijkingskaart": "T03",
+   "trainer": {
+    "wedstrijdmoment": "De tegenstander speelt van zijn linker centrale verdediger naar rechts",
+    "wat_ik_wil_zien": "Schuif als linie tijdens de pass. De dichtstbijzijnde speler gaat naar de bal en de verre speler sluit binnen aan",
+    "als_situatie_verandert": "Slaat de pass een speler over, verdeel opnieuw wie de eerste druk kan geven",
+    "coachvraag": "Wie begon te bewegen toen de pass vertrok?",
+    "waar_ik_op_let": "Blijven de afstanden bruikbaar als de bal de andere kant bereikt?",
+    "oefenvorm": "5 tegen 5 naar brede doelen",
+    "variatie": "Sta ook directe diagonale passes toe",
+    "spelerstaal": "Schuif als de bal rolt"
+   },
+   "handelingsaccenten": [
+    {
+     "titel": "Lees de richting",
+     "tekst": "Kijk naar de aanname en de heupen van de passer."
+    },
+    {
+     "titel": "Vertrek tegelijk",
+     "tekst": "Begin met schuiven terwijl de bal onderweg is."
+    },
+    {
+     "titel": "Zet druk aan de nieuwe kant",
+     "tekst": "De dichtstbijzijnde speler gaat naar de ontvanger."
+    },
+    {
+     "titel": "Sluit de gaten",
+     "tekst": "De anderen schuiven mee in de breedte en sluiten achter de druk aan."
+    },
+    {
+     "titel": "Knijp aan de verre kant",
+     "tekst": "Houd de as dicht en blijf de verre buitenspeler zien."
+    }
+   ],
+   "bijschrift_tekening": "Tijdens de pass schuift de hele linie mee.",
+   "eigen_formulering_nodig": false,
+   "dekking": {
+    "status": "indirect",
+    "plekken": {},
+    "maanden": []
+   },
+   "bron_1_2": {
+    "paginas": [
+     176,
+     177
+    ]
+   }
+  },
+  "V11": {
+   "code": "V11",
+   "naam": "Uitstappen uit de laatste lijn",
+   "soort": "verdedigen",
+   "status_code": "vastgelegd",
+   "betekenis": "Door uit de laatste lijn te stappen, zet je de ontvanger vroeg onder druk en dwing je hem tot een keuze.",
+   "rol": "uitstappende verdediger",
+   "p_primair": "P6",
+   "p_ook": [
+    "P7"
+   ],
+   "h_primair": "H7",
+   "h_ook": [],
+   "p_h_1_2": "P6 / H7",
+   "verwant": "V06, V13, V15",
+   "beslismoment": "ander",
+   "signaal": "Stapt uit terwijl de diepte erachter gedekt is",
+   "tegenvoorbeeld": "Stapt uit zonder dekking",
+   "advies": "behouden; woordgebruik *door-/uit-/instappen* gelijktrekken",
+   "cluster": null,
+   "vergelijkingskaart": null,
+   "trainer": {
+    "wedstrijdmoment": "Een spits komt voor de laatste lijn in de bal en de passer kijkt op",
+    "wat_ik_wil_zien": "Stap mee tijdens de pass als de ruimte achter je door een ander bewaakt wordt",
+    "als_situatie_verandert": "Is de pass te vroeg of ontbreekt dekking, blijf dan tussen spits en doel",
+    "coachvraag": "Wat deed de andere verdediger vóór jij uitstapte?",
+    "waar_ik_op_let": "Kan de spits draaien en wat gebeurt er met de diepte achter de uitstapper?",
+    "oefenvorm": "3 tegen 3 met keeper en inzakkende spits",
+    "variatie": "Voeg een diepe loper vanaf de flank toe",
+    "spelerstaal": "Kan ik gaan? Wie dekt mij?"
+   },
+   "handelingsaccenten": [
+    {
+     "titel": "Sta klaar om te verdedigen",
+     "tekst": "Sta ingedraaid en houd de aanvaller voor je in beeld."
+    },
+    {
+     "titel": "Controleer je rug",
+     "tekst": "Kijk of een maat de diepte overneemt en wie daar nog kan lopen."
+    },
+    {
+     "titel": "Lees de inspeelbal",
+     "tekst": "Vertrek wanneer je de ontvanger bij zijn aanname kunt bereiken."
+    },
+    {
+     "titel": "Rem dicht bij je man",
+     "tekst": "Blijf in balans en scherm de weg naar doel af."
+    },
+    {
+     "titel": "Win of stuur",
+     "tekst": "Pak een losse bal en dwing bij balcontrole de aanvaller terug."
+    }
+   ],
+   "bijschrift_tekening": "3 stapt door op de spits en 2 sluit achter hem.",
+   "eigen_formulering_nodig": true,
+   "dekking": {
+    "status": "direct",
+    "plekken": {
+     "jaarplanning": [
+      81
+     ]
+    },
+    "maanden": [
+     "mei"
+    ]
+   },
+   "bron_1_2": {
+    "paginas": [
+     178,
+     179
+    ]
+   }
+  },
+  "V12": {
+   "code": "V12",
+   "naam": "Aanval ophouden",
+   "soort": "verdedigen",
+   "status_code": "vastgelegd",
+   "betekenis": "Door de aanval te vertragen geef je ploeggenoten tijd om terug te komen en weer samen te verdedigen.",
+   "rol": "verdediger in ondertal",
+   "p_primair": "P6",
+   "p_ook": [
+    "P8a"
+   ],
+   "h_primair": "H7",
+   "h_ook": [],
+   "p_h_1_2": "P6 / H7",
+   "verwant": "V24, V02, V18",
+   "beslismoment": "ander",
+   "signaal": "Wint tijd; de as blijft dicht tot er hulp is",
+   "tegenvoorbeeld": "Duikt in bij ondertal",
+   "advies": "behouden",
+   "cluster": null,
+   "vergelijkingskaart": null,
+   "trainer": {
+    "wedstrijdmoment": "Een verdediger staat tegenover twee snelle aanvallers terwijl de back terugkomt",
+    "wat_ik_wil_zien": "Zak schuin mee, houd de as dicht en pas de afstand aan hun snelheid aan",
+    "als_situatie_verandert": "Komt de bal los van de voet, stap dan in zodra je hem kunt bereiken",
+    "coachvraag": "Hoe hielp je de back om terug te komen?",
+    "waar_ik_op_let": "Is de directe weg naar doel dicht tot de tweede verdediger aansluit?",
+    "oefenvorm": "2 tegen 1 met een teruglopende back",
+    "variatie": "Varieer de voorsprong van de aanvallers",
+    "spelerstaal": "Win tijd voor je maat"
+   },
+   "handelingsaccenten": [
+    {
+     "titel": "Bescherm eerst het doel",
+     "tekst": "Kom tussen de bal en het midden van je doel."
+    },
+    {
+     "titel": "Beweeg met de aanvaller mee",
+     "tekst": "Pas je afstand aan zijn dribbelsnelheid aan."
+    },
+    {
+     "titel": "Stuur naar buiten",
+     "tekst": "Zet je lichaam schuin en houd de binnenkant dicht."
+    },
+    {
+     "titel": "Wacht op hulp",
+     "tekst": "Luister welke loper je terugkomende maat overneemt."
+    },
+    {
+     "titel": "Kies je moment",
+     "tekst": "Pak de bal bij een te grote aanraking of sluit samen de uitweg."
+    }
+   ],
+   "bijschrift_tekening": "3 vertraagt de aanval tot 2 terug is.",
+   "eigen_formulering_nodig": false,
+   "dekking": {
+    "status": "indirect",
+    "plekken": {
+     "p_hoofdstuk": [
+      45,
+      50,
+      58
+     ]
+    },
+    "maanden": []
+   },
+   "bron_1_2": {
+    "paginas": [
+     180,
+     181
+    ]
+   }
+  },
+  "V13": {
+   "code": "V13",
+   "naam": "Ruimte achter de laatste lijn bewaken",
+   "soort": "verdedigen",
+   "status_code": "vastgelegd",
+   "betekenis": "Door op tijd de ruimte achter je te bewaken, kun je een dieptepass of een diepe loper opvangen.",
+   "rol": "laatste lijn en keeper",
+   "p_primair": "P6",
+   "p_ook": [],
+   "h_primair": "Collectief verdedigen",
+   "h_ook": [],
+   "p_h_1_2": "P6 / H7",
+   "verwant": "V15, V14; tegen A10",
+   "beslismoment": "ander",
+   "signaal": "De eerste stap past bij de passmogelijkheid",
+   "tegenvoorbeeld": "Draait pas open als de pass al vertrekt",
+   "advies": "behouden; keeperregel",
+   "cluster": null,
+   "vergelijkingskaart": null,
+   "trainer": {
+    "wedstrijdmoment": "Een middenvelder kan vrij diep spelen en de spits start naast de centrale verdediger",
+    "wat_ik_wil_zien": "Draai halfopen en beweeg mee met de loper. Vraag de keeper welke ruimte hij kan bereiken",
+    "als_situatie_verandert": "Wordt de pass geblokkeerd, sluit opnieuw aan bij de andere verdedigers",
+    "coachvraag": "Waaraan zag je of de dieptepass kon komen?",
+    "waar_ik_op_let": "Is de eerste stap afgestemd op de passmogelijkheid en de start van de spits?",
+    "oefenvorm": "3 tegen 3 met keeper vanaf de middenlijn",
+    "variatie": "Laat de balbezitter met en zonder druk ontvangen",
+    "spelerstaal": "Kijk naar de bal én de loper"
+   },
+   "handelingsaccenten": [
+    {
+     "titel": "Lees de druk",
+     "tekst": "Kijk of de passer tijd en ruimte heeft om diep te spelen."
+    },
+    {
+     "titel": "Zoek de diepste speler",
+     "tekst": "Kijk over je schouder voordat de pass vertrekt."
+    },
+    {
+     "titel": "Draai halfopen",
+     "tekst": "Zet één voet richting eigen doel zodat je direct kunt meelopen."
+    },
+    {
+     "titel": "Verdeel de ruimte",
+     "tekst": "Stem met de keeper af wie welke bal kan halen."
+    },
+    {
+     "titel": "Sluit weer aan",
+     "tekst": "Ga vooruit zodra de passer terug moet en de loper is opgevangen."
+    }
+   ],
+   "bijschrift_tekening": "3 draait open en vangt de diepte naast 1 op.",
+   "eigen_formulering_nodig": false,
+   "dekking": {
+    "status": "ontbreekt",
+    "plekken": {},
+    "maanden": []
+   },
+   "bron_1_2": {
+    "paginas": [
+     182,
+     183
+    ]
+   }
+  },
+  "V14": {
+   "code": "V14",
+   "naam": "Meelopen of overnemen",
+   "soort": "verdedigen",
+   "status_code": "vastgelegd",
+   "betekenis": "Bij een diepe loopactie spreken we af wie meeloopt en wie de ruimte ernaast blijft beschermen.",
+   "rol": "bewakers naast de loper",
+   "p_primair": "P6",
+   "p_ook": [],
+   "h_primair": "Collectief verdedigen",
+   "h_ook": [],
+   "p_h_1_2": "P6 / H7",
+   "verwant": "V09",
+   "beslismoment": "zelfde mechanisme als V09",
+   "signaal": "Eén volgt, de ander houdt de ruimte",
+   "tegenvoorbeeld": "Twee volgen dezelfde loper",
+   "advies": "behouden; variant *Overnemen* (diep)",
+   "cluster": "Overnemen",
+   "vergelijkingskaart": null,
+   "trainer": {
+    "wedstrijdmoment": "Een vleugelspeler sprint schuin tussen back en centrale verdediger door",
+    "wat_ik_wil_zien": "Loop mee aan de doelkant tot de medespeler de loper ziet en kan overnemen",
+    "als_situatie_verandert": "Kruist een tweede aanvaller, spreek hardop af wie welke loper houdt",
+    "coachvraag": "Wie kon de loper het beste blijven zien?",
+    "waar_ik_op_let": "Volgen twee spelers dezelfde loper terwijl een ander vrijkomt?",
+    "oefenvorm": "3 tegen 3 met kruisende diepteloopacties",
+    "variatie": "Laat de eerste loper plots kort komen",
+    "spelerstaal": "Ik ga mee tot jij hem hebt"
+   },
+   "handelingsaccenten": [
+    {
+     "titel": "Zie de start",
+     "tekst": "Kijk of de aanvaller tussen jou en je maat vertrekt."
+    },
+    {
+     "titel": "Blijf aan de doelkant",
+     "tekst": "Loop mee tussen de aanvaller en je eigen doel."
+    },
+    {
+     "titel": "Vergelijk de looproutes",
+     "tekst": "Kijk wie zonder omweg met de loper mee kan."
+    },
+    {
+     "titel": "Geef duidelijk door",
+     "tekst": "Roep de naam van de loper en wacht op een antwoord."
+    },
+    {
+     "titel": "Bewaak de tweede loper",
+     "tekst": "Kijk na het overnemen direct wie er nog meer komt."
+    }
+   ],
+   "bijschrift_tekening": "2 loopt mee tot 3 de loper kan overnemen.",
+   "eigen_formulering_nodig": false,
+   "dekking": {
+    "status": "ontbreekt",
+    "plekken": {},
+    "maanden": []
+   },
+   "bron_1_2": {
+    "paginas": [
+     184,
+     185
+    ]
+   }
+  },
+  "V15": {
+   "code": "V15",
+   "naam": "Samen vooruit of achteruit",
+   "soort": "verdedigen",
+   "status_code": "vastgelegd",
+   "betekenis": "Door als laatste lijn samen op de druk op de bal te reageren, bewaken we de diepte en houden we aansluiting met het middenveld.",
+   "rol": "laatste lijn",
+   "p_primair": "P6",
+   "p_ook": [],
+   "h_primair": "Collectief verdedigen",
+   "h_ook": [],
+   "p_h_1_2": "P6 / H7",
+   "verwant": "V13, V11",
+   "beslismoment": "ander",
+   "signaal": "De lijn reageert als geheel op de druk op de bal",
+   "tegenvoorbeeld": "De lijn zakt vanzelf weg (p. 16)",
+   "advies": "behouden",
+   "cluster": null,
+   "vergelijkingskaart": null,
+   "trainer": {
+    "wedstrijdmoment": "Een middenvelder ontvangt rond de middenlijn terwijl een buitenspeler diep start",
+    "wat_ik_wil_zien": "Laat de speler met overzicht de diepte benoemen. Beweeg bij een vrije pass samen terug en houd zicht op de loper",
+    "als_situatie_verandert": "Wordt de balbezitter teruggedwongen, sluit dan op tijd weer aan",
+    "coachvraag": "Wat veranderde er toen er druk op de bal kwam?",
+    "waar_ik_op_let": "Reageren back en centrale verdediger op dezelfde informatie met passende rugdekking?",
+    "oefenvorm": "4 tegen 4 met keeper en twee uitgangen",
+    "variatie": "Varieer de startafstand van de storende middenvelder",
+    "spelerstaal": "Kan hij hem achter ons leggen?"
+   },
+   "handelingsaccenten": [
+    {
+     "titel": "Lees de balbezitter",
+     "tekst": "Kijk of hij vrij vooruit kan spelen of terug moet."
+    },
+    {
+     "titel": "Kijk langs de lijn",
+     "tekst": "Zie hoe ver je naast je medeverdedigers staat."
+    },
+    {
+     "titel": "Bescherm de diepte",
+     "tekst": "Kan de pass komen, draai open en vang de diepste loper op."
+    },
+    {
+     "titel": "Sluit samen aan",
+     "tekst": "Schuif mee naar voren zodra de bal teruggaat en de diepte veilig is."
+    },
+    {
+     "titel": "Geef één duidelijk signaal",
+     "tekst": "Roep “mee” of “zak” en controleer of de anderen volgen."
+    }
+   ],
+   "bijschrift_tekening": "De passer heeft tijd. De lijn zakt met de loper mee.",
+   "eigen_formulering_nodig": false,
+   "dekking": {
+    "status": "direct",
+    "plekken": {
+     "jaarplanning": [
+      81
+     ]
+    },
+    "maanden": [
+     "februari"
+    ]
+   },
+   "bron_1_2": {
+    "paginas": [
+     186,
+     187
+    ]
+   }
+  },
+  "V16": {
+   "code": "V16",
+   "naam": "Schietlijn afsluiten",
+   "soort": "verdedigen",
+   "status_code": "vastgelegd",
+   "betekenis": "Door tussen de bal en het doel te komen verkleinen we de ruimte waarlangs de tegenstander kan scoren.",
+   "rol": "verdediger tussen schutter en doel",
+   "p_primair": "P5",
+   "p_ook": [
+    "P6"
+   ],
+   "h_primair": "H7",
+   "h_ook": [],
+   "p_h_1_2": "P6 / H7",
+   "verwant": "V20; tegen A26",
+   "beslismoment": "ander",
+   "signaal": "De lijn tussen bal en doel is dicht en hij blijft in balans",
+   "tegenvoorbeeld": "Duikt op een schijnschot",
+   "advies": "behouden; P5 toevoegen (p. 45)",
+   "cluster": null,
+   "vergelijkingskaart": null,
+   "trainer": {
+    "wedstrijdmoment": "Een aanvaller legt de bal voor zijn schietvoet bij de rand van het strafschopgebied",
+    "wat_ik_wil_zien": "Kom beheerst tussen bal en doel en blijf kunnen reageren op een schijnschot",
+    "als_situatie_verandert": "Legt hij breed, geef door wie de volgende schietlijn sluit",
+    "coachvraag": "Wat deed je toen hij deed alsof hij schoot?",
+    "waar_ik_op_let": "Blijft de verdediger in balans als de aanvaller kapt?",
+    "oefenvorm": "2 tegen 2 met keeper rond het doelgebied",
+    "variatie": "Laat de aanvaller ook breed afleggen",
+    "spelerstaal": "Blijf tussen bal en doel"
+   },
+   "handelingsaccenten": [
+    {
+     "titel": "Herken het schot",
+     "tekst": "Let op de bal die voor de schietvoet wordt gelegd."
+    },
+    {
+     "titel": "Sluit de lijn",
+     "tekst": "Verplaats naar de baan tussen de bal en het doel."
+    },
+    {
+     "titel": "Blijf op je voeten",
+     "tekst": "Rem af zodat je op een schijnschot kunt reageren."
+    },
+    {
+     "titel": "Beweeg mee met de bal",
+     "tekst": "Kapt de schutter opzij, sluit dan de nieuwe schiethoek."
+    },
+    {
+     "titel": "Verdedig verder",
+     "tekst": "Na een blok zoek je meteen de tweede bal."
+    }
+   ],
+   "bijschrift_tekening": "3 sluit de lijn tussen schietvoet en doel.",
+   "eigen_formulering_nodig": false,
+   "dekking": {
+    "status": "indirect",
+    "plekken": {
+     "p_hoofdstuk": [
+      45,
+      54
+     ]
+    },
+    "maanden": []
+   },
+   "bron_1_2": {
+    "paginas": [
+     188,
+     189
+    ]
+   }
+  },
+  "V17": {
+   "code": "V17",
+   "naam": "Voorzet voorkomen",
+   "soort": "verdedigen",
+   "status_code": "vastgelegd",
+   "betekenis": "Door de buitenspeler op tijd te benaderen, maken we het moeilijk om de bal voor ons doel te brengen.",
+   "rol": "flankverdediger",
+   "p_primair": "P4",
+   "p_ook": [],
+   "h_primair": "H7",
+   "h_ook": [],
+   "p_h_1_2": "P6 / H7",
+   "verwant": "V18, V19",
+   "beslismoment": "ander",
+   "signaal": "Er komt geen ongehinderde voorzet",
+   "tegenvoorbeeld": "Loopt door bij een kap",
+   "advies": "behouden; P4",
+   "cluster": null,
+   "vergelijkingskaart": null,
+   "trainer": {
+    "wedstrijdmoment": "De buitenspeler neemt de bal langs de lijn mee en kijkt naar het doelgebied",
+    "wat_ik_wil_zien": "Verklein de afstand tijdens de aanname en sluit de lijn van de voorzet zonder door te lopen",
+    "als_situatie_verandert": "Kapt de aanvaller terug, rem dan en draai mee om een tweede voorzet te verhinderen",
+    "coachvraag": "Wanneer kon je nog op zijn tweede actie reageren?",
+    "waar_ik_op_let": "Komt de voorzet ongehinderd of moet de aanvaller opnieuw kiezen?",
+    "oefenvorm": "1 tegen 1 op de flank met een spits en verdediger voor doel",
+    "variatie": "Laat de buitenspeler eerder voorzetten",
+    "spelerstaal": "Blijf erbij als hij kapt"
+   },
+   "handelingsaccenten": [
+    {
+     "titel": "Zie de voorbereiding",
+     "tekst": "Let op de blik naar binnen en de aanname langs de lijn."
+    },
+    {
+     "titel": "Verklein de afstand",
+     "tekst": "Ga tijdens de pass naar de buitenspeler toe."
+    },
+    {
+     "titel": "Sluit de voorzet af",
+     "tekst": "Zet je dichtstbijzijnde voet in de baan naar het doelgebied."
+    },
+    {
+     "titel": "Reageer op de kap",
+     "tekst": "Blijf in balans en beweeg mee als hij terugdraait."
+    },
+    {
+     "titel": "Organiseer hulp",
+     "tekst": "Laat een maat de terugpass naar de rand van het strafschopgebied bewaken."
+    }
+   ],
+   "bijschrift_tekening": "2 sluit de voorzet bij de bron af.",
+   "eigen_formulering_nodig": false,
+   "dekking": {
+    "status": "indirect",
+    "plekken": {
+     "p_hoofdstuk": [
+      45
+     ]
+    },
+    "maanden": []
+   },
+   "bron_1_2": {
+    "paginas": [
+     190,
+     191
+    ]
+   }
+  },
+  "V18": {
+   "code": "V18",
+   "naam": "De binnenkant afsluiten",
+   "soort": "verdedigen",
+   "status_code": "vastgelegd",
+   "betekenis": "Door de route naar binnen af te sluiten, houden we de aanvaller weg uit het gevaarlijkste deel voor het doel.",
+   "rol": "back",
+   "p_primair": "P6",
+   "p_ook": [
+    "P4"
+   ],
+   "h_primair": "H7",
+   "h_ook": [],
+   "p_h_1_2": "P6 / H7",
+   "verwant": "V02, V12",
+   "beslismoment": "eigen opdracht; verwijzen naar V02 (05)",
+   "signaal": "De aanvaller moet om de back heen",
+   "tegenvoorbeeld": "Laat de binnenkant open",
+   "advies": "behouden",
+   "cluster": null,
+   "vergelijkingskaart": null,
+   "trainer": {
+    "wedstrijdmoment": "De buitenspeler zoekt vanaf de flank zijn sterke voet richting doel",
+    "wat_ik_wil_zien": "Kies positie aan de binnenkant van de aanvaller en beweeg zijwaarts mee met de bal",
+    "als_situatie_verandert": "Is hij al binnendoor, herstel richting doel en laat de rugdekker druk geven",
+    "coachvraag": "Waar stond jij ten opzichte van het doel?",
+    "waar_ik_op_let": "Kan de aanvaller rechtstreeks de as bereiken of moet hij om de back heen?",
+    "oefenvorm": "1 tegen 1 met twee scoringsroutes",
+    "variatie": "Verander de startkant van de aanvaller",
+    "spelerstaal": "Houd de weg naar binnen dicht"
+   },
+   "handelingsaccenten": [
+    {
+     "titel": "Kijk waar je doel is",
+     "tekst": "Zoek de lijn tussen de bal en het midden van het doel."
+    },
+    {
+     "titel": "Kies de binnenkant",
+     "tekst": "Ga iets dichter bij de as staan dan de aanvaller."
+    },
+    {
+     "titel": "Sta schuin klaar",
+     "tekst": "Laat de weg naar de zijlijn open en blijf kunnen draaien."
+    },
+    {
+     "titel": "Volg de bal",
+     "tekst": "Schuif bij een kap mee zonder je benen te kruisen."
+    },
+    {
+     "titel": "Herstel na een doorbraak",
+     "tekst": "Sprint naar de doelkant en laat je rugdekker het duel aangaan."
+    }
+   ],
+   "bijschrift_tekening": "2 beschermt de binnenkant en stuurt naar buiten.",
+   "eigen_formulering_nodig": false,
+   "dekking": {
+    "status": "indirect",
+    "plekken": {
+     "woordenboek": [
+      27
+     ]
+    },
+    "maanden": []
+   },
+   "bron_1_2": {
+    "paginas": [
+     192,
+     193
+    ]
+   }
+  },
+  "V19": {
+   "code": "V19",
+   "naam": "Eerste en tweede paal verdelen",
+   "soort": "verdedigen",
+   "status_code": "vastgelegd",
+   "betekenis": "Bij een voorzet verdelen we de lopers voor beide palen zodat niemand vrij achter onze rug kan afronden.",
+   "rol": "verdedigers voor doel en keeper",
+   "p_primair": "P4",
+   "p_ook": [],
+   "h_primair": "Collectief verdedigen",
+   "h_ook": [],
+   "p_h_1_2": "P6 / H7",
+   "verwant": "V20; tegen A23–A25 / T02",
+   "beslismoment": "ander",
+   "signaal": "Verschillende lopers bewaakt, aan de doelkant",
+   "tegenvoorbeeld": "Twee verdedigers bij één loper",
+   "advies": "behouden; P4; keeperregel",
+   "cluster": null,
+   "vergelijkingskaart": null,
+   "trainer": {
+    "wedstrijdmoment": "Twee aanvallers bewegen voor doel terwijl een voorzet dreigt",
+    "wat_ik_wil_zien": "De dichtstbijzijnde verdediger bewaakt de nabije looplijn. De tweede kijkt naar de verre loper en de bal",
+    "als_situatie_verandert": "Bij een teruggetrokken bal stapt de vrije speler uit terwijl de ander het doel bewaakt",
+    "coachvraag": "Wie kon achter jouw rug komen?",
+    "waar_ik_op_let": "Bewaken de verdedigers verschillende lopers en blijven ze bij de voorzet aan de doelkant?",
+    "oefenvorm": "2 tegen 2 voor doel met keeper en aangever",
+    "variatie": "Laat de aanvallers van looproute wisselen",
+    "spelerstaal": "Wie heeft de verre loper?"
+   },
+   "handelingsaccenten": [
+    {
+     "titel": "Lees de aangever",
+     "tekst": "Kijk of de voorzet direct of na een dribbel kan komen."
+    },
+    {
+     "titel": "Vind beide lopers",
+     "tekst": "Kijk van de bal naar je tegenstander en terug."
+    },
+    {
+     "titel": "Verdedig de eerste paal",
+     "tekst": "De dichtstbijzijnde verdediger blijft vóór de eerste loper."
+    },
+    {
+     "titel": "Bescherm de tweede paal",
+     "tekst": "De verre verdediger houdt zicht op de loper in zijn rug."
+    },
+    {
+     "titel": "Maak samen af",
+     "tekst": "Roep wie de bal aanvalt en wie de tweede bal bewaakt."
+    }
+   ],
+   "bijschrift_tekening": "3 bewaakt de nabije paal. 4 ziet de verre loper.",
+   "eigen_formulering_nodig": false,
+   "dekking": {
+    "status": "indirect",
+    "plekken": {
+     "p_hoofdstuk": [
+      45
+     ]
+    },
+    "maanden": []
+   },
+   "bron_1_2": {
+    "paginas": [
+     194,
+     195
+    ]
+   }
+  },
+  "V20": {
+   "code": "V20",
+   "naam": "Afvallende balruimte bewaken",
+   "soort": "verdedigen",
+   "status_code": "vastgelegd",
+   "betekenis": "Door de ruimte rond het eerste duel te bewaken, kunnen we een afvallende bal winnen voordat de tegenstander schiet.",
+   "rol": "speler achter het eerste duel",
+   "p_primair": "P5",
+   "p_ook": [
+    "P7"
+   ],
+   "h_primair": "Collectief verdedigen",
+   "h_ook": [],
+   "p_h_1_2": "P7 / H7",
+   "verwant": "V16; tegen A28",
+   "beslismoment": "ander",
+   "signaal": "Wint de tweede bal of sluit direct de schietlijn",
+   "tegenvoorbeeld": "Loopt blind naar de bal",
+   "advies": "behouden",
+   "cluster": null,
+   "vergelijkingskaart": null,
+   "trainer": {
+    "wedstrijdmoment": "De eerste verdediger gaat het duel aan bij een voorzet",
+    "wat_ik_wil_zien": "Neem als 6 positie vóór de doelzone met zicht op de afvallende bal en de inkomende 10",
+    "als_situatie_verandert": "Wint de 10 de bal, sluit de schietlijn in plaats van blind naar de bal te lopen",
+    "coachvraag": "Wat kon er na het eerste duel gebeuren?",
+    "waar_ik_op_let": "Is de tweede bal bereikbaar zonder de inkomende speler kwijt te raken?",
+    "oefenvorm": "3 tegen 3 met keeper en aanvoer vanaf de flank",
+    "variatie": "Wissel lage voorzetten en teruggelegde ballen af",
+    "spelerstaal": "Wie pakt de bal die terugkomt?"
+   },
+   "handelingsaccenten": [
+    {
+     "titel": "Lees het duel",
+     "tekst": "Kijk waar een geblokt schot of een weggewerkte voorzet kan vallen."
+    },
+    {
+     "titel": "Vind de aanstormende speler",
+     "tekst": "Kijk naar de tegenstander die van achteruit aansluit."
+    },
+    {
+     "titel": "Houd afstand tot het duel",
+     "tekst": "Blijf vóór de doelzone waar de bal uit kan komen."
+    },
+    {
+     "titel": "Reageer op de richting",
+     "tekst": "Ga naar de bal zodra het eerste contact is geweest."
+    },
+    {
+     "titel": "Kies winnen of blokkeren",
+     "tekst": "Ben je tweede, sluit dan direct de schietlijn."
+    }
+   ],
+   "bijschrift_tekening": "6 sluit aan voor de bal die uit het duel komt.",
+   "eigen_formulering_nodig": false,
+   "dekking": {
+    "status": "indirect",
+    "plekken": {
+     "p_hoofdstuk": [
+      45
+     ]
+    },
+    "maanden": []
+   },
+   "bron_1_2": {
+    "paginas": [
+     196,
+     197
+    ]
+   }
+  },
+  "V21": {
+   "code": "V21",
+   "naam": "Directe counterpress herkennen",
+   "soort": "omschakelen",
+   "status_code": "vastgelegd",
+   "betekenis": "Direct na balverlies kunnen we samen terugjagen als de nieuwe balbezitter de bal nog niet onder controle heeft.",
+   "rol": "dichtstbijzijnde speler en helper",
+   "p_primair": "P8a",
+   "p_ook": [],
+   "h_primair": "H7",
+   "h_ook": [
+    "Collectief verdedigen"
+   ],
+   "p_h_1_2": "P8 / H7",
+   "verwant": "V04, V22, V25",
+   "beslismoment": "zelfde signaal als V04",
+   "signaal": "Druk binnen enkele seconden als de ontvanger met de rug naar voren staat",
+   "tegenvoorbeeld": "Jaagt als de ontvanger al vrij vooruit kijkt",
+   "advies": "behouden; verwijzen naar V04",
+   "cluster": null,
+   "vergelijkingskaart": null,
+   "trainer": {
+    "wedstrijdmoment": "De 8 verliest de bal en de nieuwe balbezitter staat met zijn rug naar voren",
+    "wat_ik_wil_zien": "Zet als dichtstbijzijnde direct druk als er steun is. Laat de tweede speler de korte uitweg sluiten",
+    "als_situatie_verandert": "Heeft de tegenstander al vrij zicht vooruit, herstel dan samen door de as",
+    "coachvraag": "Wat maakte meteen terugjagen hier mogelijk?",
+    "waar_ik_op_let": "Is er steun en kan de tegenstander met de eerste actie vooruit?",
+    "oefenvorm": "4 tegen 4 met doelen in beide richtingen",
+    "variatie": "Verander de afstand van de tweede verdediger",
+    "spelerstaal": "Kunnen we hem nu vastzetten?"
+   },
+   "handelingsaccenten": [
+    {
+     "titel": "Herken het balverlies",
+     "tekst": "Draai direct naar de nieuwe balbezitter."
+    },
+    {
+     "titel": "Lees zijn eerste contact",
+     "tekst": "Stuitert de bal weg of staat hij met de rug naar voren, ga dan door."
+    },
+    {
+     "titel": "Geef de eerste druk",
+     "tekst": "De dichtstbijzijnde speler maakt de ruimte klein."
+    },
+    {
+     "titel": "Sluit de uitwegen",
+     "tekst": "De volgende spelers pakken de korte pass en de weg vooruit."
+    },
+    {
+     "titel": "Herstel als hij ontsnapt",
+     "tekst": "Kom terug richting de as zodra hij vrij vooruit kan spelen."
+    }
+   ],
+   "bijschrift_tekening": "7 jaagt terug. 8 en 6 sluiten de uitwegen.",
+   "eigen_formulering_nodig": false,
+   "dekking": {
+    "status": "direct",
+    "plekken": {
+     "jaarplanning": [
+      80
+     ],
+     "themales": [
+      84,
+      93
+     ],
+     "p_hoofdstuk": [
+      45,
+      60
+     ]
+    },
+    "maanden": [
+     "januari"
+    ]
+   },
+   "bron_1_2": {
+    "paginas": [
+     198,
+     199
+    ]
+   }
+  },
+  "V22": {
+   "code": "V22",
+   "naam": "Eerste voorwaartse pass blokkeren",
+   "soort": "omschakelen",
+   "status_code": "vastgelegd",
+   "betekenis": "Door na balverlies de eerste pass vooruit af te sluiten, geven we onze ploeg tijd om te herstellen.",
+   "rol": "speler achter de eerste druk",
+   "p_primair": "P8a",
+   "p_ook": [],
+   "h_primair": "Collectief verdedigen",
+   "h_ook": [],
+   "p_h_1_2": "P8 / H7",
+   "verwant": "V01",
+   "beslismoment": "zelfde handeling als V01, na balverlies",
+   "signaal": "De eerste diepe pass is dicht",
+   "tegenvoorbeeld": "Iedereen naar de bal",
+   "advies": "variant van V01",
+   "cluster": "Passlijn dicht",
+   "vergelijkingskaart": null,
+   "trainer": {
+    "wedstrijdmoment": "Een aanval strandt en de nieuwe balbezitter zoekt meteen zijn spits",
+    "wat_ik_wil_zien": "Ga als dichtstbijzijnde middenvelder tussen bal en spits staan en beweeg mee met de passer",
+    "als_situatie_verandert": "Is de pass al voorbij je, sluit dan achter de ontvanger aan voor de tweede bal",
+    "coachvraag": "Welke speler wilde hij meteen bereiken?",
+    "waar_ik_op_let": "Moet de bal na de wisseling opzij of kan hij direct door het midden?",
+    "oefenvorm": "4 tegen 4 met een diep aanspeelpunt per team",
+    "variatie": "Laat de spits van kant veranderen",
+    "spelerstaal": "Haal hun eerste pass eruit"
+   },
+   "handelingsaccenten": [
+    {
+     "titel": "Draai mee na verlies",
+     "tekst": "Vind de nieuwe balbezitter en zijn diepste optie."
+    },
+    {
+     "titel": "Herken de snelste route",
+     "tekst": "Kijk wie hij met één pass voorbij onze druk kan bereiken."
+    },
+    {
+     "titel": "Stap tussen beide spelers",
+     "tekst": "Sluit de passlijn terwijl je maat de bal aanvalt."
+    },
+    {
+     "titel": "Blijf meeschuiven",
+     "tekst": "Verander je hoek als de balbezitter opzij dribbelt."
+    },
+    {
+     "titel": "Sluit na de pass aan",
+     "tekst": "Is de bal voorbij je, help dan bij de volgende ontvanger."
+    }
+   ],
+   "bijschrift_tekening": "7 geeft druk. 6 blokkeert de eerste diepe pass.",
+   "eigen_formulering_nodig": false,
+   "dekking": {
+    "status": "direct",
+    "plekken": {
+     "jaarplanning": [
+      81
+     ],
+     "p_hoofdstuk": [
+      60
+     ]
+    },
+    "maanden": [
+     "februari"
+    ]
+   },
+   "bron_1_2": {
+    "paginas": [
+     200,
+     201
+    ]
+   }
+  },
+  "V23": {
+   "code": "V23",
+   "naam": "Restverdediging organiseren",
+   "soort": "omschakelen",
+   "status_code": "vastgelegd",
+   "betekenis": "Door al tijdens onze aanval de tegenstanders en de ruimte achter ons te bewaken, kunnen we een uitbraak direct opvangen.",
+   "rol": "spelers achter de aanval",
+   "p_primair": "P8a",
+   "p_ook": [],
+   "h_primair": "Collectief verdedigen",
+   "h_ook": [],
+   "p_h_1_2": "P8 / H7",
+   "verwant": "A17, V12",
+   "beslismoment": "ander (vóór balverlies)",
+   "signaal": "Bij verlies staat er al een overtal rond de diepe spelers",
+   "tegenvoorbeeld": "Beide backs vooruit zonder dekking",
+   "advies": "behouden",
+   "cluster": null,
+   "vergelijkingskaart": null,
+   "trainer": {
+    "wedstrijdmoment": "De eigen back valt aan terwijl twee tegenstanders voorin blijven",
+    "wat_ik_wil_zien": "Verdeel vóór balverlies wie de eerste pass afschermt en wie de diepste speler bewaakt. Schuif mee met de aanval",
+    "als_situatie_verandert": "Blijft een extra spits voorin, vraag dan een middenvelder om achter de bal te blijven",
+    "coachvraag": "Wie stond er al goed vóór we de bal kwijt waren?",
+    "waar_ik_op_let": "Kan een speler direct druk geven terwijl een ander de diepte bewaakt?",
+    "oefenvorm": "6 tegen 6 met snelle uitbraak na balwinst",
+    "variatie": "Laat de tegenpartij één of twee spelers voorin houden",
+    "spelerstaal": "Wie beschermt onze aanval?"
+   },
+   "handelingsaccenten": [
+    {
+     "titel": "Tel de spelers die voorin blijven",
+     "tekst": "Kijk vóór onze voorzet wie er bij hen kan uitbreken."
+    },
+    {
+     "titel": "Verdeel de verantwoordelijkheid",
+     "tekst": "Spreek af wie druk geeft en wie de diepte bewaakt."
+    },
+    {
+     "titel": "Houd een speler over",
+     "tekst": "Blijf waar mogelijk met één verdediger meer rond hun diepe spelers."
+    },
+    {
+     "titel": "Schuif met de aanval mee",
+     "tekst": "Blijf dichtbij genoeg om hun eerste pass te hinderen."
+    },
+    {
+     "titel": "Reageer als de bal omslaat",
+     "tekst": "De eerste speler stapt door en de vrije verdediger geeft rugdekking."
+    }
+   ],
+   "bijschrift_tekening": "6, 4 en 3 beschermen de aanval tegen twee uitlopers.",
+   "eigen_formulering_nodig": false,
+   "dekking": {
+    "status": "direct",
+    "plekken": {
+     "trainingsweek": [
+      74
+     ],
+     "themales": [
+      84,
+      95
+     ],
+     "p_hoofdstuk": [
+      60
+     ]
+    },
+    "maanden": []
+   },
+   "bron_1_2": {
+    "paginas": [
+     202,
+     203
+    ]
+   }
+  },
+  "V24": {
+   "code": "V24",
+   "naam": "De kortste route naar het eigen doel afsluiten",
+   "soort": "omschakelen",
+   "status_code": "vastgelegd",
+   "betekenis": "Door na balverlies eerst de weg door het midden af te sluiten, dwingen we de tegenstander een omweg te nemen.",
+   "rol": "teruglopende speler",
+   "p_primair": "P8a",
+   "p_ook": [],
+   "h_primair": "Collectief verdedigen",
+   "h_ook": [],
+   "p_h_1_2": "P8 / H7",
+   "verwant": "V12, V25",
+   "beslismoment": "ander",
+   "signaal": "De tegenstander moet om de herstellende speler heen",
+   "tegenvoorbeeld": "Sprint recht terug achter de bal",
+   "advies": "behouden",
+   "cluster": null,
+   "vergelijkingskaart": null,
+   "trainer": {
+    "wedstrijdmoment": "Na balverlies op de flank kan de tegenstander schuin door de as uitbreken",
+    "wat_ik_wil_zien": "Sprint schuin terug tussen bal en eigen doel. Stem af wie naar de bal gaat",
+    "als_situatie_verandert": "Is de as al beschermd, help dan de speler die de bal vertraagt",
+    "coachvraag": "Waar kon je de kortste route afsnijden?",
+    "waar_ik_op_let": "Moet de tegenstander om de herstellende speler heen spelen?",
+    "oefenvorm": "3 tegen 3 met omschakeling vanaf de flank",
+    "variatie": "Start de balwisseling aan de andere kant",
+    "spelerstaal": "Eerst de weg naar doel dicht"
+   },
+   "handelingsaccenten": [
+    {
+     "titel": "Zie waar het gevaar is",
+     "tekst": "Kijk van de bal naar ons doel en vind de diepste loper."
+    },
+    {
+     "titel": "Sprint schuin terug",
+     "tekst": "Kies een route die vóór de aanvaller uitkomt."
+    },
+    {
+     "titel": "Sluit eerst de as",
+     "tekst": "Kom tussen de bal en het midden van ons doel."
+    },
+    {
+     "titel": "Vertraag de aanval",
+     "tekst": "Houd de balbezitter buiten terwijl je maat terugkomt."
+    },
+    {
+     "titel": "Verdeel de lopers",
+     "tekst": "Roep wie de bal pakt en wie de diepe speler volgt."
+    }
+   ],
+   "bijschrift_tekening": "6 sprint schuin terug terwijl 3 het doel afschermt.",
+   "eigen_formulering_nodig": false,
+   "dekking": {
+    "status": "ontbreekt",
+    "plekken": {},
+    "maanden": []
+   },
+   "bron_1_2": {
+    "paginas": [
+     204,
+     205
+    ]
+   }
+  },
+  "V25": {
+   "code": "V25",
+   "naam": "Weer compact staan",
+   "soort": "omschakelen",
+   "status_code": "vastgelegd",
+   "betekenis": "Als de eerste druk is uitgespeeld, komen we weer dicht bij elkaar zodat de tegenstander niet door ons team kan spelen.",
+   "rol": "linies",
+   "p_primair": "P8a",
+   "p_ook": [],
+   "h_primair": "Collectief verdedigen",
+   "h_ook": [],
+   "p_h_1_2": "P8 / H7",
+   "verwant": "T03, V10",
+   "beslismoment": "ander",
+   "signaal": "De afstanden zijn hersteld vóór er opnieuw wordt uitgestapt",
+   "tegenvoorbeeld": "Eén jager blijft alleen druk zetten",
+   "advies": "behouden",
+   "cluster": null,
+   "vergelijkingskaart": null,
+   "trainer": {
+    "wedstrijdmoment": "De eerste druk na balverlies wordt uitgespeeld en de linies liggen uit elkaar",
+    "wat_ik_wil_zien": "Laat de voorste spelers terug aansluiten terwijl de achterste lijn de diepte bewaakt. Herstel eerst de centrale afstanden",
+    "als_situatie_verandert": "Wordt de bal teruggespeeld, schuif dan samen op naar een nieuw drukmoment",
+    "coachvraag": "Wanneer konden jullie weer samen jagen?",
+    "waar_ik_op_let": "Is de pass tussen de linies afgesloten voordat de ploeg opnieuw uitstapt?",
+    "oefenvorm": "5 tegen 5 met een vrije startpass na balwinst",
+    "variatie": "Laat na de startpass ook een directe dieptebal toe",
+    "spelerstaal": "Kom terug bij elkaar"
+   },
+   "handelingsaccenten": [
+    {
+     "titel": "Herken dat de druk weg is",
+     "tekst": "De tegenstander kijkt vrij vooruit en onze eerste jager is voorbijgespeeld."
+    },
+    {
+     "titel": "Herstel van binnenuit",
+     "tekst": "Loop terug naar de as en sluit de kortste weg naar doel."
+    },
+    {
+     "titel": "Verklein de afstanden",
+     "tekst": "Kom dichter bij de medespelers naast en achter je."
+    },
+    {
+     "titel": "Houd de diepte veilig",
+     "tekst": "De laatste lijn vangt de lopers op terwijl het middenveld terugkomt."
+    },
+    {
+     "titel": "Ga weer samen",
+     "tekst": "Schuif als ploeg vooruit bij een gedwongen terugspeelbal."
+    }
+   ],
+   "bijschrift_tekening": "9, 8 en 6 keren terug tussen de bal en het doel.",
+   "eigen_formulering_nodig": false,
+   "dekking": {
+    "status": "direct",
+    "plekken": {
+     "jaarplanning": [
+      81
+     ],
+     "p_hoofdstuk": [
+      45,
+      60
+     ],
+     "woordenboek": [
+      19
+     ]
+    },
+    "maanden": [
+     "februari"
+    ]
+   },
+   "bron_1_2": {
+    "paginas": [
+     206,
+     207
+    ]
+   }
+  },
+  "A29": {
+   "code": "A29",
+   "naam": "Het duel kiezen",
+   "soort": "aanvallen",
+   "status_code": "concept",
+   "betekenis": "Het herkennen van een situatie waarin het aangaan van een individueel duel een effectieve mogelijkheid biedt om een tegenstander uit te spelen, ruimte te creëren of een scoringskans te ontwikkelen.",
+   "rol": "balbezitter tegenover een directe tegenstander, ook binnen een overtal",
+   "p_primair": "P3",
+   "p_ook": [
+    "P4"
+   ],
+   "h_primair": "H3",
+   "h_ook": [
+    "H1"
+   ],
+   "p_h_1_2": "—",
+   "verwant": "H3, A02, A06, A21, A27 (variant: ruimte laten voor het duel); tegen V18, V12",
+   "beslismoment": "eigen: zelfstandig passeren levert voordeel op",
+   "signaal": "Ruimte achter de directe tegenstander; geen tweede verdediger in de looproute; de speler versnelt op hem af en kiest een kant",
+   "tegenvoorbeeld": "Een tweede verdediger is al onderweg en een ploeggenoot staat vrij met meer voordeel",
+   "advies": "concept; na praktijktoets eventueel vastleggen (54)",
+   "cluster": "Lokken",
+   "vergelijkingskaart": "T01",
+   "trainer": {},
+   "handelingsaccenten": [],
+   "bijschrift_tekening": "",
+   "eigen_formulering_nodig": false,
+   "dekking": {
+    "status": "concept",
+    "plekken": {},
+    "maanden": []
+   },
+   "bron_1_2": {}
+  }
+ },
+ "vergelijkingskaarten": {
+  "T01": {
+   "code": "T01",
+   "naam": "Overlap of underlap",
+   "soort": "vergelijkingskaart",
+   "betekenis": "Met een extra loopactie naast de buitenspeler maken we een twee tegen één. We kiezen de route die de verdediging openlaat.",
+   "varianten": [
+    "A13",
+    "A14"
+   ],
+   "p_primair": "P3",
+   "eigen_formulering_nodig": true,
+   "bron_1_2": {
+    "paginas": [
+     208
+    ]
+   }
+  },
+  "T02": {
+   "code": "T02",
+   "naam": "Vrijkomen in de scoringszone",
+   "soort": "vergelijkingskaart",
+   "betekenis": "Door op verschillende momenten voor doel vrij te komen, geven we de aangever meerdere mogelijkheden om een kans te maken.",
+   "varianten": [
+    "A23",
+    "A24",
+    "A25"
+   ],
+   "p_primair": "P4",
+   "eigen_formulering_nodig": true,
+   "bron_1_2": {
+    "paginas": [
+     209
+    ]
+   }
+  },
+  "T03": {
+   "code": "T03",
+   "naam": "Ruimte verkleinen",
+   "soort": "vergelijkingskaart",
+   "betekenis": "Door de afstanden in de ploeg kleiner te maken, kunnen we de tegenstander insluiten en elkaar bij een duel helpen.",
+   "varianten": [
+    "V02",
+    "V05",
+    "V07",
+    "V10"
+   ],
+   "p_primair": "P7",
+   "eigen_formulering_nodig": true,
+   "bron_1_2": {
+    "paginas": [
+     210
+    ]
+   }
+  }
+ }
+}

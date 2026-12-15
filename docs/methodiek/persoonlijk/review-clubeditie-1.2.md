@@ -1,6 +1,6 @@
 # Voorstel Spoor 1 — Review Leerlijn Sofian 2.0, Clubeditie 1.2 (definitieve reviewversie)
 
-*Spoor 1 (persoonlijke methodiek). Onafhankelijke inhoudelijke en redactionele review volgens `00_Opdracht`, ronde 1 en 2, 15-12-2026. **Er is niets gewijzigd** aan het handboek, de ClubComm-code, de database of de app. Dit document is bedoeld om de bevindingen te vergelijken met die van andere reviewers, vóór er besloten wordt wat er verandert.*
+*Spoor 1 (persoonlijke methodiek). **Na de beslissingen van 15-12 zijn A2 (E5) en A21/A29 (E4) bijgesteld; de keuzes staan in `keuzes-versie-1.3.md`.** Onafhankelijke inhoudelijke en redactionele review volgens `00_Opdracht`, ronde 1 en 2, 15-12-2026. **Er is niets gewijzigd** aan het handboek, de ClubComm-code, de database of de app. Dit document is bedoeld om de bevindingen te vergelijken met die van andere reviewers, vóór er besloten wordt wat er verandert.*
 
 ## 0. Verantwoording
 
@@ -586,12 +586,12 @@ De trainer kiest **één** oorzaak per week. Zijn de oorzaken niet uit elkaar te
 | **Wedstrijdsituatie** | Een herkenbaar beeld | **Ja, als tekst**: p. 14 (buitenspeler alleen tegen de back), p. 50–51 (*"Een geslaagd duel telt ook als oplossing"*), T01 | Wordt het wedstrijdmoment van de nieuwe kaart |
 
 **Voorstel [R]: A29 *Het duel kiezen*** (P3, ook P4 · H3, ook H1)
-- **Betekenis:** *"Als je met ruimte achter je tegenstander alleen tegenover hem staat, kies je er bewust voor hem uit te spelen."*
+- **Betekenis (vastgesteld door Sofian, 15-12):** *"Het herkennen van een situatie waarin het aangaan van een individueel duel een effectieve mogelijkheid biedt om een tegenstander uit te spelen, ruimte te creëren of een scoringskans te ontwikkelen."* Status: **conceptvaardigheid** (53 vastgelegd + 1 concept).
 - **Rol:** de balbezitter met een directe tegenstander, meestal de buitenspeler.
 - **Signaal:** de tweede verdediger is niet in de looproute, er is ruimte achter de verdediger, en de balbezitter versnelt op hem af en kiest een kant.
 - **Tegenvoorbeeld:** de tweede verdediger is onderweg en een ploeggenoot staat vrij. Dan is afspelen beter (p. 23-coachvraag, A21).
 - **Afbakening, om dubbele betekenis te voorkomen:**
-  - **A21** = overtal met een tweede aanvaller; de pass is de eerste optie.
+  - **A21** = een gezamenlijk overtal benutten. *Bijgesteld na het besluit van 15-12:* binnen het overtal mag de speler ook zelf passeren als dat de beste oplossing is; de pass is geen voorgeschreven eerste optie.
   - **A06** = dribbelen *om te lokken* en daarna af te spelen.
   - **A29** = zelf voorbij is het doel; er is geen passoptie nodig.
 - **Naam:** niet *Passeren* (dat is H3), niet *Dribbelen* (een middel) en niet *1 tegen 1 aanvallen* (verwarring met H7 *1 tegen 1 verdedigen*).
@@ -621,7 +621,7 @@ De trainer kiest **één** oorzaak per week. Zijn de oorzaken niet uit elkaar te
 | Losmaken 17.15–17.21 (p. 75) | Iedereen met een bal in de eigen ruimte | Hetzelfde, met de handen en voetwerk | — | 100 % |
 | A1 17.21–17.27 (p. 75) | 2 vakken van 20 × 10: vak 1 K + 7, vak 2 K + 8, rondlopende passvorm | Startpunt in een hoek: pass en aanname met de voet | Twee spelers per positie | ± 80 % |
 | B1 17.27–17.33 | Zelfde vakken, **twee** middenspelers per vak | Passer naar het midden | Wissel door per beurt | ± 80 % |
-| A2 17.33–17.39 | Per vak de keeper als eindspeler en twee trio's (2 aanvallers + 1 verdediger) die per beurt wisselen. Vak 1 K + 7, vak 2 K + 8 | Eindspeler: aanname en doorspelen | Trio's wisselen per beurt | ± 60 %. Beter: **drie vakken** als het veld dat toelaat |
+| A2 17.33–17.39 | *Gecorrigeerd na opmerking van Sofian (15-12): de extra spelers hadden geen rol.* Per vak: de keeper als eindspeler aan de ene kant, trio 1 (2 aanvallers + 1 verdediger) speelt, trio 2 wacht en legt de volgende bal klaar. **Vak 1:** K + 2 trio's + 1 tweede eindspeler aan de andere kant (de speelrichting wisselt per beurt) = K + 7. **Vak 2:** hetzelfde + 1 speler die per poging *begeleid of zonder hulp* noteert en na elke beurt inwisselt = K + 8. Totaal 17 | Eindspeler: aanname en doorspelen | Trio's wisselen per beurt; de noteerder wisselt mee | schatting ± 60 %. Beter: **drie vakken** als het veld dat toelaat |
 | B2 17.39–17.45 | Per vak 3 tegen 2, de keeper aan één kant en een eindspeler aan de andere. Vak 1 K + 7, vak 2 K + 8 | Eindspeler en opbouwer na balwinst | Wissel na elke beurt | ± 70 % |
 | 4 tegen 3 / 4 tegen 4 17.48–18.02 (p. 76) | **Klopt al:** 2 × 8 met een meevoetballende keeper, plus 1 starter die rouleert | In de vorm | Starter wisselt na elk dubbel spel | ± 95 % |
 | 8 tegen 8 18.06–18.30 | **Klopt al:** 8 + 8 + 1 neutraal | Op doel | Neutrale rol wisselt per 6 min | 100 % |
@@ -636,7 +636,7 @@ De trainer kiest **één** oorzaak per week. Zijn de oorzaken niet uit elkaar te
 | **P8b** Direct diep of eerst veiligstellen (p. 63) | Zoals P8a. Laatste ronde: veld 1 4 tegen 4 met beide keepers op grote doelen, veld 2 3 tegen 3 op kleine doelen, 1 wissel | Op doel; snelle uitworp | Rouleren per 3 min | ± 95 % |
 | **Themales** (15 min, p. 85–95) | 8 duo's en 1 trio, keepers doen mee | Gewoon in een duo | — | 100 % |
 
-*De percentages actief zijn schattingen op basis van de indeling. Meten op het veld is aanbeveling 2 [T].*
+*De percentages actief zijn **schattingen**, niet gemeten. Ze blijven als schatting staan tot ze op het veld zijn gemeten (aanbeveling 2) [T]. Elke indeling is nagerekend op 15 veldspelers + 2 keepers. De organisatie wordt in de volgende fase volledig uitgetekend.*
 
 ### E6. Wat moet de trainer weten, en wat heeft de speler nodig?
 
