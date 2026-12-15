@@ -1,5 +1,5 @@
 {
- "titel": "Methodiekregister Leerlijn Sofian (versie 0.1, concept)",
+ "titel": "Methodiekregister Leerlijn Sofian (versie 0.2, concept)",
  "toelichting": "Eén inhoudsbron voor alle uitgaven. Gebouwd uit Clubeditie 1.2 (PDF en tekstexport), de review (ronde 1 en 2) en de keuzes van 15-12-2026. Oude codes blijven ongewijzigd.",
  "hoofdvaardigheden": {
   "H1": "Aannemen en meenemen",
@@ -254,7 +254,8 @@
      104,
      105
     ]
-   }
+   },
+   "planning_voorstel": "augustus"
   },
   "A03": {
    "code": "A03",
@@ -386,7 +387,7 @@
     }
    ],
    "bijschrift_tekening": "8 komt al vrij terwijl de bal naar 6 rolt.",
-   "eigen_formulering_nodig": true,
+   "eigen_formulering_nodig": false,
    "dekking": {
     "status": "direct",
     "plekken": {
@@ -412,6 +413,55 @@
      108,
      109
     ]
+   },
+   "eigen_1_3": {
+    "bedoeling": "Voorbij de eerste druk komen met een speler die met zijn gezicht naar voren kan verder spelen.",
+    "signalen": [
+     "De directe lijn naar jou is dicht; een ploeggenoot dichter bij de bal kan wél ontvangen.",
+     "Jouw verdediger kijkt naar de bal, niet naar jou.",
+     "Achter de jager is ruimte om met de kaats vooruit te gaan."
+    ],
+    "accenten": [
+     [
+      "Voorspel de eerste pass",
+      "Zie naar wie de balbezitter kan spelen, nog voor hij speelt."
+     ],
+     [
+      "Weet waar je heen wilt",
+      "Ken je draairuimte voordat de kaats komt."
+     ],
+     [
+      "Vertrek uit zijn blikveld",
+      "Beweeg op het moment dat jouw verdediger naar de bal kijkt."
+     ],
+     [
+      "Wees er vóór de aanname",
+      "De bal rolt nog naar je ploeggenoot als jij al vrij bent."
+     ],
+     [
+      "Open je heupen",
+      "Sta zo dat je de kaats met je gezicht naar voren meeneemt."
+     ]
+    ],
+    "oplossingen": [
+     "vrijkomen terwijl de bal naar 6 rolt",
+     "de 3 speelt de 8 direct in als de lijn opengaat",
+     "de 3 dribbelt zelf in als de jager de 8 volgt (A06)",
+     "de 6 draait zelf door als hij ruimte heeft"
+    ],
+    "uitlokken": "De jager kiest zelf welke lijn hij sluit. Zijn beide lijnen steeds dicht, maak het vak breder. Laat de jager wisselen tussen volgen en afschermen.",
+    "gelukt": "8 is uit de schaduw vóór de 6 aanneemt en ontvangt met zijn gezicht vooruit.",
+    "ook": "Een directe pass van 3 naar 8 als die lijn open was.",
+    "speler": {
+     "Wat zie je?": "Wie kan de bal nu wél krijgen?",
+     "Wat willen we bereiken?": "Voorbij de spits komen met iemand die vooruit kijkt.",
+     "Waar ligt de ruimte?": "Achter de jager, en naast de verdediger die naar de bal kijkt.",
+     "Welke mogelijkheden heb je?": "Direct, via je maat, of ruimte maken voor een ander.",
+     "Wat zou jij kiezen?": "En op welk moment vertrek je?",
+     "Wat gebeurde er na jouw keuze?": "Kon je met je gezicht naar voren verder?"
+    },
+    "situatie": "Je maat met de bal kan jou niet direct bereiken. Er staat iemand in de lijn.",
+    "rolnr": 8
    }
   },
   "A05": {
@@ -479,7 +529,8 @@
      110,
      111
     ]
-   }
+   },
+   "planning_voorstel": "augustus"
   },
   "A06": {
    "code": "A06",
@@ -796,7 +847,8 @@
      118,
      119
     ]
-   }
+   },
+   "planning_voorstel": "maart"
   },
   "A10": {
    "code": "A10",
@@ -867,7 +919,8 @@
      120,
      121
     ]
-   }
+   },
+   "planning_voorstel": "november"
   },
   "A11": {
    "code": "A11",
@@ -934,7 +987,8 @@
      122,
      123
     ]
-   }
+   },
+   "planning_voorstel": "oktober"
   },
   "A12": {
    "code": "A12",
@@ -1088,7 +1142,8 @@
      126,
      127
     ]
-   }
+   },
+   "planning_voorstel": "maart"
   },
   "A14": {
    "code": "A14",
@@ -1153,7 +1208,8 @@
      128,
      129
     ]
-   }
+   },
+   "planning_voorstel": "maart"
   },
   "A15": {
    "code": "A15",
@@ -1218,7 +1274,8 @@
      130,
      131
     ]
-   }
+   },
+   "planning_voorstel": "maart"
   },
   "A16": {
    "code": "A16",
@@ -1295,7 +1352,8 @@
      132,
      133
     ]
-   }
+   },
+   "planning_voorstel": "oktober"
   },
   "A17": {
    "code": "A17",
@@ -1368,7 +1426,8 @@
      134,
      135
     ]
-   }
+   },
+   "planning_voorstel": "maart"
   },
   "A18": {
    "code": "A18",
@@ -1433,7 +1492,8 @@
      136,
      137
     ]
-   }
+   },
+   "planning_voorstel": "maart"
   },
   "A19": {
    "code": "A19",
@@ -1578,7 +1638,8 @@
      140,
      141
     ]
-   }
+   },
+   "planning_voorstel": "november"
   },
   "A21": {
    "code": "A21",
@@ -1731,7 +1792,8 @@
      144,
      145
     ]
-   }
+   },
+   "planning_voorstel": "oktober"
   },
   "A23": {
    "code": "A23",
@@ -1802,7 +1864,8 @@
      146,
      147
     ]
-   }
+   },
+   "planning_voorstel": "april"
   },
   "A24": {
    "code": "A24",
@@ -1873,7 +1936,8 @@
      148,
      149
     ]
-   }
+   },
+   "planning_voorstel": "april"
   },
   "A25": {
    "code": "A25",
@@ -1946,7 +2010,8 @@
      150,
      151
     ]
-   }
+   },
+   "planning_voorstel": "april"
   },
   "A26": {
    "code": "A26",
@@ -2098,7 +2163,8 @@
      154,
      155
     ]
-   }
+   },
+   "planning_voorstel": "november"
   },
   "A28": {
    "code": "A28",
@@ -2232,7 +2298,7 @@
     }
    ],
    "bijschrift_tekening": "6 stapt tussen de bal en de diepe speler.",
-   "eigen_formulering_nodig": true,
+   "eigen_formulering_nodig": false,
    "dekking": {
     "status": "direct",
     "plekken": {
@@ -2261,6 +2327,55 @@
      158,
      159
     ]
+   },
+   "eigen_1_3": {
+    "bedoeling": "De tegenstander de pass vooruit afnemen, zodat hij breed of terug moet spelen.",
+    "signalen": [
+     "De balbezitter kijkt op en zoekt een speler achter jou.",
+     "Een tegenstander biedt zich aan in jouw rug.",
+     "De balbezitter verplaatst zich, dus de lijn verschuift."
+    ],
+    "accenten": [
+     [
+      "Sta klaar voor beide kanten",
+      "Sta laag en ingedraaid, zodat je naar links en rechts kunt schuiven."
+     ],
+     [
+      "Weet wie er achter je staat",
+      "Kijk over je schouder voordat de bal er is."
+     ],
+     [
+      "Lees de passer",
+      "Zijn heupen en standbeen vertellen waar de bal heen gaat."
+     ],
+     [
+      "Schuif mee met de bal",
+      "Beweegt de balbezitter, dan beweeg jij mee om de lijn dicht te houden."
+     ],
+     [
+      "Praat met je achterman",
+      "Laat hem weten welke lijn jij dicht hebt."
+     ]
+    ],
+    "oplossingen": [
+     "de lijn dicht houden en meeschuiven",
+     "de pass onderscheppen als hij toch komt",
+     "drukzetten als de balbezitter de bal niet onder controle heeft",
+     "de ruimte bij de ontvanger klein maken als de pass al onderweg is"
+    ],
+    "uitlokken": "Speel 3 tegen 3 met een diep aanspeelpunt dat vrij van kant mag wisselen. Een punt voor de verdedigers als de bal drie passes lang niet in de diepte komt.",
+    "gelukt": "De ontvanger in je rug is niet bereikbaar, ook niet nadat de balbezitter zich verplaatst.",
+    "ook": "Je onderschept de pass of dwingt een breed balletje af.",
+    "speler": {
+     "Wat zie je?": "Wie staat er in jouw rug?",
+     "Wat willen we bereiken?": "Dat hun pass vooruit niet aankomt.",
+     "Waar ligt de ruimte?": "Tussen de balbezitter en de speler achter jou.",
+     "Welke mogelijkheden heb je?": "Lijn dicht, onderscheppen of drukzetten.",
+     "Wat zou jij kiezen?": "En wanneer schuif je mee?",
+     "Wat gebeurde er na jouw keuze?": "Moest hij breed of terug spelen?"
+    },
+    "situatie": "De tegenstander met de bal wil naar een speler achter jou spelen.",
+    "rolnr": 6
    }
   },
   "V02": {
@@ -2332,7 +2447,8 @@
      160,
      161
     ]
-   }
+   },
+   "planning_voorstel": "mei"
   },
   "V03": {
    "code": "V03",
@@ -2401,7 +2517,8 @@
      162,
      163
     ]
-   }
+   },
+   "planning_voorstel": "mei"
   },
   "V04": {
    "code": "V04",
@@ -2707,7 +2824,8 @@
      170,
      171
     ]
-   }
+   },
+   "planning_voorstel": "februari"
   },
   "V08": {
    "code": "V08",
@@ -2777,7 +2895,8 @@
      172,
      173
     ]
-   }
+   },
+   "planning_voorstel": "december"
   },
   "V09": {
    "code": "V09",
@@ -2842,7 +2961,8 @@
      174,
      175
     ]
-   }
+   },
+   "planning_voorstel": "mei"
   },
   "V10": {
    "code": "V10",
@@ -2907,7 +3027,8 @@
      176,
      177
     ]
-   }
+   },
+   "planning_voorstel": "februari"
   },
   "V11": {
    "code": "V11",
@@ -2963,7 +3084,7 @@
     }
    ],
    "bijschrift_tekening": "3 stapt door op de spits en 2 sluit achter hem.",
-   "eigen_formulering_nodig": true,
+   "eigen_formulering_nodig": false,
    "dekking": {
     "status": "direct",
     "plekken": {
@@ -2980,6 +3101,55 @@
      178,
      179
     ]
+   },
+   "eigen_1_3": {
+    "bedoeling": "De ontvanger vóór de laatste lijn vroeg storen, zodat hij niet kan draaien, terwijl de ruimte achter jou bewaakt blijft.",
+    "signalen": [
+     "Een spits zakt uit voor de laatste lijn en vraagt de bal.",
+     "De passer kijkt op en speelt in.",
+     "Een ploeggenoot staat klaar om jouw plek te bewaken."
+    ],
+    "accenten": [
+     [
+      "Sta klaar om te gaan",
+      "Sta op je voorvoeten, licht ingedraaid, met de aanvaller in beeld."
+     ],
+     [
+      "Check je rug",
+      "Weet wie jouw plek overneemt voordat je gaat."
+     ],
+     [
+      "Ga op de pass",
+      "Vertrek als de bal onderweg is, niet als hij er al is."
+     ],
+     [
+      "Rem op tijd",
+      "Kom op armlengte laag tot stilstand, zodat hij je niet voorbij kan."
+     ],
+     [
+      "Pak hem of houd hem met zijn rug naar ons doel",
+      "Onderschep als het kan; anders laat je hem niet draaien."
+     ]
+    ],
+    "oplossingen": [
+     "uitstappen en de bal onderscheppen",
+     "uitstappen en de spits met zijn rug naar het doel houden",
+     "blijven staan als niemand de diepte bewaakt",
+     "de spits laten gaan en overgeven aan de 6 (V09)"
+    ],
+    "uitlokken": "Speel 3 tegen 3 met een keeper en een spits die mag inzakken. Voeg later een diepe loper vanaf de flank toe, zodat uitstappen zonder dekking zichtbaar wordt bestraft.",
+    "gelukt": "Je stapt uit terwijl een ploeggenoot de diepte bewaakt, en de spits kan niet draaien.",
+    "ook": "Je blijft staan omdat niemand de diepte bewaakt.",
+    "speler": {
+     "Wat zie je?": "Wie komt er naar de bal toe, en wie staat er achter jou?",
+     "Wat willen we bereiken?": "Dat hun spits niet kan draaien.",
+     "Waar ligt de ruimte?": "Achter jou, als jij uitstapt.",
+     "Welke mogelijkheden heb je?": "Gaan, blijven, of overgeven.",
+     "Wat zou jij kiezen?": "En wie zeg je dat je gaat?",
+     "Wat gebeurde er na jouw keuze?": "Kon hij draaien? Was je rug gedekt?"
+    },
+    "situatie": "Een spits komt de bal vragen voor jullie laatste lijn.",
+    "rolnr": 3
    }
   },
   "V12": {
@@ -3053,7 +3223,8 @@
      180,
      181
     ]
-   }
+   },
+   "planning_voorstel": "december"
   },
   "V13": {
    "code": "V13",
@@ -3118,7 +3289,8 @@
      182,
      183
     ]
-   }
+   },
+   "planning_voorstel": "februari"
   },
   "V14": {
    "code": "V14",
@@ -3183,7 +3355,8 @@
      184,
      185
     ]
-   }
+   },
+   "planning_voorstel": "februari"
   },
   "V15": {
    "code": "V15",
@@ -3326,7 +3499,8 @@
      188,
      189
     ]
-   }
+   },
+   "planning_voorstel": "april"
   },
   "V17": {
    "code": "V17",
@@ -3395,7 +3569,8 @@
      190,
      191
     ]
-   }
+   },
+   "planning_voorstel": "april"
   },
   "V18": {
    "code": "V18",
@@ -3466,7 +3641,8 @@
      192,
      193
     ]
-   }
+   },
+   "planning_voorstel": "februari"
   },
   "V19": {
    "code": "V19",
@@ -3535,7 +3711,8 @@
      194,
      195
     ]
-   }
+   },
+   "planning_voorstel": "april"
   },
   "V20": {
    "code": "V20",
@@ -3606,7 +3783,8 @@
      196,
      197
     ]
-   }
+   },
+   "planning_voorstel": "december"
   },
   "V21": {
    "code": "V21",
@@ -3837,7 +4015,8 @@
      202,
      203
     ]
-   }
+   },
+   "planning_voorstel": "januari"
   },
   "V24": {
    "code": "V24",
@@ -3902,7 +4081,8 @@
      204,
      205
     ]
-   }
+   },
+   "planning_voorstel": "januari"
   },
   "V25": {
    "code": "V25",
@@ -4005,7 +4185,14 @@
    "advies": "concept; na praktijktoets eventueel vastleggen (54)",
    "cluster": "Lokken",
    "vergelijkingskaart": "T01",
-   "trainer": {},
+   "trainer": {
+    "wedstrijdmoment": "De 7 krijgt de bal aan de zijlijn tegenover de 2 van de tegenstander; de 6 van de tegenstander staat nog ver weg",
+    "als_situatie_verandert": "Komt de tweede verdediger er al aan, speel dan af of houd de bal tot er hulp is",
+    "coachvraag": "Wat zag je achter je man voordat je ging?",
+    "waar_ik_op_let": "Kijkt de speler vóór de aanname achter zijn man, en kiest hij een kant?",
+    "oefenvorm": "1 tegen 1 naar twee kleine doeltjes, met een late tweede verdediger",
+    "variatie": "Geef de aanvaller een ploeggenoot die vrij mag lopen; dan wordt het een keuze tussen duel en pass"
+   },
    "handelingsaccenten": [],
    "bijschrift_tekening": "",
    "eigen_formulering_nodig": false,
@@ -4014,7 +4201,66 @@
     "plekken": {},
     "maanden": []
    },
-   "bron_1_2": {}
+   "bron_1_2": {},
+   "eigen_1_3": {
+    "bedoeling": "Een tegenstander zelf uitspelen op het moment dat dat meer oplevert dan een pass: een kans, ruimte voor een ander of een man meer achter de bal.",
+    "signalen": [
+     "Achter je directe tegenstander is ruimte.",
+     "Er staat geen tweede verdediger in je looproute, of die is nog te ver weg.",
+     "Je tegenstander staat recht op je, of op zijn hakken."
+    ],
+    "accenten": [
+     [
+      "Kijk achter je man",
+      "Weet waar de ruimte is voordat je de bal krijgt."
+     ],
+     [
+      "Ga op hem af",
+      "Laat hem kiezen: stilstaan of achteruit."
+     ],
+     [
+      "Kies zijn zwakke kant",
+      "Ga langs de kant waar zijn gewicht niet staat."
+     ],
+     [
+      "Verander van tempo",
+      "Eerst rustig, dan versnellen op het moment dat hij reageert."
+     ],
+     [
+      "Na het duel: vooruit",
+      "Neem de bal mee de ruimte in en kijk meteen wat er vrijkomt."
+     ]
+    ],
+    "oplossingen": [
+     "zelf passeren en doorgaan richting doel",
+     "het duel aangaan en afspelen als de tweede verdediger komt (A21)",
+     "inspelen op een ploeggenoot met meer voordeel",
+     "de bal houden en wachten op hulp (H4)"
+    ],
+    "uitlokken": "Speel 1 tegen 1 met ruimte achter de verdediger. Laat na twee seconden een tweede verdediger starten. Varieer zijn startplek, zodat de aanvaller moet kijken of het duel nog loont.",
+    "gelukt": "De speler gaat het duel aan terwijl er ruimte achter zijn man is en de tweede verdediger nog ver weg is.",
+    "ook": "Hij gaat het duel niet aan omdat er al een tweede verdediger aankomt, en speelt af.",
+    "tegenvoorbeeld": "Hij gaat het duel aan terwijl een tweede verdediger al dichtbij is en een ploeggenoot vrij staat.",
+    "speler": {
+     "Wat zie je?": "Hoeveel ruimte is er achter jouw tegenstander?",
+     "Wat willen we bereiken?": "Een kans, of ruimte voor een ander.",
+     "Waar ligt de ruimte?": "Achter hem, of aan de kant waar zijn gewicht niet staat.",
+     "Welke mogelijkheden heb je?": "Zelf gaan, afspelen, of de bal houden.",
+     "Wat zou jij kiezen?": "En wanneer versnel je?",
+     "Wat gebeurde er na jouw keuze?": "Kwam er na het duel iets vrij?"
+    },
+    "situatie": "Jij hebt de bal en één tegenstander staat tegenover je. Achter hem is ruimte.",
+    "rolnr": 7,
+    "trainer": {
+     "wedstrijdmoment": "De 7 krijgt de bal aan de zijlijn tegenover de 2 van de tegenstander; de 6 van de tegenstander staat nog ver weg",
+     "als_situatie_verandert": "Komt de tweede verdediger er al aan, speel dan af of houd de bal tot er hulp is",
+     "coachvraag": "Wat zag je achter je man voordat je ging?",
+     "waar_ik_op_let": "Kijkt de speler vóór de aanname achter zijn man, en kiest hij een kant?",
+     "oefenvorm": "1 tegen 1 naar twee kleine doeltjes, met een late tweede verdediger",
+     "variatie": "Geef de aanvaller een ploeggenoot die vrij mag lopen; dan wordt het een keuze tussen duel en pass"
+    }
+   },
+   "planning_voorstel": "september"
   }
  },
  "vergelijkingskaarten": {
@@ -4028,11 +4274,49 @@
     "A14"
    ],
    "p_primair": "P3",
-   "eigen_formulering_nodig": true,
+   "eigen_formulering_nodig": false,
    "bron_1_2": {
     "paginas": [
      208
     ]
+   },
+   "eigen_1_3": {
+    "vraag": "Ga ik buitenom of binnendoor langs mijn buitenspeler?",
+    "keuze": [
+     [
+      "A13 Overlap",
+      "buitenom",
+      "De back van de tegenstander blijft binnen staan; de zijlijn is vrij."
+     ],
+     [
+      "A14 Underlap",
+      "binnendoor",
+      "De back gaat mee naar buiten; tussen back en centrale verdediger ontstaat een gat."
+     ]
+    ],
+    "accenten": [
+     [
+      "Vertrek als je maat kan kijken",
+      "Start pas als de buitenspeler de bal onder controle heeft."
+     ],
+     [
+      "Lees de back",
+      "Waar hij staat, bepaalt jouw route."
+     ],
+     [
+      "Kies een andere lijn",
+      "Loop niet waar je maat al staat."
+     ],
+     [
+      "Laat je zien in de loop",
+      "Blijf in zijn blikveld, ook als je versnelt."
+     ],
+     [
+      "Zeg waar je de bal wilt",
+      "Eén woord is genoeg: \"buiten\" of \"binnen\"."
+     ]
+    ],
+    "vraag_speler": "Wat deed hun back toen jij vertrok?"
    }
   },
   "T02": {
@@ -4046,11 +4330,54 @@
     "A25"
    ],
    "p_primair": "P4",
-   "eigen_formulering_nodig": true,
+   "eigen_formulering_nodig": false,
    "bron_1_2": {
     "paginas": [
      209
     ]
+   },
+   "eigen_1_3": {
+    "vraag": "Op welk moment en op welke plek kom ik vrij voor de voorzet?",
+    "keuze": [
+     [
+      "A23 Eerste paal",
+      "vroeg en kort",
+      "De verdediger blijft op de lijn; de ruimte vóór hem is open."
+     ],
+     [
+      "A24 Tweede paal",
+      "laat en ver",
+      "De verdedigers kijken naar de bal; in hun rug is ruimte."
+     ],
+     [
+      "A25 Teruggetrokken voorzet",
+      "achter de lijn",
+      "De verdedigers zakken in; de ruimte bij de penaltystip blijft leeg."
+     ]
+    ],
+    "accenten": [
+     [
+      "Begin waar hij je niet ziet",
+      "Start in de rug van je verdediger."
+     ],
+     [
+      "Kies een andere plek dan je maat",
+      "Twee aanvallers op één plek is één kans."
+     ],
+     [
+      "Lees de verdedigers",
+      "Zakken ze in, kom dan terug; blijven ze staan, ga ervoor."
+     ],
+     [
+      "Versnel op het laatste moment",
+      "Kom pas als de aangever kan geven."
+     ],
+     [
+      "Raak hem richting doel",
+      "Eén keer raken is vaak genoeg."
+     ]
+    ],
+    "vraag_speler": "Welke plek bleef leeg toen de bal kwam?"
    }
   },
   "T03": {
@@ -4065,12 +4392,914 @@
     "V10"
    ],
    "p_primair": "P7",
-   "eigen_formulering_nodig": true,
+   "eigen_formulering_nodig": false,
    "bron_1_2": {
     "paginas": [
      210
     ]
+   },
+   "eigen_1_3": {
+    "vraag": "Hoe maken we samen de ruimte rond de bal klein?",
+    "keuze": [
+     [
+      "V02 Naar een kant dwingen",
+      "de eerste verdediger",
+      "De balbezitter heeft nog meer dan één kant om te kiezen."
+     ],
+     [
+      "V05 Samen doordekken",
+      "de tweede en derde",
+      "De eerste verdediger zet druk; de anderen moeten mee."
+     ],
+     [
+      "V07 Knijpen naar de as",
+      "de laatste lijn",
+      "De bal is op de flank; het midden moet dicht."
+     ],
+     [
+      "V10 Kantelen met de bal",
+      "de hele ploeg",
+      "De bal gaat naar de andere kant; iedereen schuift mee."
+     ]
+    ],
+    "accenten": [
+     [
+      "Kijk wie er naast en achter je staat",
+      "Weet het voordat je vertrekt."
+     ],
+     [
+      "Lees waar hij heen wil",
+      "Zijn eerste aanname vertelt zijn plan."
+     ],
+     [
+      "Maak het midden dicht",
+      "Liever een pass naar buiten dan door het hart."
+     ],
+     [
+      "Kom dichter bij elkaar",
+      "Hoe kleiner de afstand, hoe sneller de hulp."
+     ],
+     [
+      "Sluit hem in",
+      "Zijlijn, ploeggenoot en jij vormen samen de muur."
+     ]
+    ],
+    "vraag_speler": "Wie hielp jou, en wanneer?"
    }
   }
- }
+ },
+ "begrippen": [
+  {
+   "woord": "Drukzetten",
+   "definitie": "Eén speler gaat op de balbezitter af en neemt hem tijd en ruimte af.",
+   "niet": "Jagen (dat doe je samen).",
+   "code": "V03"
+  },
+  {
+   "woord": "Jagen",
+   "definitie": "Samen drukzetten: meerdere spelers gaan tegelijk vooruit en sluiten de korte opties rond de bal af.",
+   "niet": "Drukzetten (één speler).",
+   "code": "V04, V05"
+  },
+  {
+   "woord": "Terugjagen",
+   "definitie": "Direct na balverlies druk zetten om de bal meteen terug te winnen.",
+   "niet": "Herstellen.",
+   "code": "V21"
+  },
+  {
+   "woord": "Herstellen",
+   "definitie": "Na balverlies eerst terug achter de bal komen en de weg naar het eigen doel dichtmaken.",
+   "niet": "Terugjagen.",
+   "code": "V24, V25"
+  },
+  {
+   "woord": "Loeren",
+   "definitie": "Kijken en geduldig wachten tot er een kans ontstaat om in te grijpen.",
+   "niet": "Afwachten zonder plan.",
+   "code": "V04"
+  },
+  {
+   "woord": "Uitstappen",
+   "definitie": "Een verdediger verlaat de laatste lijn om een ontvanger vroeg onder druk te zetten.",
+   "niet": "Doorstappen (dit woord vervalt).",
+   "code": "V11"
+  },
+  {
+   "woord": "Instappen",
+   "definitie": "Vóór de ontvanger langs op de bal stappen om te onderscheppen.",
+   "niet": "Uitstappen (dat gaat over de laatste lijn verlaten).",
+   "code": "V04, V11"
+  },
+  {
+   "woord": "Passlijn",
+   "definitie": "De denkbeeldige lijn waarlangs de bal van de balbezitter naar een ploeggenoot kan.",
+   "niet": "",
+   "code": "A01, V01"
+  },
+  {
+   "woord": "Schaduw",
+   "definitie": "De ruimte achter een verdediger waar de balbezitter niet naartoe kan passen.",
+   "niet": "",
+   "code": "A01, A04, V01"
+  },
+  {
+   "woord": "Vrijkomen",
+   "definitie": "Zonder bal een plek kiezen waar je voor de balbezitter bereikbaar bent (H5).",
+   "niet": "Vrijmaken.",
+   "code": "H5"
+  },
+  {
+   "woord": "Vrijmaken",
+   "definitie": "Met de bal ruimte maken ten opzichte van je directe tegenstander (H4).",
+   "niet": "Vrijkomen.",
+   "code": "H4"
+  },
+  {
+   "woord": "Vrije speler",
+   "definitie": "Een aanvaller zonder directe tegenstander die de balbezitter kan bereiken.",
+   "niet": "Vrije verdediger.",
+   "code": "A18"
+  },
+  {
+   "woord": "Vrije verdediger",
+   "definitie": "Een verdediger zonder eigen tegenstander die de ruimte achter de anderen bewaakt.",
+   "niet": "Vrije speler.",
+   "code": "V06, V13"
+  },
+  {
+   "woord": "Kaats",
+   "definitie": "De bal in één keer teruggeven aan de speler die hem speelde.",
+   "niet": "Terugleggen.",
+   "code": "A12"
+  },
+  {
+   "woord": "Terugleggen",
+   "definitie": "De bal naar achteren spelen naar een ploeggenoot die het spel voor zich heeft.",
+   "niet": "Kaats.",
+   "code": "A25"
+  },
+  {
+   "woord": "Tussenstation",
+   "definitie": "De speler die de bal ontvangt en hem direct doorspeelt naar de derde man.",
+   "niet": "",
+   "code": "A08, A12"
+  },
+  {
+   "woord": "Derde man",
+   "definitie": "De speler die de bal via het tussenstation krijgt, met zijn gezicht naar voren.",
+   "niet": "",
+   "code": "A04"
+  },
+  {
+   "woord": "Lokken",
+   "definitie": "Met je positie of met de bal een tegenstander verleiden zijn plek te verlaten, zodat er ruimte ontstaat.",
+   "niet": "Passeren (bij lokken hoeft de bal niet langs hem).",
+   "code": "A02, A06, A21"
+  },
+  {
+   "woord": "Overtal",
+   "definitie": "Rond de bal meer eigen spelers dan tegenstanders.",
+   "niet": "",
+   "code": "A18, A21"
+  },
+  {
+   "woord": "Diepte",
+   "definitie": "De ruimte achter de laatste lijn: aanvallend achter die van de tegenstander, verdedigend achter de eigen.",
+   "niet": "",
+   "code": "A10, V13"
+  },
+  {
+   "woord": "Rugdekking",
+   "definitie": "Een ploeggenoot staat schuin achter de speler die drukzet, zodat een passeeractie geen directe kans wordt.",
+   "niet": "",
+   "code": "V06"
+  },
+  {
+   "woord": "Knijpen",
+   "definitie": "De verdedigers schuiven naar binnen, zodat de weg door het midden kleiner wordt.",
+   "niet": "Kantelen.",
+   "code": "V07"
+  },
+  {
+   "woord": "Kantelen",
+   "definitie": "De hele ploeg schuift mee naar de kant van de bal.",
+   "niet": "Knijpen.",
+   "code": "V10"
+  },
+  {
+   "woord": "As",
+   "definitie": "De middenlijn van doel naar doel: keeper, centrale verdedigers, 6, 10 en 9.",
+   "niet": "",
+   "code": "V07"
+  },
+  {
+   "woord": "Restverdediging",
+   "definitie": "De spelers die tijdens de eigen aanval achterblijven om een counter op te vangen. Spelerstaal: \"de aanval beschermen\".",
+   "niet": "",
+   "code": "V23"
+  },
+  {
+   "woord": "Beslismoment",
+   "definitie": "Het moment waarop een speler moet kiezen. Elke vaardigheid heeft er één; twee vaardigheden met hetzelfde beslismoment horen in één cluster.",
+   "niet": "",
+   "code": "—"
+  }
+ ],
+ "maanden": [
+  "augustus",
+  "september",
+  "oktober",
+  "november",
+  "december",
+  "januari",
+  "februari",
+  "maart",
+  "april",
+  "mei"
+ ],
+ "seizoensdoel": "Alle 54 vaardigheden zijn minimaal Aangeboden (status 2) aan het eind van het seizoen.",
+ "praktijkblokken": [
+  {
+   "p": "P1",
+   "probleem": "Bal behouden onder druk",
+   "titel": "Draaien of kaatsen",
+   "doel": "9 houdt de bal onder controle en kiest een uitweg op basis van de druk in zijn rug.",
+   "organisatie_1_2": "Speel in een vak van 14 × 12 m met twee poortjes op de verre lijn. 3 start achter de andere lijn, 9 staat centraal en 6 biedt schuin steun. Eén verdediger start achter 9.",
+   "fasen": [
+    {
+     "tijd": "0–4",
+     "niveau": "Uitvoeren",
+     "tekst": "Speel eerst zonder actieve verdediger. Wissel de kant van de aanvoer. Laat 9 vóór de pass over de schouder kijken en de bal buiten bereik meenemen of op 6 kaatsen."
+    },
+    {
+     "tijd": "4–12",
+     "niveau": "Herkennen en kiezen",
+     "tekst": "3 blijft buiten. Na de pass spelen 9 en 6 tegen één verdediger. Dribbel door een poort voor een punt. Na winst scoort de verdediger door over de startlijn te dribbelen. 3 herstart na elk punt of elke uitbal."
+    },
+    {
+     "tijd": "12–24",
+     "niveau": "Afstemmen",
+     "tekst": "Geef 9 meer afstand tot de verdediger als kijken niet lukt. Voeg daarna een tweede verdediger toe die de kaats mag sluiten. Wissel na drie starts van rol. Eindig met 3 tegen 3 zonder vaste spits."
+    }
+   ],
+   "coachvraag": "Welke kant liet je tegenstander vrij?",
+   "zaterdag": "Kijk of de spits bij verschillende soorten druk van oplossing wisselt. Noteer apart of de kaats speelbaar is. Blijft 6 verstopt, coach eerst de steunhoek.",
+   "bron_1_2": 47,
+   "veld": "3 vakken van 14 × 12 m, twee poortjes op de verre lijn",
+   "indeling_0_12": [
+    [
+     "Vak 1",
+     "14 × 12",
+     "K als aangever (3) · 9 · 6 · verdediger · 2 wissels",
+     6
+    ],
+    [
+     "Vak 2",
+     "14 × 12",
+     "K als aangever (3) · 9 · 6 · verdediger · 2 wissels",
+     6
+    ],
+    [
+     "Vak 3",
+     "14 × 12",
+     "3 · 9 · 6 · verdediger · 1 wissel",
+     5
+    ]
+   ],
+   "indeling_12_24": [
+    [
+     "Vak 1",
+     "14 × 12",
+     "3 tegen 3 · K als neutrale aangever",
+     7
+    ],
+    [
+     "Vak 2",
+     "14 × 12",
+     "3 tegen 3 · K als neutrale aangever",
+     7
+    ],
+    [
+     "Vak 3",
+     "14 × 12",
+     "2 tegen 1",
+     3
+    ]
+   ],
+   "keeper": "Speelt de spits in; vanaf 12 min neutrale aangever",
+   "wissel": "De wissel komt in na drie starts",
+   "actief_schatting": "± 85 %",
+   "kaarten": [
+    "A12"
+   ]
+  },
+  {
+   "p": "P2",
+   "probleem": "Vooruitgang creëren",
+   "titel": "Direct of via de derde man",
+   "doel": "8 wordt bereikbaar vóór 6 de bal ontvangt wanneer de rechtstreekse pass dicht is.",
+   "organisatie_1_2": "Maak een vak van 20 × 15 m met een eindvak van 3 m en twee counterpoortjes op de startlijn. 3, 6 en 8 starten op verschillende hoogtes tegen twee jagers.",
+   "fasen": [
+    {
+     "tijd": "0–4",
+     "niveau": "Uitvoeren",
+     "tekst": "Speel zonder jagers beide routes. Laat 8 vóór het contact van 6 uit de lijn van een pion komen. Laat daarna één jager zelf kiezen welke route hij bewaakt."
+    },
+    {
+     "tijd": "4–12",
+     "niveau": "Herkennen en kiezen",
+     "tekst": "Start bij 3. Scoor door gecontroleerd het eindvak in te dribbelen of daar een medespeler te bereiken. De twee jagers counteren door een poort. Na een punt of uitbal start 3 opnieuw. Wissel de jagers na drie starts."
+    },
+    {
+     "tijd": "12–24",
+     "niveau": "Afstemmen",
+     "tekst": "Maak het vak breder als beide lijnen steeds dicht zijn. Speel daarna 4 tegen 3. Bij een tweede bal sluit een vierde verdediger aan. Laat in vrij 4 tegen 4 beide teams naar een eindvak spelen."
+    }
+   ],
+   "coachvraag": "Wanneer wist je dat je via 6 moest spelen?",
+   "zaterdag": "Zet het beeld stil als 3 opkijkt. Volg 8 zolang de bal onderweg is. Komt hij op tijd vrij maar is de kaats te zacht, train dan de pass in plaats van de loopactie.",
+   "bron_1_2": 49,
+   "veld": "3 vakken van 20 × 15 m met een eindvak van 3 m",
+   "indeling_0_12": [
+    [
+     "Vak 1",
+     "20 × 15",
+     "K als 3 · 6 · 8 · 2 jagers · 1 wachtende jager",
+     6
+    ],
+    [
+     "Vak 2",
+     "20 × 15",
+     "K als 3 · 6 · 8 · 2 jagers · 1 wachtende jager",
+     6
+    ],
+    [
+     "Vak 3",
+     "20 × 15",
+     "3 · 6 · 8 · 2 jagers",
+     5
+    ]
+   ],
+   "indeling_12_24": [
+    [
+     "Vak 1",
+     "20 × 15",
+     "K + 3 aanvallers tegen 4 verdedigers",
+     8
+    ],
+    [
+     "Vak 2",
+     "20 × 15",
+     "K + 3 aanvallers tegen 4 verdedigers",
+     8
+    ],
+    [
+     "Starter",
+     "—",
+     "speelt de eerste bal in, wisselt per start",
+     1
+    ]
+   ],
+   "keeper": "Opbouwer (3): de echte startpositie",
+   "wissel": "De wachtende jager wisselt per start",
+   "actief_schatting": "± 90 %",
+   "kaarten": [
+    "A01",
+    "A02",
+    "A03",
+    "A04",
+    "A05",
+    "A06",
+    "A07",
+    "A08",
+    "A11",
+    "A15",
+    "A17",
+    "A22"
+   ]
+  },
+  {
+   "p": "P3",
+   "probleem": "Voordeel uitspelen",
+   "titel": "Twee aanvallers, twee uitgangen",
+   "doel": "De balbezitter benut de ruimte die de verdediger prijsgeeft, ook als hij de bal zelf moet houden.",
+   "organisatie_1_2": "Zet twee doelen van 2 m op de achterlijn van een vak van 18 × 14 m. Twee aanvallers starten naast elkaar, één verdediger halverwege. Een tweede wacht achter de aanvallers.",
+   "fasen": [
+    {
+     "tijd": "0–4",
+     "niveau": "Uitvoeren",
+     "tekst": "Laat het duo zonder verdediger vooruitgaan. Oefen richting veranderen en versnellen én een pass vóór de loper. Laat 7 zijn afstand tot 8 bewaken."
+    },
+    {
+     "tijd": "4–12",
+     "niveau": "Herkennen en kiezen",
+     "tekst": "Speel 2 tegen 1. De aanvallers scoren door een doel te dribbelen. Bij winst countert de verdediger over de startlijn. Start na punt of uitbal aan de andere kant. Wissel de rollen na twee aanvallen."
+    },
+    {
+     "tijd": "12–24",
+     "niveau": "Afstemmen",
+     "tekst": "Laat de tweede verdediger eerst op de eerste pass en daarna op het eerste balcontact teruglopen. Start hem verder weg als het voordeel te snel verdwijnt. Eindig met 3 tegen 3 op vier doelen."
+    }
+   ],
+   "coachvraag": "Wanneer moest de verdediger echt kiezen?",
+   "zaterdag": "Kijk naar het moment waarop de verdediger zijn richting kiest. Speelt 8 eerder af, laat dan zien waar hij zelf terrein kon winnen. Een geslaagd duel telt ook als oplossing.",
+   "bron_1_2": 51,
+   "veld": "3 vakken van 18 × 14 m met twee doeltjes, plus vak 4 met een groot doel",
+   "indeling_0_12": [
+    [
+     "Vak 1",
+     "18 × 14",
+     "2 aanvallers · 1 verdediger · 1 wachtend",
+     4
+    ],
+    [
+     "Vak 2",
+     "18 × 14",
+     "2 aanvallers · 1 verdediger · 1 wachtend",
+     4
+    ],
+    [
+     "Vak 3",
+     "18 × 14",
+     "2 aanvallers · 1 verdediger · 1 wachtend",
+     4
+    ],
+    [
+     "Vak 4",
+     "18 × 14",
+     "2 tegen 1 op groot doel · beide keepers",
+     5
+    ]
+   ],
+   "indeling_12_24": [
+    [
+     "Vak 1",
+     "18 × 14",
+     "3 tegen 3 op vier doeltjes",
+     6
+    ],
+    [
+     "Vak 2",
+     "18 × 14",
+     "3 tegen 3 op vier doeltjes",
+     6
+    ],
+    [
+     "Vak 4",
+     "18 × 14",
+     "2 tegen 1 op groot doel · beide keepers",
+     5
+    ]
+   ],
+   "keeper": "Om de beurt op doel; de ander speelt in",
+   "wissel": "Keepers wisselen per drie aanvallen",
+   "actief_schatting": "± 85 %",
+   "kaarten": [
+    "A09",
+    "A10",
+    "A13",
+    "A14",
+    "A16",
+    "A18",
+    "A19",
+    "A21",
+    "A29"
+   ]
+  },
+  {
+   "p": "P4",
+   "probleem": "Een scoringskans creëren",
+   "titel": "Wie blijft achter de lopers?",
+   "doel": "De tweede of derde loper kiest een andere ruimte dan de eerste en blijft bereikbaar voor de aangever.",
+   "organisatie_1_2": "Gebruik 28 × 24 m met een doel en keeper en twee counterpoortjes aan de overkant. Start met 7 op de flank, 9 en 10 centraal en twee verdedigers bij het doelgebied.",
+   "fasen": [
+    {
+     "tijd": "0–4",
+     "niveau": "Uitvoeren",
+     "tekst": "Oefen zonder verdedigers. Laat de aangever vanaf twee verschillende plekken spelen. 9 valt de ruimte vóór het doel aan. 10 kiest een plek waar hij de bal en het doel kan zien."
+    },
+    {
+     "tijd": "4–12",
+     "niveau": "Herkennen en kiezen",
+     "tekst": "Speel 3 tegen 2 plus keeper. Een doelpunt telt één. De verdedigers en keeper scoren door een counterpoort. Start na uitbal of score vanaf de andere flank. Wissel na drie starts de aangever."
+    },
+    {
+     "tijd": "12–24",
+     "niveau": "Afstemmen",
+     "tekst": "Voeg 11 bij de verre paal en een derde verdediger bij de flank toe. Geef de aangever meer tijd als er geen voorzet komt. Sluit af in vrij partijspel met twee doelen zonder verplichte flankaanval."
+    }
+   ],
+   "coachvraag": "Welke ruimte liet de eerste loper voor jou over?",
+   "zaterdag": "Bekijk de positie van de lopers op het passmoment. Een vrije schotkans na een terugpass is voor P4 geslaagd, ook als het schot mist. Onderzoek de afwerking bij P5.",
+   "bron_1_2": 53,
+   "veld": "2 velden van 28 × 24 m met doel en keeper, twee counterpoortjes",
+   "indeling_0_12": [
+    [
+     "Veld 1",
+     "28 × 24",
+     "K · 2 aanvalstrio’s · 2 verdedigers",
+     9
+    ],
+    [
+     "Veld 2",
+     "28 × 24",
+     "K · 1 trio · 1 duo · 2 verdedigers",
+     8
+    ]
+   ],
+   "indeling_12_24": [
+    [
+     "Veld 1",
+     "28 × 24",
+     "4 tegen 3 met K",
+     8
+    ],
+    [
+     "Veld 2",
+     "28 × 24",
+     "4 tegen 3 met K",
+     8
+    ],
+    [
+     "Aangever",
+     "—",
+     "rouleert",
+     1
+    ]
+   ],
+   "keeper": "Op doel, en counter na balwinst",
+   "wissel": "Trio’s wisselen per aanval",
+   "actief_schatting": "± 85 %",
+   "kaarten": [
+    "A20",
+    "A23",
+    "A24",
+    "A25",
+    "A27",
+    "V17",
+    "V19"
+   ]
+  },
+  {
+   "p": "P5",
+   "probleem": "Een scoringskans benutten",
+   "titel": "Eén contact extra of meteen schieten?",
+   "doel": "9 kiest het schotmoment op basis van de schietlijn en de positie van de keeper.",
+   "organisatie_1_2": "Speel op 20 × 18 m met een doel en keeper. Twee aanvallers starten uit elkaar. Een verdediger begint tussen bal en doel. Een trainer speelt afwisselend van links en rechts in.",
+   "fasen": [
+    {
+     "tijd": "0–4",
+     "niveau": "Uitvoeren",
+     "tekst": "Laat beide aanvallers om beurten zonder verdediger een rollende bal direct afwerken en daarna met één voorbereidende aanname. Varieer de hoek van aanvoer."
+    },
+    {
+     "tijd": "4–12",
+     "niveau": "Herkennen en kiezen",
+     "tekst": "Speel 2 tegen 1 plus keeper. Doelpunt is één punt. Na balwinst scoren de verdediger en keeper met een pass naar de trainer. Speel rebounds door. Herstart na score of uitbal en wissel na drie aanvallen."
+    },
+    {
+     "tijd": "12–24",
+     "niveau": "Afstemmen",
+     "tekst": "Begin met de verdediger naast de aanvaller. Laat hem daarna zelf zijn startplek kiezen. Voeg in de laatste ronde een tweede verdediger toe. Laat de aanvallers ook onderling van positie wisselen."
+    }
+   ],
+   "coachvraag": "Wat veranderde er tussen je aanname en je schot?",
+   "zaterdag": "Bekijk vóór het schot of de baan vrij was. Bij een juiste keuze en een zwak schot oefen je de uitvoering. Bij een geblokt schot vergelijk je het beeld vóór en na het extra contact.",
+   "bron_1_2": 55,
+   "veld": "2 vakken van 20 × 18 m met doel en keeper",
+   "indeling_0_12": [
+    [
+     "Doel 1",
+     "20 × 18",
+     "K · 2 golven van 2 aanvallers + 1 verdediger · 1 aangever · 1 wachtend",
+     9
+    ],
+    [
+     "Doel 2",
+     "20 × 18",
+     "K · 2 golven van 2 aanvallers + 1 verdediger · 1 aangever",
+     8
+    ]
+   ],
+   "indeling_12_24": [
+    [
+     "Doel 1",
+     "20 × 18",
+     "K · 2 golven van 2 aanvallers + 1 verdediger · 1 aangever · 1 wachtend",
+     9
+    ],
+    [
+     "Doel 2",
+     "20 × 18",
+     "K · 2 golven van 2 aanvallers + 1 verdediger · 1 aangever",
+     8
+    ]
+   ],
+   "keeper": "Op doel; na balwinst scoort hij met een pass naar de aangever",
+   "wissel": "Golven gaan om en om",
+   "actief_schatting": "± 75 %",
+   "kaarten": [
+    "A26",
+    "A28",
+    "V16",
+    "V20"
+   ]
+  },
+  {
+   "p": "P6",
+   "probleem": "Vooruitgang voorkomen",
+   "titel": "Touwtjes breken",
+   "doel": "6 houdt de diepe speler uit de directe passlijn terwijl de bal van kant wisselt.",
+   "organisatie_1_2": "Maak een vak van 22 × 16 m met een diep eindvak van 3 m. Twee passers en een beweeglijk aanspeelpunt spelen tegen 9 en 6. Zet twee counterpoortjes op de startlijn.",
+   "fasen": [
+    {
+     "tijd": "0–4",
+     "niveau": "Uitvoeren",
+     "tekst": "Laat de passers eerst zonder onderschepping wisselen. 6 kijkt om en verschuift mee met de lijn naar het aanspeelpunt. 9 toont hoe een gebogen aanloop één kant afsluit."
+    },
+    {
+     "tijd": "4–12",
+     "niveau": "Herkennen en kiezen",
+     "tekst": "Speel 3 tegen 2. De opbouwers scoren bij gecontroleerde ontvangst in het eindvak. Bij winst dribbelen de jagers door een counterpoort. Herstart bij een passer na punt of uitbal. Wissel het verdedigende duo na drie starts."
+    },
+    {
+     "tijd": "12–24",
+     "niveau": "Afstemmen",
+     "tekst": "Laat het aanspeelpunt eerst in één helft van het eindvak en later over de hele breedte bewegen. Voeg een dribbelroute langs de flank toe. Eindig 3 tegen 3 met twee vrije eindvakken."
+    }
+   ],
+   "coachvraag": "Welke pass heb je weggehaald zonder de bal te raken?",
+   "zaterdag": "Volg de beweging van 6 als de bal van kant wisselt. Blijft de spits onbereikbaar door de positie van 6 of mist de passer zelf de oplossing? Bekijk ook wat 9 deed.",
+   "bron_1_2": 57,
+   "veld": "3 vakken van 22 × 16 m met een diep eindvak van 3 m",
+   "indeling_0_12": [
+    [
+     "Vak 1",
+     "22 × 16",
+     "K + passer + aanspeelpunt tegen 9 en 6 · 1 wachtende jager",
+     6
+    ],
+    [
+     "Vak 2",
+     "22 × 16",
+     "K + passer + aanspeelpunt tegen 9 en 6 · 1 wachtende jager",
+     6
+    ],
+    [
+     "Vak 3",
+     "22 × 16",
+     "2 passers + aanspeelpunt tegen 9 en 6",
+     5
+    ]
+   ],
+   "indeling_12_24": [
+    [
+     "Vak 1",
+     "22 × 16",
+     "3 tegen 3 · K als vaste opbouwer · 1 wissel",
+     8
+    ],
+    [
+     "Vak 2",
+     "22 × 16",
+     "3 tegen 3 · K als vaste opbouwer · 2 wissels",
+     9
+    ]
+   ],
+   "keeper": "Opbouwer: wisselt van kant",
+   "wissel": "De wachtende jager per start; wissels per beurt",
+   "actief_schatting": "± 90 %",
+   "kaarten": [
+    "V01",
+    "V02",
+    "V03",
+    "V06",
+    "V07",
+    "V08",
+    "V09",
+    "V10",
+    "V11",
+    "V12",
+    "V13",
+    "V14",
+    "V15",
+    "V18"
+   ]
+  },
+  {
+   "p": "P7",
+   "probleem": "De bal veroveren",
+   "titel": "Jagen op het juiste moment",
+   "doel": "De eerste verdediger herkent een los contact. De tweede sluit de ontsnappingsroute voordat de eerste doorjaagt.",
+   "organisatie_1_2": "Maak een flankvak van 20 × 14 m met twee poorten aan elke korte kant. Drie opbouwers starten bij hun achterlijn en aan de zijlijn. De drie jagers verdelen druk, terugpass en rugdekking.",
+   "fasen": [
+    {
+     "tijd": "0–4",
+     "niveau": "Uitvoeren",
+     "tekst": "Laat de opbouwers naar de flank spelen. Oefen eerst de looplijnen zonder duel. Varieer de snelheid van de pass. Laat 7 bij een goede aanname afremmen en bij een losse bal doorstappen."
+    },
+    {
+     "tijd": "4–12",
+     "niveau": "Herkennen en kiezen",
+     "tekst": "Speel 3 tegen 3. De opbouwers scoren door een verre poort te dribbelen. De jagers scoren na verovering door de andere kant. Na score of uitbal start de opbouwer opnieuw. Draai na drie starts de rollen om."
+    },
+    {
+     "tijd": "12–24",
+     "niveau": "Afstemmen",
+     "tekst": "Start 7 dichterbij als hij steeds te laat komt. Laat de opbouwers daarna zelf de eerste pass kiezen. Haal in de vrije partij de vaste zijlijnstart weg. Let op geduld als de aanleiding ontbreekt."
+    }
+   ],
+   "coachvraag": "Wanneer kon je bij de bal en wie ving jou op?",
+   "zaterdag": "Onderscheid druk geven, de bal aanraken en de bal echt winnen. Kijk bij een mislukte poging of 7 te vroeg instapte of dat 6 nog geen dekking gaf.",
+   "bron_1_2": 59,
+   "veld": "2 flankvakken van 20 × 14 m met twee poorten aan elke kant",
+   "indeling_0_12": [
+    [
+     "Vak 1",
+     "20 × 14",
+     "K speelt in · 3 opbouwers tegen 3 jagers · 1 wissel",
+     8
+    ],
+    [
+     "Vak 2",
+     "20 × 14",
+     "K speelt in · 3 opbouwers tegen 3 jagers · 2 wissels",
+     9
+    ]
+   ],
+   "indeling_12_24": [
+    [
+     "Vak 1",
+     "20 × 14",
+     "K speelt in · 3 opbouwers tegen 3 jagers · 1 wissel",
+     8
+    ],
+    [
+     "Vak 2",
+     "20 × 14",
+     "K speelt in · 3 opbouwers tegen 3 jagers · 2 wissels",
+     9
+    ]
+   ],
+   "keeper": "Speelt in naar de back: de echte aanleiding",
+   "wissel": "Wissel na elke start",
+   "actief_schatting": "± 85 %",
+   "kaarten": [
+    "V04",
+    "V05"
+   ]
+  },
+  {
+   "p": "P8a",
+   "probleem": "Na balverlies",
+   "titel": "Terugjagen of herstellen",
+   "doel": "De dichtstbijzijnde speler en de helper reageren verschillend op balverlies en beschermen samen de as.",
+   "organisatie_1_2": "Twee ploegen van vier in 26 × 20 m. Zet twee poortjes op elke achterlijn. Begin met een aanval via de flank. Een trainer staat met reserveballen naast de middenlijn.",
+   "fasen": [
+    {
+     "tijd": "0–4",
+     "niveau": "Uitvoeren",
+     "tekst": "Wandel door de situatie zonder duel. Geef de andere kleur de bal. Laat de dichtstbijzijnde speler naderen, de tweede een lijn afschermen en de derde achter de bal komen."
+    },
+    {
+     "tijd": "4–12",
+     "niveau": "Herkennen en kiezen",
+     "tekst": "Speel 4 tegen 4. Beide teams scoren door een poort te dribbelen. Speel bij elke balwisseling door. Na een doelpunt krijgt de ploeg die incasseerde de bal. Bij uitbal speelt de trainer de andere ploeg in."
+    },
+    {
+     "tijd": "12–24",
+     "niveau": "Afstemmen",
+     "tekst": "Speel de nieuwe bal eerst naar iemand met de rug naar het doel en daarna naar een vrij vooruit kijkende speler. Laat vervolgens de ploegen zelf hervatten. Wissel de startkant van de aanval."
+    }
+   ],
+   "coachvraag": "Wat zag je waardoor je doorging of terugliep?",
+   "zaterdag": "Bekijk ook het moment vóór balverlies. Waren de uitlopers al verdeeld? Volg vervolgens de eerste twee verdedigers. Als beiden jagen, laat dan zien welke pass daardoor openging.",
+   "bron_1_2": 61,
+   "veld": "Veld 1: 26 × 20 m met poortjes. Veld 2: twee doelen met keepers",
+   "indeling_0_12": [
+    [
+     "Veld 1",
+     "26 × 20",
+     "4 tegen 4 op poortjes",
+     8
+    ],
+    [
+     "Veld 2",
+     "26 × 20",
+     "3 tegen 3 · beide keepers op doel",
+     8
+    ],
+    [
+     "Wissel",
+     "—",
+     "rouleert per 3 minuten",
+     1
+    ]
+   ],
+   "indeling_12_24": [
+    [
+     "Veld 1",
+     "26 × 20",
+     "4 tegen 4 op poortjes",
+     8
+    ],
+    [
+     "Veld 2",
+     "26 × 20",
+     "3 tegen 3 · beide keepers op doel",
+     8
+    ],
+    [
+     "Wissel",
+     "—",
+     "rouleert per 3 minuten",
+     1
+    ]
+   ],
+   "keeper": "Op doel, met de eerste pass na een vangbal",
+   "wissel": "Rouleren per 3 minuten",
+   "actief_schatting": "± 95 %",
+   "kaarten": [
+    "V21",
+    "V22",
+    "V23",
+    "V24",
+    "V25"
+   ]
+  },
+  {
+   "p": "P8b",
+   "probleem": "Na balwinst",
+   "titel": "Direct diep of eerst veiligstellen",
+   "doel": "De nieuwe balbezitter herkent de ruimte vooruit en kiest tussen dribbelen, een dieptepass en steun achter de bal.",
+   "organisatie_1_2": "Speel 4 tegen 4 op 28 × 20 m met twee kleine doelen per achterlijn. Eén bal in het veld. Geef beide ploegen een diepe en een ondersteunende rol die tijdens het spel mogen wisselen.",
+   "fasen": [
+    {
+     "tijd": "0–4",
+     "niveau": "Uitvoeren",
+     "tekst": "Begin met drie spelers zonder tegenstander. Speel 8 in. 7 start diep, 6 komt schuin onder de bal. Laat 8 de twee routes uitvoeren en na zijn pass weer aansluiten."
+    },
+    {
+     "tijd": "4–12",
+     "niveau": "Herkennen en kiezen",
+     "tekst": "Laat één ploeg opbouwen. Na verovering valt de andere ploeg direct de overkant aan. Een treffer telt één, ook na een pass terug. Na een doelpunt hervat de ploeg die incasseerde. Bij uitbal speelt de andere ploeg in."
+    },
+    {
+     "tijd": "12–24",
+     "niveau": "Afstemmen",
+     "tekst": "Laat de verliezende partij eerst met één en daarna met twee spelers terugjagen. Geef daarna beide teams de keuze. Speel de laatste ronde met keepers als die beschikbaar zijn en vervang de kleine doelen door twee grote doelen."
+    }
+   ],
+   "coachvraag": "Wat maakte vooruit spelen nú mogelijk?",
+   "zaterdag": "Pauzeer bij balwinst en kijk naar de stand van 8, de loopactie van 7 en de steun van 6. Beoordeel of de gekozen route open was. Controleer daarna pas of de uitvoering lukte.",
+   "bron_1_2": 63,
+   "veld": "Als P8a. Laatste ronde: veld 1 met grote doelen",
+   "indeling_0_12": [
+    [
+     "Veld 1",
+     "28 × 20",
+     "4 tegen 4 op kleine doelen",
+     8
+    ],
+    [
+     "Veld 2",
+     "28 × 20",
+     "3 tegen 3 · beide keepers op doel",
+     8
+    ],
+    [
+     "Wissel",
+     "—",
+     "rouleert per 3 minuten",
+     1
+    ]
+   ],
+   "indeling_12_24": [
+    [
+     "Veld 1",
+     "28 × 20",
+     "4 tegen 4 · beide keepers op grote doelen",
+     10
+    ],
+    [
+     "Veld 2",
+     "28 × 20",
+     "3 tegen 3 op kleine doelen",
+     6
+    ],
+    [
+     "Wissel",
+     "—",
+     "rouleert per 3 minuten",
+     1
+    ]
+   ],
+   "keeper": "Op doel; snelle uitworp",
+   "wissel": "Rouleren per 3 minuten",
+   "actief_schatting": "± 95 %",
+   "kaarten": []
+  }
+ ],
+ "versie_register": "0.2 (16-12-2026): begrippen, eigen formulering A04 A29 V01 V11 T01–T03, planningsvoorstel, praktijkblokken 15 + 2"
 }

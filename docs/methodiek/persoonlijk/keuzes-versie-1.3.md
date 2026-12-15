@@ -97,15 +97,15 @@ De nummers blijven in de veldtekeningen staan. In de tekst staat de rolnaam: *Re
 De inhoud bepaalt uiteindelijk het aantal pagina's.
 
 ## 4. Werkvolgorde
-| Prioriteit | Werk | Stand 15-12 |
+| Prioriteit | Werk | Stand 16-12 |
 |---|---|---|
-| 1 | Begrippen, definities en overlap definitief controleren | Begonnen: clusters in het register |
+| 1 | Begrippen, definities en overlap definitief controleren | **Begrippenlijst (26 woorden) als concept** in het register en de werkversie |
 | 2 | Alle koppelingen tussen H, P en inzichtelijke vaardigheden herstellen | **Eerste versie in het register** (te controleren) |
-| 3 | A29 als concept uitwerken | Betekenis vastgelegd; kaart volgt |
-| 4 | Alle 53 vaardigheden in de jaarplanning | Dekking per code in het register; de matrix volgt |
+| 3 | A29 als concept uitwerken | **Kaart als concept** (twee lagen + spelerskaart), te controleren |
+| 4 | Alle 53 vaardigheden in de jaarplanning | **Matrix klaar:** 20 met een maand uit 1.2, 34 met een voorgestelde maand |
 | 5 | Trainers- en spelersinformatie scheiden | Uitgewerkt voor A04 in het stijlvoorbeeld |
-| 6 | Organisatie voor 15 + 2 volledig uittekenen en narekenen | Uitgewerkt voor P2 in het stijlvoorbeeld |
-| 7 | Eigen formuleringen en bronverantwoording | A04 herschreven (concept); V01, V11, T01–T03 volgen |
+| 6 | Organisatie voor 15 + 2 volledig uittekenen en narekenen | **Alle negen P-blokken** uitgewerkt en nagerekend op 17 (praktijkkaarten, 2 pagina's per blok) |
+| 7 | Eigen formuleringen en bronverantwoording | **A04, V01, V11, T01–T03 herschreven** (concept) |
 | 8 | Internationale terminologie | Positienamen in het register |
 | 9 | Professionele visuele identiteit | **Stijlvoorbeeld** ter beoordeling |
 | 10 | Onafhankelijke praktijkbeoordeling | Na stap 1–8 |
@@ -123,6 +123,11 @@ De inhoud bepaalt uiteindelijk het aantal pagina's.
      - dekking in de planning.
    - **Herkomst:** opgebouwd uit de PDF en de tekstexport van 1.2 en de review. Het is een **eerste versie om te controleren**, geen vastgestelde inhoud.
 2. **Stijlvoorbeeld** (`handboek/voorbeeld.pdf`, 8 pagina's): omslag, inhoud, uitleg van de twee lagen, A04 met de speler- en trainerlaag (twee pagina's), spelerskaart A04, praktijkkaart P2 voor 15 + 2, en een uittreksel uit het register. De pagina's worden rechtstreeks uit het register gemaakt (`handboek/bouw.py`).
+
+## 5b. Wat er op 16-12 is gemaakt (werkversie 1.3, deel 1)
+- **Register 0.2:** begrippenlijst, eigen formulering van A04, A29, V01, V11 en T01–T03, planningsvoorstel en de negen praktijkblokken voor 15 + 2. Toegevoegd met `register/aanvulling_1_3.py`. De oefenstof van de blokken staat letterlijk uit 1.2 in `register/bron/praktijkblokken_1_2.json`.
+- **`handboek/werkversie-1.3-deel1.pdf`** (37 pagina's, KNVB-stijl): leeswijzer, begrippen, A29 (twee lagen + spelerskaart), A04, V01, V11, T01–T03, de jaarplanning (aanvallen en verdedigen), negen praktijkkaarten (organisatie en verloop) en een controlelijst.
+- **Gecontroleerd:** elke indeling telt op tot 17 (in het script afgedwongen), en geen tekst valt buiten de pagina (automatische controle in de browser). **Niet gecontroleerd:** of de indelingen op het echte veld werken en hoeveel spelers echt actief zijn (de percentages zijn schattingen).
 
 ## 6. Huisstijl
 - **16-12: op uitdrukkelijk verzoek van de initiatiefnemer wordt de KNVB-huisstijl gebruikt.** Het stijlvoorbeeld heeft nu oranje als accentkleur, witte pagina's, donkere tekst en vette koppen in hoofdletters (Barlow en Barlow Condensed, open source).

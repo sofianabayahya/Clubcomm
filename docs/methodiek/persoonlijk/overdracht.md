@@ -20,6 +20,11 @@
   - De keuzes van de initiatiefnemer op de vijf vragen staan in `keuzes-versie-1.3.md`: A29 als concept, collectief verdedigen zonder H7, vijf ontwikkelstatussen, eigen formuleringen met positienamen, en twee trainingsmodellen.
   - Gemaakt: het **methodiekregister 0.1** (`register/`, 53 + A29 concept, te controleren) en een **stijlvoorbeeld** (`handboek/voorbeeld.pdf`, eigen stijl en niet de KNVB-huisstijl; zie § 6 van het keuzedocument).
   - **Wacht op:** akkoord op de stijl en de controle van het register. Daarna volgen stap 1–8 uit de werkvolgorde, nog geen volledige opmaak.
+- **16-12-2026, vervolg (zelfde branch, KNVB-stijl op verzoek):**
+  - **Register 0.2:** begrippen, eigen formulering van A04/A29/V01/V11/T01–T03, planningsvoorstel en de praktijkblokken voor 15 + 2.
+  - **`handboek/werkversie-1.3-deel1.pdf`**: 37 pagina's, uit het register gemaakt.
+  - **Wacht op:** de controle door de initiatiefnemer (de controlelijst op de laatste pagina). Geen pull request; Spoor 1 publiceert niet.
+  - **Volgende stap:** de goedgekeurde delen op "vastgelegd" zetten. Daarna de overige 47 kaarten in twee lagen.
 
 ## Drie sporen (afspraak 29-10)
 - **Spoor 1 – de persoonlijke voetbalmethodiek van de initiatiefnemer (DCG).** Daar gaat deze chat over: profiel, periodisering, vaardigheden, oefenvormen.

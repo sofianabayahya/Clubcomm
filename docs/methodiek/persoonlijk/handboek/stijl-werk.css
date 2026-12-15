@@ -1,0 +1,28 @@
+/* Aanvulling voor de werkversie 1.3 (begrippen, vergelijkingskaarten, jaarplanning, praktijkkaarten) */
+.paginatitel.klein { font-size: 30pt; } .paginatitel small { font-size: 14pt; color: var(--zacht); }
+.werklijst { margin: 2mm 0 0; padding-left: 6mm; font-size: 12pt; line-height: 1.5; }
+.tabel.begr td { font-size: 10pt; padding: 1.8mm 2mm; } .tabel.begr .w { font-weight: 700; width: 34mm; }
+.tabel.begr small { display: block; color: var(--zacht); font-size: 8.5pt; margin-top: .6mm; font-style: italic; } .tabel.begr .c2 { width: 22mm; font-size: 8.5pt; color: var(--zacht); }
+.vraagkader .grotevraag { font-size: 14pt; font-weight: 700; margin: 0; }
+.keuzes { display: grid; gap: 3mm; margin: 4mm 0 5mm; } .keuzes.k2 { grid-template-columns: 1fr 1fr; } .keuzes.k3 { grid-template-columns: repeat(3, 1fr); } .keuzes.k4 { grid-template-columns: repeat(2, 1fr); }
+.keuze { border: 1px solid var(--lijn); border-top: 4px solid var(--rood); border-radius: 0 0 2.5mm 2.5mm; padding: 3mm; background: #fff; }
+.keuze b { display: block; font-size: 11pt; } .keuze .wanneer { font-size: 8pt; text-transform: uppercase; letter-spacing: .08em; color: var(--zacht); } .keuze p { font-size: 9.5pt; margin: 1.5mm 0 0; }
+.legenda-p { font-size: 9pt; margin: 0 0 2mm; } .legenda-p .o { color: var(--rood); }
+.tabel.matrix td, .tabel.matrix th { padding: .9mm 1.2mm; font-size: 8.4pt; } .tabel.matrix .c { font-size: 10pt; } .tabel.matrix .n { width: 62mm; }
+.tabel.matrix .m { text-align: center; width: 8.5mm; font-size: 10pt; color: var(--inkt); } .tabel.matrix th.m { font-size: 7pt; }
+.tabel.matrix td.m:empty { background: transparent; }
+.veld .vakgetal { font: 800 22px 'KopK', 'Kop', sans-serif; fill: #fff; text-anchor: middle; }
+.indelingen { display: grid; gap: 2mm; margin-bottom: 3mm; } .indelingen figcaption { margin-top: 1mm; }
+.tabel.org td { font-size: 9pt; padding: 1.1mm 2mm; } .tabel.org .r { text-align: right; width: 9mm; } .tabel.org + .tabel.org { margin-top: 3mm; }
+.feiten dt { margin-top: 0; } .feiten dd { margin-bottom: 2mm; }
+.praktijk .lead { font-size: 11pt; margin-bottom: 3mm; } .praktijk .tijdlijn { margin-top: 3mm; } .praktijk .tijdlijn p { font-size: 9pt; } .praktijk .coach { font-size: 13pt; }
+.praktijk .kader { margin-top: 3mm; } .praktijk .kader p { font-size: 9.5pt; }
+.checklist { list-style: none; padding: 0; font-size: 12pt; } .checklist li { display: grid; grid-template-columns: 9mm 1fr; padding: 3mm 0; border-bottom: 1px solid var(--lijn); }
+.checklist .vak { width: 5mm; height: 5mm; border: 2px solid var(--rood); border-radius: 1mm; margin-top: 1mm; }
+.werkomslag .omslag-tekst { grid-column: 1 / -1; }
+.tijdlijn.verticaal { grid-template-columns: 1fr; gap: 4mm; margin-top: 4mm; }
+.tijdlijn.verticaal li { display: grid; grid-template-columns: 30mm 1fr; column-gap: 5mm; padding: 4mm 5mm; }
+.tijdlijn.verticaal .tijd { grid-row: span 2; font-size: 24pt; } .tijdlijn.verticaal b { font-size: 12.5pt; } .praktijk .tijdlijn.verticaal p { font-size: 11pt; }
+.praktijk .coach { font-size: 17pt; margin: 6mm 0 2mm; } .praktijk .kader p { font-size: 11pt; }
+.praktijk .tabel.org td { font-size: 10pt; padding: 1.6mm 2mm; } .praktijk .feiten dd { font-size: 10.5pt; }
+.tabel.org td:first-child { white-space: nowrap; }
