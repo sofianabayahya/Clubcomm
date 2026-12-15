@@ -5,6 +5,18 @@
 ## Startzin voor de nieuwe chat
 > Dit is de chat voor de DCG-methodiek in ClubComm. Lees eerst `docs/methodiek/persoonlijk/overdracht.md`, `CLAUDE.md` en Besluit 133 in `docs/besluiten.md`. Werk alleen aan de methodiek van DCG (profiel, periodisering, oefenvormen). Verander niets aan de app voor andere clubs zonder te vragen.
 
+## Stand 15-12-2026: review Clubeditie 1.2 (Spoor 1)
+- **Branch** `spoor1/review-clubeditie-1.2`. Er is geen pull request: Spoor 1 publiceert niet.
+- **Document:** `docs/methodiek/persoonlijk/review-clubeditie-1.2.md`. Dit is de definitieve reviewversie van ronde 1 en 2:
+  - onderdelen A–D en E1–E8;
+  - het register van de 53 codes;
+  - tien aanbevelingen met prioriteit;
+  - vijf vragen aan de initiatiefnemer.
+- **Wat er voor de review is gebruikt:** het handboek (PDF, 210 p., en de tekstexport), 00–05 en de foto's van AZ-materiaal. Het handboek zelf en de bronbestanden staan **niet** in de repository.
+- **Niets gewijzigd** aan het handboek, het profiel, de database of de app.
+- **Wacht op:** de inhoudelijke vergelijking met een andere reviewer en daarna de antwoorden op de vijf vragen (D2). Pas daarna wordt besloten wat er verandert.
+- **Aandachtspunt vóór verspreiding buiten DCG:** sommige kaartteksten zijn vrijwel letterlijk AZ-materiaal. Eerst eigen woorden gebruiken of om toestemming vragen (E8).
+
 ## Drie sporen (afspraak 29-10)
 - **Spoor 1 – de persoonlijke voetbalmethodiek van de initiatiefnemer (DCG).** Daar gaat deze chat over: profiel, periodisering, vaardigheden, oefenvormen.
 - **Voetbalinhoudelijke keuzes van DCG gaan nooit vanzelf naar AVV Swift** (of een andere club). Swift volgt zijn eigen methodiek (KNVB-standaard); overnemen kan alleen als de initiatiefnemer dat per onderdeel vraagt.
