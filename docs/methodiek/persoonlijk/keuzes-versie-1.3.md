@@ -124,10 +124,12 @@ De inhoud bepaalt uiteindelijk het aantal pagina's.
    - **Herkomst:** opgebouwd uit de PDF en de tekstexport van 1.2 en de review. Het is een **eerste versie om te controleren**, geen vastgestelde inhoud.
 2. **Stijlvoorbeeld** (`handboek/voorbeeld.pdf`, 8 pagina's): omslag, inhoud, uitleg van de twee lagen, A04 met de speler- en trainerlaag (twee pagina's), spelerskaart A04, praktijkkaart P2 voor 15 + 2, en een uittreksel uit het register. De pagina's worden rechtstreeks uit het register gemaakt (`handboek/bouw.py`).
 
-## 6. Over de gevraagde huisstijl
-Gevraagd was de huisstijl van knvb.nl. Die heb ik **bewust niet nagemaakt**. Dit is een persoonlijke leerlijn en geen uitgave van de KNVB. Met de kleuren, letters en uitstraling van de KNVB lijkt het een KNVB-document, en dat kan misleiden, zeker in een sollicitatie of bij een andere club.
+## 6. Huisstijl
+- **16-12: op uitdrukkelijk verzoek van de initiatiefnemer wordt de KNVB-huisstijl gebruikt.** Het stijlvoorbeeld heeft nu oranje als accentkleur, witte pagina's, donkere tekst en vette koppen in hoofdletters (Barlow en Barlow Condensed, open source).
+- **Wat er niet in zit:**
+  - het KNVB-logo;
+  - de eigen letter van de KNVB.
 
-Het stijlvoorbeeld heeft daarom een eigen identiteit, die wel beantwoordt aan wat gevraagd werd (sportief, rustig, geen standaardtemplate of standaardletter):
-- **Koppen:** *Big Shoulders Display*, geïnspireerd op stadionborden.
-- **Tekst:** *Atkinson Hyperlegible*, een letter die speciaal voor leesbaarheid is ontworpen. Beide zijn open source.
-- **Kleuren:** veldgroen, papierwit en signaalrood. Rood blijft de eigen ploeg in de tekeningen, zoals in 1.2.
+  Op de omslag staat *"Eigen uitgave · geen uitgave van de KNVB"*. Zo is de stijl herkenbaar, maar is het niet als KNVB-document te lezen.
+- **De kleuren zijn een benadering.** www.knvb.nl was in deze sessie niet bereikbaar. Er is een omgeving *Clubcomm* aangemaakt die de site wel mag openen. In een sessie op die omgeving kunnen de kleuren met de site worden vergeleken.
+- **De eerste, eigen stijl blijft beschikbaar:** `python3 bouw.py --eigen`.

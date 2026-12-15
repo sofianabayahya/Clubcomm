@@ -63,7 +63,7 @@ def omslag():
 <p class="eyebrow">Opleidingshandboek · O12 naar O13 · van 8 tegen 8 naar 11 tegen 11</p>
 <h1>Leerlijn<br>Sofian</h1>
 <p class="ondertitel">Spelers die zien waar de druk vandaan komt, een oplossing durven kiezen en elkaar helpen als het misgaat.</p>
-<p class="versie">Versie 1.3 · concept · stijlvoorbeeld</p></div>
+<p class="versie">Versie 1.3 · concept · stijlvoorbeeld</p><p class="colofon">Eigen uitgave · geen uitgave van de KNVB</p></div>
 <div class="omslag-veld">{tek}<p class="bijschrift"><b>A04 Derde man worden</b> · 8 komt vrij terwijl de bal naar 6 rolt.</p></div></section>'''
 
 def inhoud():
@@ -181,7 +181,9 @@ def register_pagina(pnr):
 <table class="tabel reg"><thead><tr><th>Code</th><th>Vaardigheid</th><th>P</th><th>H</th><th>Cluster</th><th>Dekking</th></tr></thead><tbody>{rijen}</tbody></table>
 <p class="bron">Uittreksel (22 van 54). Volledig: register/methodiekregister.json.</p></section>'''
 
-CSS = (HIER / 'stijl.css').read_text()
+import sys
+STIJL = 'eigen' if '--eigen' in sys.argv else 'knvb'
+CSS = (HIER / 'stijl.css').read_text() + ((HIER / 'stijl-knvb.css').read_text() if STIJL == 'knvb' else '')
 paginas = [omslag(), inhoud(), twee_lagen(), vaardigheid('A04', 4), spelerskaart('A04', 6), praktijk(7), register_pagina(8)]
 (HIER / 'voorbeeld.html').write_text(f'<!doctype html><html lang="nl"><head><meta charset="utf-8"><title>Leerlijn Sofian 1.3 — stijlvoorbeeld</title><style>{CSS}</style></head><body>{"".join(paginas)}</body></html>')
 print('voorbeeld.html gemaakt,', len(paginas), "pagina's")
