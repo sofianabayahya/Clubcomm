@@ -6,7 +6,7 @@ R = json.loads(PAD.read_text())
 V, T = R['vaardigheden'], R['vergelijkingskaarten']
 
 FAM = [
- ('F1', 'Bereikbaar worden', 'A01', {'A07': 'plek: achter de eerste linie', 'A11': 'plek: tussen de linies (let op: schouderblik naar de laatste lijn)'}, [], []),
+ ('F1', 'Bereikbaar worden', 'A01', {'A07': 'plek: achter de eerste linie', 'A11': 'plek: tussen de linies (let op: schouderblik naar de laatste lijn)'}, {}, []),
  ('F2', 'Loskomen van je verdediger', None, {}, {'A22': ['A01', 'A20', 'A10']}, ['A20']),
  ('F3', 'Lokken', 'A02', {'A06': 'middel: dribbel', 'A21': 'situatie: overtal 2 tegen 1'}, {}, ['A15']),
  ('F3b', 'Duel', None, {}, {}, ['A29']),

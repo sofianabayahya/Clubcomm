@@ -100,7 +100,7 @@
    "soort": "aanvallen",
    "status_code": "vastgelegd",
    "betekenis": "Door uit de lijn van je tegenstander te stappen, maak je de weg vrij voor een pass naar jou.",
-   "rol": "beoogde ontvanger",
+   "rol": "hoofdbegrip",
    "p_primair": "P2",
    "p_ook": [
     "P1"
@@ -187,7 +187,8 @@
      102,
      103
     ]
-   }
+   },
+   "familie": "F1"
   },
   "A02": {
    "code": "A02",
@@ -195,7 +196,7 @@
    "soort": "aanvallen",
    "status_code": "vastgelegd",
    "betekenis": "Door een verdediger naar je toe te lokken, open je de ruimte die hij eerst afschermde.",
-   "rol": "balbezitter + vrije speler",
+   "rol": "hoofdbegrip",
    "p_primair": "P2",
    "p_ook": [],
    "h_primair": "H2",
@@ -255,7 +256,8 @@
      105
     ]
    },
-   "planning_voorstel": "augustus"
+   "planning_voorstel": "augustus",
+   "familie": "F3"
   },
   "A03": {
    "code": "A03",
@@ -263,7 +265,7 @@
    "soort": "aanvallen",
    "status_code": "vastgelegd",
    "betekenis": "Door op drie verschillende plekken aanspeelbaar te zijn, geven we de speler aan de bal twee passrichtingen.",
-   "rol": "twee helpers",
+   "rol": "beslissing",
    "p_primair": "P2",
    "p_ook": [
     "P1"
@@ -331,7 +333,8 @@
      106,
      107
     ]
-   }
+   },
+   "familie": null
   },
   "A04": {
    "code": "A04",
@@ -339,7 +342,7 @@
    "soort": "aanvallen",
    "status_code": "vastgelegd",
    "betekenis": "Als je de bal via een tweede speler krijgt, kun je achter de druk met je gezicht naar voren verder spelen.",
-   "rol": "derde speler",
+   "rol": "beslissing",
    "p_primair": "P2",
    "p_ook": [],
    "h_primair": "H5",
@@ -462,7 +465,8 @@
     },
     "situatie": "Je maat met de bal kan jou niet direct bereiken. Er staat iemand in de lijn.",
     "rolnr": 8
-   }
+   },
+   "familie": "F4"
   },
   "A05": {
    "code": "A05",
@@ -470,7 +474,7 @@
    "soort": "aanvallen",
    "status_code": "vastgelegd",
    "betekenis": "Door het veld breed te maken, rek je de verdediging uit en geef je de balbezitter een uitweg.",
-   "rol": "buitenspeler",
+   "rol": "beslissing",
    "p_primair": "P2",
    "p_ook": [
     "P3"
@@ -530,7 +534,8 @@
      111
     ]
    },
-   "planning_voorstel": "augustus"
+   "planning_voorstel": "augustus",
+   "familie": null
   },
   "A06": {
    "code": "A06",
@@ -538,7 +543,7 @@
    "soort": "aanvallen",
    "status_code": "vastgelegd",
    "betekenis": "Door met de bal vooruit te dribbelen, dwing je een verdediger om zijn plek te verlaten of jou door te laten.",
-   "rol": "opbouwer",
+   "rol": "toepassing",
    "p_primair": "P2",
    "p_ook": [],
    "h_primair": "H1",
@@ -610,7 +615,10 @@
      112,
      113
     ]
-   }
+   },
+   "familie": "F3",
+   "hoort_bij": "A02",
+   "toepassing": "middel: dribbel"
   },
   "A07": {
    "code": "A07",
@@ -618,7 +626,7 @@
    "soort": "aanvallen",
    "status_code": "vastgelegd",
    "betekenis": "Achter de eerste jagers kun je met één goede pass meerdere tegenstanders uitspelen.",
-   "rol": "ontvanger (6)",
+   "rol": "toepassing",
    "p_primair": "P2",
    "p_ook": [],
    "h_primair": "H5",
@@ -690,7 +698,10 @@
      114,
      115
     ]
-   }
+   },
+   "familie": "F1",
+   "hoort_bij": "A01",
+   "toepassing": "plek: achter de eerste linie"
   },
   "A08": {
    "code": "A08",
@@ -698,7 +709,7 @@
    "soort": "aanvallen",
    "status_code": "vastgelegd",
    "betekenis": "Met twee passes via een tussenstation bereiken we een ploeggenoot die rechtstreeks moeilijk te vinden is.",
-   "rol": "passer en tussenstation",
+   "rol": "beslissing",
    "p_primair": "P2",
    "p_ook": [
     "P3"
@@ -773,7 +784,8 @@
      116,
      117
     ]
-   }
+   },
+   "familie": "F4"
   },
   "A09": {
    "code": "A09",
@@ -781,7 +793,7 @@
    "soort": "aanvallen",
    "status_code": "vastgelegd",
    "betekenis": "Door na je pass direct door te lopen, kun je achter de uitstappende verdediger opnieuw de bal krijgen.",
-   "rol": "passer",
+   "rol": "beslissing",
    "p_primair": "P3",
    "p_ook": [
     "P7 (tegenpartij",
@@ -848,7 +860,8 @@
      119
     ]
    },
-   "planning_voorstel": "maart"
+   "planning_voorstel": "maart",
+   "familie": "F4"
   },
   "A10": {
    "code": "A10",
@@ -856,7 +869,7 @@
    "soort": "aanvallen",
    "status_code": "vastgelegd",
    "betekenis": "Met een loopactie achter de laatste lijn geven we de passer een weg naar het doel.",
-   "rol": "diepste loper",
+   "rol": "beslissing",
    "p_primair": "P3",
    "p_ook": [
     "P8b"
@@ -920,7 +933,8 @@
      121
     ]
    },
-   "planning_voorstel": "november"
+   "planning_voorstel": "november",
+   "familie": null
   },
   "A11": {
    "code": "A11",
@@ -928,7 +942,7 @@
    "soort": "aanvallen",
    "status_code": "vastgelegd",
    "betekenis": "Tussen middenveld en verdediging kun je de bal ontvangen achter de ene linie en de volgende aanvallen.",
-   "rol": "10",
+   "rol": "toepassing",
    "p_primair": "P2",
    "p_ook": [],
    "h_primair": "H5",
@@ -988,7 +1002,10 @@
      123
     ]
    },
-   "planning_voorstel": "oktober"
+   "planning_voorstel": "oktober",
+   "familie": "F1",
+   "hoort_bij": "A01",
+   "toepassing": "plek: tussen de linies (let op: schouderblik naar de laatste lijn)"
   },
   "A12": {
    "code": "A12",
@@ -996,7 +1013,7 @@
    "soort": "aanvallen",
    "status_code": "vastgelegd",
    "betekenis": "Met een kaats speel je een ploeggenoot direct vrij wanneer je zelf met de rug naar het doel onder druk staat.",
-   "rol": "ontvanger met de rug naar het doel",
+   "rol": "beslissing",
    "p_primair": "P1",
    "p_ook": [],
    "h_primair": "H4",
@@ -1077,7 +1094,8 @@
      124,
      125
     ]
-   }
+   },
+   "familie": "F4"
   },
   "A13": {
    "code": "A13",
@@ -1085,7 +1103,7 @@
    "soort": "aanvallen",
    "status_code": "vastgelegd",
    "betekenis": "Met een overlap loop je buiten je ploeggenoot om. De back moet kiezen tussen jou en de speler met de bal.",
-   "rol": "back, buitenste loper",
+   "rol": "toepassing",
    "p_primair": "P3",
    "p_ook": [],
    "h_primair": "H5",
@@ -1143,7 +1161,10 @@
      127
     ]
    },
-   "planning_voorstel": "maart"
+   "planning_voorstel": "maart",
+   "familie": "F5",
+   "hoort_bij": "T01",
+   "toepassing": "route buitenom"
   },
   "A14": {
    "code": "A14",
@@ -1151,7 +1172,7 @@
    "soort": "aanvallen",
    "status_code": "vastgelegd",
    "betekenis": "Met een underlap loop je binnendoor in de opening tussen de back en de centrale verdediger.",
-   "rol": "binnenste loper",
+   "rol": "toepassing",
    "p_primair": "P3",
    "p_ook": [],
    "h_primair": "H5",
@@ -1209,7 +1230,10 @@
      129
     ]
    },
-   "planning_voorstel": "maart"
+   "planning_voorstel": "maart",
+   "familie": "F5",
+   "hoort_bij": "T01",
+   "toepassing": "route binnendoor"
   },
   "A15": {
    "code": "A15",
@@ -1217,7 +1241,7 @@
    "soort": "aanvallen",
    "status_code": "vastgelegd",
    "betekenis": "Door een andere pass te laten zien dan je speelt, kun je een tegenstander uit de echte passlijn lokken.",
-   "rol": "passer met meerdere opties",
+   "rol": "beslissing",
    "p_primair": "P2",
    "p_ook": [],
    "h_primair": "H2",
@@ -1275,7 +1299,8 @@
      131
     ]
    },
-   "planning_voorstel": "maart"
+   "planning_voorstel": "maart",
+   "familie": "F3"
   },
   "A16": {
    "code": "A16",
@@ -1283,7 +1308,7 @@
    "soort": "aanvallen",
    "status_code": "vastgelegd",
    "betekenis": "Na het uitspelen van druk versnellen we voordat de tegenstanders weer tussen ons en hun doel staan.",
-   "rol": "ontvanger voorbij de druk",
+   "rol": "beslissing",
    "p_primair": "P3",
    "p_ook": [
     "P8b"
@@ -1353,7 +1378,8 @@
      133
     ]
    },
-   "planning_voorstel": "oktober"
+   "planning_voorstel": "oktober",
+   "familie": null
   },
   "A17": {
    "code": "A17",
@@ -1361,7 +1387,7 @@
    "soort": "aanvallen",
    "status_code": "vastgelegd",
    "betekenis": "Bij een rotatie nemen spelers elkaars ruimte of taak over. Zo openen we een weg vooruit en blijven we klaar voor balverlies.",
-   "rol": "initiatiefnemer en overnemer",
+   "rol": "beslissing",
    "p_primair": "P2",
    "p_ook": [],
    "h_primair": "H5",
@@ -1427,7 +1453,8 @@
      135
     ]
    },
-   "planning_voorstel": "maart"
+   "planning_voorstel": "maart",
+   "familie": null
   },
   "A18": {
    "code": "A18",
@@ -1435,7 +1462,7 @@
    "soort": "aanvallen",
    "status_code": "vastgelegd",
    "betekenis": "Door op het juiste moment bij te sluiten maken we aan de balkant van twee tegen twee een drie tegen twee.",
-   "rol": "aansluitende speler",
+   "rol": "beslissing",
    "p_primair": "P3",
    "p_ook": [],
    "h_primair": "H5",
@@ -1493,7 +1520,8 @@
      137
     ]
    },
-   "planning_voorstel": "maart"
+   "planning_voorstel": "maart",
+   "familie": null
   },
   "A19": {
    "code": "A19",
@@ -1501,7 +1529,7 @@
    "soort": "aanvallen",
    "status_code": "vastgelegd",
    "betekenis": "We trekken de tegenstander naar één kant en brengen de bal naar een ploeggenoot met meer ruimte aan de overkant.",
-   "rol": "passer en verre speler",
+   "rol": "beslissing",
    "p_primair": "P3",
    "p_ook": [
     "P2",
@@ -1571,7 +1599,8 @@
      138,
      139
     ]
-   }
+   },
+   "familie": null
   },
   "A20": {
    "code": "A20",
@@ -1579,7 +1608,7 @@
    "soort": "aanvallen",
    "status_code": "vastgelegd",
    "betekenis": "Door uit de rug van je tegenstander te vertrekken, zie jij de bal terwijl hij jou even kwijt is.",
-   "rol": "loper",
+   "rol": "beslissing",
    "p_primair": "P4",
    "p_ook": [
     "P2"
@@ -1639,7 +1668,8 @@
      141
     ]
    },
-   "planning_voorstel": "november"
+   "planning_voorstel": "november",
+   "familie": "F2"
   },
   "A21": {
    "code": "A21",
@@ -1647,7 +1677,7 @@
    "soort": "aanvallen",
    "status_code": "vastgelegd",
    "betekenis": "In een twee tegen één lok je de verdediger naar je toe zodat je maat met ruimte verder kan.",
-   "rol": "balbezitter en tweede aanvaller",
+   "rol": "toepassing",
    "p_primair": "P3",
    "p_ook": [],
    "h_primair": "H3",
@@ -1725,7 +1755,10 @@
      142,
      143
     ]
-   }
+   },
+   "familie": "F3",
+   "hoort_bij": "A02",
+   "toepassing": "situatie: overtal 2 tegen 1"
   },
   "A22": {
    "code": "A22",
@@ -1733,7 +1766,7 @@
    "soort": "aanvallen",
    "status_code": "vastgelegd",
    "betekenis": "Met een eerste beweging lok je je bewaker weg van de plek waar je de bal wilt krijgen.",
-   "rol": "speler die wil loskomen",
+   "rol": "uitvoeringsaccent",
    "p_primair": "P2",
    "p_ook": [
     "P4"
@@ -1793,7 +1826,13 @@
      145
     ]
    },
-   "planning_voorstel": "oktober"
+   "planning_voorstel": "oktober",
+   "familie": "F2",
+   "hoort_bij": [
+    "A01",
+    "A20",
+    "A10"
+   ]
   },
   "A23": {
    "code": "A23",
@@ -1801,7 +1840,7 @@
    "soort": "aanvallen",
    "status_code": "vastgelegd",
    "betekenis": "Door vóór je verdediger naar de eerste paal te versnellen, kun je de voorzet als eerste raken.",
-   "rol": "loper bij de nabije paal",
+   "rol": "toepassing",
    "p_primair": "P4",
    "p_ook": [],
    "h_primair": "H5",
@@ -1865,7 +1904,10 @@
      147
     ]
    },
-   "planning_voorstel": "april"
+   "planning_voorstel": "april",
+   "familie": "F6",
+   "hoort_bij": "T02",
+   "toepassing": "zone: eerste paal"
   },
   "A24": {
    "code": "A24",
@@ -1873,7 +1915,7 @@
    "soort": "aanvallen",
    "status_code": "vastgelegd",
    "betekenis": "Bij de tweede paal benut je de ruimte achter de verdedigers die naar de bal toe bewegen.",
-   "rol": "verre loper",
+   "rol": "toepassing",
    "p_primair": "P4",
    "p_ook": [],
    "h_primair": "H5",
@@ -1937,7 +1979,10 @@
      149
     ]
    },
-   "planning_voorstel": "april"
+   "planning_voorstel": "april",
+   "familie": "F6",
+   "hoort_bij": "T02",
+   "toepassing": "zone: tweede paal"
   },
   "A25": {
    "code": "A25",
@@ -1945,7 +1990,7 @@
    "soort": "aanvallen",
    "status_code": "vastgelegd",
    "betekenis": "Bij een teruggetrokken voorzet blijf je achter de eerste lopers vrij voor een schot uit de tweede lijn.",
-   "rol": "speler achter de lopers",
+   "rol": "toepassing",
    "p_primair": "P4",
    "p_ook": [
     "P5"
@@ -2011,7 +2056,10 @@
      151
     ]
    },
-   "planning_voorstel": "april"
+   "planning_voorstel": "april",
+   "familie": "F6",
+   "hoort_bij": "T02",
+   "toepassing": "zone: terug, achter de lopers"
   },
   "A26": {
    "code": "A26",
@@ -2019,7 +2067,7 @@
    "soort": "aanvallen",
    "status_code": "vastgelegd",
    "betekenis": "Door te schieten zodra de lijn naar het doel open is, voorkom je dat een verdediger nog kan blokkeren.",
-   "rol": "schutter",
+   "rol": "beslissing",
    "p_primair": "P5",
    "p_ook": [],
    "h_primair": "H6",
@@ -2096,7 +2144,8 @@
      152,
      153
     ]
-   }
+   },
+   "familie": null
   },
   "A27": {
    "code": "A27",
@@ -2104,7 +2153,7 @@
    "soort": "aanvallen",
    "status_code": "vastgelegd",
    "betekenis": "Door een verdediger mee te nemen open je de weg naar doel voor een ploeggenoot.",
-   "rol": "lokloper",
+   "rol": "beslissing",
    "p_primair": "P4",
    "p_ook": [
     "P3"
@@ -2164,7 +2213,8 @@
      155
     ]
    },
-   "planning_voorstel": "november"
+   "planning_voorstel": "november",
+   "familie": null
   },
   "A28": {
    "code": "A28",
@@ -2172,7 +2222,7 @@
    "soort": "aanvallen",
    "status_code": "vastgelegd",
    "betekenis": "Door al vóór het schot een plek voor de tweede bal te kiezen, kun je na een redding opnieuw scoren.",
-   "rol": "speler rond de scoringszone",
+   "rol": "beslissing",
    "p_primair": "P5",
    "p_ook": [],
    "h_primair": "H5",
@@ -2244,7 +2294,8 @@
      156,
      157
     ]
-   }
+   },
+   "familie": null
   },
   "V01": {
    "code": "V01",
@@ -2252,7 +2303,7 @@
    "soort": "verdedigen",
    "status_code": "vastgelegd",
    "betekenis": "Door een passlijn dicht te zetten nemen we de tegenstander aan de bal een afspeelmogelijkheid weg. Zo voorkomen we dat hij via die speler vooruit speelt.",
-   "rol": "speler tussen bal en ontvanger",
+   "rol": "hoofdbegrip",
    "p_primair": "P6",
    "p_ook": [],
    "h_primair": "Collectief verdedigen",
@@ -2376,7 +2427,8 @@
     },
     "situatie": "De tegenstander met de bal wil naar een speler achter jou spelen.",
     "rolnr": 6
-   }
+   },
+   "familie": "F7"
   },
   "V02": {
    "code": "V02",
@@ -2384,7 +2436,7 @@
    "soort": "verdedigen",
    "status_code": "vastgelegd",
    "betekenis": "Door één route af te schermen, sturen we de tegenstander naar de kant waar we samen kunnen jagen.",
-   "rol": "eerste verdediger",
+   "rol": "beslissing",
    "p_primair": "P6",
    "p_ook": [
     "P7"
@@ -2448,7 +2500,8 @@
      161
     ]
    },
-   "planning_voorstel": "mei"
+   "planning_voorstel": "mei",
+   "familie": "F8"
   },
   "V03": {
    "code": "V03",
@@ -2456,7 +2509,7 @@
    "soort": "verdedigen",
    "status_code": "vastgelegd",
    "betekenis": "Met een gebogen looplijn geef je druk en houd je tegelijk een tweede tegenstander uit het spel.",
-   "rol": "jager",
+   "rol": "uitvoeringsaccent",
    "p_primair": "P6",
    "p_ook": [],
    "h_primair": "H7",
@@ -2518,7 +2571,12 @@
      163
     ]
    },
-   "planning_voorstel": "mei"
+   "planning_voorstel": "mei",
+   "familie": "F8",
+   "hoort_bij": [
+    "V02",
+    "V01"
+   ]
   },
   "V04": {
    "code": "V04",
@@ -2526,7 +2584,7 @@
    "soort": "verdedigen",
    "status_code": "vastgelegd",
    "betekenis": "Als we op het juiste moment jagen, bereiken we de balbezitter voordat hij weer vooruit kan spelen.",
-   "rol": "eerste verdediger",
+   "rol": "beslissing",
    "p_primair": "P7",
    "p_ook": [],
    "h_primair": "H7",
@@ -2598,7 +2656,8 @@
      164,
      165
     ]
-   }
+   },
+   "familie": "F8"
   },
   "V05": {
    "code": "V05",
@@ -2606,7 +2665,7 @@
    "soort": "verdedigen",
    "status_code": "vastgelegd",
    "betekenis": "Wanneer één speler druk geeft, sluiten de anderen door naar de volgende ontvangers. Zo kan de tegenstander moeilijk onder onze druk uitspelen.",
-   "rol": "volgende verdedigers",
+   "rol": "beslissing",
    "p_primair": "P7",
    "p_ook": [
     "P6"
@@ -2675,7 +2734,8 @@
      166,
      167
     ]
-   }
+   },
+   "familie": "F9"
   },
   "V06": {
    "code": "V06",
@@ -2683,7 +2743,7 @@
    "soort": "verdedigen",
    "status_code": "vastgelegd",
    "betekenis": "Met rugdekking kun je ingrijpen als de speler voor je wordt uitgespeeld.",
-   "rol": "helper",
+   "rol": "beslissing",
    "p_primair": "P6",
    "p_ook": [
     "P7"
@@ -2759,7 +2819,8 @@
      168,
      169
     ]
-   }
+   },
+   "familie": null
   },
   "V07": {
    "code": "V07",
@@ -2767,7 +2828,7 @@
    "soort": "verdedigen",
    "status_code": "vastgelegd",
    "betekenis": "Als de bal ver weg is, schuif je naar binnen om de ruimte tussen jou en de dichtstbijzijnde verdediger te verkleinen.",
-   "rol": "verre back",
+   "rol": "toepassing",
    "p_primair": "P6",
    "p_ook": [],
    "h_primair": "Collectief verdedigen",
@@ -2825,7 +2886,10 @@
      171
     ]
    },
-   "planning_voorstel": "februari"
+   "planning_voorstel": "februari",
+   "familie": "F9",
+   "hoort_bij": "V10",
+   "toepassing": "de verre kant knijpt naar de as"
   },
   "V08": {
    "code": "V08",
@@ -2833,7 +2897,7 @@
    "soort": "verdedigen",
    "status_code": "vastgelegd",
    "betekenis": "Door de lijn naar de speler tussen onze linies te sluiten, voorkomen we dat hij vrij kan opendraaien.",
-   "rol": "6",
+   "rol": "toepassing",
    "p_primair": "P6",
    "p_ook": [],
    "h_primair": "Collectief verdedigen",
@@ -2896,7 +2960,10 @@
      173
     ]
    },
-   "planning_voorstel": "december"
+   "planning_voorstel": "december",
+   "familie": "F7",
+   "hoort_bij": "V01",
+   "toepassing": "plek: tussen de linies"
   },
   "V09": {
    "code": "V09",
@@ -2904,7 +2971,7 @@
    "soort": "verdedigen",
    "status_code": "vastgelegd",
    "betekenis": "Door een tegenstander bewust over te geven, houden we hem onder controle terwijl we onze eigen ruimte blijven bewaken.",
-   "rol": "huidige en volgende bewaker",
+   "rol": "hoofdbegrip",
    "p_primair": "P6",
    "p_ook": [],
    "h_primair": "Collectief verdedigen",
@@ -2962,7 +3029,8 @@
      175
     ]
    },
-   "planning_voorstel": "mei"
+   "planning_voorstel": "mei",
+   "familie": "F10"
   },
   "V10": {
    "code": "V10",
@@ -2970,7 +3038,7 @@
    "soort": "verdedigen",
    "status_code": "vastgelegd",
    "betekenis": "Als de bal van kant wisselt, schuiven we samen mee om de ruimte rond de nieuwe balbezitter kleiner te maken.",
-   "rol": "linie",
+   "rol": "hoofdbegrip",
    "p_primair": "P6",
    "p_ook": [],
    "h_primair": "Collectief verdedigen",
@@ -3028,7 +3096,8 @@
      177
     ]
    },
-   "planning_voorstel": "februari"
+   "planning_voorstel": "februari",
+   "familie": "F9"
   },
   "V11": {
    "code": "V11",
@@ -3036,7 +3105,7 @@
    "soort": "verdedigen",
    "status_code": "vastgelegd",
    "betekenis": "Door uit de laatste lijn te stappen, zet je de ontvanger vroeg onder druk en dwing je hem tot een keuze.",
-   "rol": "uitstappende verdediger",
+   "rol": "beslissing",
    "p_primair": "P6",
    "p_ook": [
     "P7"
@@ -3150,7 +3219,8 @@
     },
     "situatie": "Een spits komt de bal vragen voor jullie laatste lijn.",
     "rolnr": 3
-   }
+   },
+   "familie": null
   },
   "V12": {
    "code": "V12",
@@ -3158,7 +3228,7 @@
    "soort": "verdedigen",
    "status_code": "vastgelegd",
    "betekenis": "Door de aanval te vertragen geef je ploeggenoten tijd om terug te komen en weer samen te verdedigen.",
-   "rol": "verdediger in ondertal",
+   "rol": "beslissing",
    "p_primair": "P6",
    "p_ook": [
     "P8a"
@@ -3224,7 +3294,8 @@
      181
     ]
    },
-   "planning_voorstel": "december"
+   "planning_voorstel": "december",
+   "familie": null
   },
   "V13": {
    "code": "V13",
@@ -3232,7 +3303,7 @@
    "soort": "verdedigen",
    "status_code": "vastgelegd",
    "betekenis": "Door op tijd de ruimte achter je te bewaken, kun je een dieptepass of een diepe loper opvangen.",
-   "rol": "laatste lijn en keeper",
+   "rol": "beslissing",
    "p_primair": "P6",
    "p_ook": [],
    "h_primair": "Collectief verdedigen",
@@ -3290,7 +3361,8 @@
      183
     ]
    },
-   "planning_voorstel": "februari"
+   "planning_voorstel": "februari",
+   "familie": null
   },
   "V14": {
    "code": "V14",
@@ -3298,7 +3370,7 @@
    "soort": "verdedigen",
    "status_code": "vastgelegd",
    "betekenis": "Bij een diepe loopactie spreken we af wie meeloopt en wie de ruimte ernaast blijft beschermen.",
-   "rol": "bewakers naast de loper",
+   "rol": "toepassing",
    "p_primair": "P6",
    "p_ook": [],
    "h_primair": "Collectief verdedigen",
@@ -3356,7 +3428,10 @@
      185
     ]
    },
-   "planning_voorstel": "februari"
+   "planning_voorstel": "februari",
+   "familie": "F10",
+   "hoort_bij": "V09",
+   "toepassing": "diep: meelopen of overnemen"
   },
   "V15": {
    "code": "V15",
@@ -3364,7 +3439,7 @@
    "soort": "verdedigen",
    "status_code": "vastgelegd",
    "betekenis": "Door als laatste lijn samen op de druk op de bal te reageren, bewaken we de diepte en houden we aansluiting met het middenveld.",
-   "rol": "laatste lijn",
+   "rol": "beslissing",
    "p_primair": "P6",
    "p_ook": [],
    "h_primair": "Collectief verdedigen",
@@ -3427,7 +3502,8 @@
      186,
      187
     ]
-   }
+   },
+   "familie": null
   },
   "V16": {
    "code": "V16",
@@ -3435,7 +3511,7 @@
    "soort": "verdedigen",
    "status_code": "vastgelegd",
    "betekenis": "Door tussen de bal en het doel te komen verkleinen we de ruimte waarlangs de tegenstander kan scoren.",
-   "rol": "verdediger tussen schutter en doel",
+   "rol": "beslissing",
    "p_primair": "P5",
    "p_ook": [
     "P6"
@@ -3500,7 +3576,8 @@
      189
     ]
    },
-   "planning_voorstel": "april"
+   "planning_voorstel": "april",
+   "familie": null
   },
   "V17": {
    "code": "V17",
@@ -3508,7 +3585,7 @@
    "soort": "verdedigen",
    "status_code": "vastgelegd",
    "betekenis": "Door de buitenspeler op tijd te benaderen, maken we het moeilijk om de bal voor ons doel te brengen.",
-   "rol": "flankverdediger",
+   "rol": "beslissing",
    "p_primair": "P4",
    "p_ook": [],
    "h_primair": "H7",
@@ -3570,7 +3647,8 @@
      191
     ]
    },
-   "planning_voorstel": "april"
+   "planning_voorstel": "april",
+   "familie": null
   },
   "V18": {
    "code": "V18",
@@ -3578,7 +3656,7 @@
    "soort": "verdedigen",
    "status_code": "vastgelegd",
    "betekenis": "Door de route naar binnen af te sluiten, houden we de aanvaller weg uit het gevaarlijkste deel voor het doel.",
-   "rol": "back",
+   "rol": "beslissing",
    "p_primair": "P6",
    "p_ook": [
     "P4"
@@ -3642,7 +3720,8 @@
      193
     ]
    },
-   "planning_voorstel": "februari"
+   "planning_voorstel": "februari",
+   "familie": "F8"
   },
   "V19": {
    "code": "V19",
@@ -3650,7 +3729,7 @@
    "soort": "verdedigen",
    "status_code": "vastgelegd",
    "betekenis": "Bij een voorzet verdelen we de lopers voor beide palen zodat niemand vrij achter onze rug kan afronden.",
-   "rol": "verdedigers voor doel en keeper",
+   "rol": "beslissing",
    "p_primair": "P4",
    "p_ook": [],
    "h_primair": "Collectief verdedigen",
@@ -3712,7 +3791,8 @@
      195
     ]
    },
-   "planning_voorstel": "april"
+   "planning_voorstel": "april",
+   "familie": null
   },
   "V20": {
    "code": "V20",
@@ -3720,7 +3800,7 @@
    "soort": "verdedigen",
    "status_code": "vastgelegd",
    "betekenis": "Door de ruimte rond het eerste duel te bewaken, kunnen we een afvallende bal winnen voordat de tegenstander schiet.",
-   "rol": "speler achter het eerste duel",
+   "rol": "beslissing",
    "p_primair": "P5",
    "p_ook": [
     "P7"
@@ -3784,7 +3864,8 @@
      197
     ]
    },
-   "planning_voorstel": "december"
+   "planning_voorstel": "december",
+   "familie": null
   },
   "V21": {
    "code": "V21",
@@ -3792,7 +3873,7 @@
    "soort": "omschakelen",
    "status_code": "vastgelegd",
    "betekenis": "Direct na balverlies kunnen we samen terugjagen als de nieuwe balbezitter de bal nog niet onder controle heeft.",
-   "rol": "dichtstbijzijnde speler en helper",
+   "rol": "beslissing",
    "p_primair": "P8a",
    "p_ook": [],
    "h_primair": "H7",
@@ -3865,7 +3946,8 @@
      198,
      199
     ]
-   }
+   },
+   "familie": "F11"
   },
   "V22": {
    "code": "V22",
@@ -3873,7 +3955,7 @@
    "soort": "omschakelen",
    "status_code": "vastgelegd",
    "betekenis": "Door na balverlies de eerste pass vooruit af te sluiten, geven we onze ploeg tijd om te herstellen.",
-   "rol": "speler achter de eerste druk",
+   "rol": "toepassing",
    "p_primair": "P8a",
    "p_ook": [],
    "h_primair": "Collectief verdedigen",
@@ -3939,7 +4021,10 @@
      200,
      201
     ]
-   }
+   },
+   "familie": "F7",
+   "hoort_bij": "V01",
+   "toepassing": "fase: na balverlies (let op: eerste reactie)"
   },
   "V23": {
    "code": "V23",
@@ -3947,7 +4032,7 @@
    "soort": "omschakelen",
    "status_code": "vastgelegd",
    "betekenis": "Door al tijdens onze aanval de tegenstanders en de ruimte achter ons te bewaken, kunnen we een uitbraak direct opvangen.",
-   "rol": "spelers achter de aanval",
+   "rol": "beslissing",
    "p_primair": "P8a",
    "p_ook": [],
    "h_primair": "Collectief verdedigen",
@@ -4016,7 +4101,8 @@
      203
     ]
    },
-   "planning_voorstel": "januari"
+   "planning_voorstel": "januari",
+   "familie": null
   },
   "V24": {
    "code": "V24",
@@ -4024,7 +4110,7 @@
    "soort": "omschakelen",
    "status_code": "vastgelegd",
    "betekenis": "Door na balverlies eerst de weg door het midden af te sluiten, dwingen we de tegenstander een omweg te nemen.",
-   "rol": "teruglopende speler",
+   "rol": "beslissing",
    "p_primair": "P8a",
    "p_ook": [],
    "h_primair": "Collectief verdedigen",
@@ -4082,7 +4168,8 @@
      205
     ]
    },
-   "planning_voorstel": "januari"
+   "planning_voorstel": "januari",
+   "familie": null
   },
   "V25": {
    "code": "V25",
@@ -4090,7 +4177,7 @@
    "soort": "omschakelen",
    "status_code": "vastgelegd",
    "betekenis": "Als de eerste druk is uitgespeeld, komen we weer dicht bij elkaar zodat de tegenstander niet door ons team kan spelen.",
-   "rol": "linies",
+   "rol": "beslissing",
    "p_primair": "P8a",
    "p_ook": [],
    "h_primair": "Collectief verdedigen",
@@ -4160,7 +4247,8 @@
      206,
      207
     ]
-   }
+   },
+   "familie": null
   },
   "A29": {
    "code": "A29",
@@ -4168,7 +4256,7 @@
    "soort": "aanvallen",
    "status_code": "concept",
    "betekenis": "Het herkennen van een situatie waarin het aangaan van een individueel duel een effectieve mogelijkheid biedt om een tegenstander uit te spelen, ruimte te creëren of een scoringskans te ontwikkelen.",
-   "rol": "balbezitter tegenover een directe tegenstander, ook binnen een overtal",
+   "rol": "beslissing",
    "p_primair": "P3",
    "p_ook": [
     "P4"
@@ -4260,7 +4348,8 @@
      "variatie": "Geef de aanvaller een ploeggenoot die vrij mag lopen; dan wordt het een keuze tussen duel en pass"
     }
    },
-   "planning_voorstel": "september"
+   "planning_voorstel": "september",
+   "familie": "F3b"
   }
  },
  "vergelijkingskaarten": {
@@ -4317,7 +4406,9 @@
      ]
     ],
     "vraag_speler": "Wat deed hun back toen jij vertrok?"
-   }
+   },
+   "rol": "beslissing (hoofdbegrip)",
+   "familie": "F5"
   },
   "T02": {
    "code": "T02",
@@ -4378,7 +4469,9 @@
      ]
     ],
     "vraag_speler": "Welke plek bleef leeg toen de bal kwam?"
-   }
+   },
+   "rol": "beslissing (hoofdbegrip)",
+   "familie": "F6"
   },
   "T03": {
    "code": "T03",
@@ -4445,7 +4538,8 @@
      ]
     ],
     "vraag_speler": "Wie hielp jou, en wanneer?"
-   }
+   },
+   "rol": "vergelijkingskaart (naslag)"
   }
  },
  "begrippen": [
@@ -5895,5 +5989,210 @@
     }
    ]
   }
- ]
+ ],
+ "families": [
+  {
+   "id": "F1",
+   "naam": "Bereikbaar worden",
+   "hoofdbegrip": "A01",
+   "toepassingen": [
+    "A07",
+    "A11"
+   ],
+   "uitvoeringsaccenten": [],
+   "beslissingen": []
+  },
+  {
+   "id": "F2",
+   "naam": "Loskomen van je verdediger",
+   "hoofdbegrip": null,
+   "toepassingen": [],
+   "uitvoeringsaccenten": [
+    "A22"
+   ],
+   "beslissingen": [
+    "A20"
+   ]
+  },
+  {
+   "id": "F3",
+   "naam": "Lokken",
+   "hoofdbegrip": "A02",
+   "toepassingen": [
+    "A06",
+    "A21"
+   ],
+   "uitvoeringsaccenten": [],
+   "beslissingen": [
+    "A15"
+   ]
+  },
+  {
+   "id": "F3b",
+   "naam": "Duel",
+   "hoofdbegrip": null,
+   "toepassingen": [],
+   "uitvoeringsaccenten": [],
+   "beslissingen": [
+    "A29"
+   ]
+  },
+  {
+   "id": "F4",
+   "naam": "Derde man",
+   "hoofdbegrip": null,
+   "toepassingen": [],
+   "uitvoeringsaccenten": [],
+   "beslissingen": [
+    "A08",
+    "A12",
+    "A04",
+    "A09"
+   ]
+  },
+  {
+   "id": "F5",
+   "naam": "Over- of underlap",
+   "hoofdbegrip": "T01",
+   "toepassingen": [
+    "A13",
+    "A14"
+   ],
+   "uitvoeringsaccenten": [],
+   "beslissingen": []
+  },
+  {
+   "id": "F6",
+   "naam": "Vrijkomen in de scoringszone",
+   "hoofdbegrip": "T02",
+   "toepassingen": [
+    "A23",
+    "A24",
+    "A25"
+   ],
+   "uitvoeringsaccenten": [],
+   "beslissingen": []
+  },
+  {
+   "id": "F7",
+   "naam": "Passlijn dicht",
+   "hoofdbegrip": "V01",
+   "toepassingen": [
+    "V08",
+    "V22"
+   ],
+   "uitvoeringsaccenten": [],
+   "beslissingen": []
+  },
+  {
+   "id": "F8",
+   "naam": "Sturen en drukzetten",
+   "hoofdbegrip": null,
+   "toepassingen": [],
+   "uitvoeringsaccenten": [
+    "V03"
+   ],
+   "beslissingen": [
+    "V02",
+    "V04",
+    "V18"
+   ]
+  },
+  {
+   "id": "F9",
+   "naam": "Ruimte verkleinen",
+   "hoofdbegrip": "V10",
+   "toepassingen": [
+    "V07"
+   ],
+   "uitvoeringsaccenten": [],
+   "beslissingen": [
+    "V05"
+   ]
+  },
+  {
+   "id": "F10",
+   "naam": "Overnemen en overgeven",
+   "hoofdbegrip": "V09",
+   "toepassingen": [
+    "V14"
+   ],
+   "uitvoeringsaccenten": [],
+   "beslissingen": []
+  },
+  {
+   "id": "F11",
+   "naam": "Moment van druk",
+   "hoofdbegrip": null,
+   "toepassingen": [],
+   "uitvoeringsaccenten": [],
+   "beslissingen": [
+    "V04",
+    "V21"
+   ]
+  }
+ ],
+ "rollen": {
+  "beslissing": "eigen beslismoment: eigen leerdoel, plek in de planning, themales type 1, eigen beelden",
+  "hoofdbegrip": "beslissing met toepassingen eronder",
+  "toepassing": "dezelfde beslissing op een andere plek, in een andere fase of situatie: naslag en voorbeeld, geen eigen leerdoel",
+  "uitvoeringsaccent": "een hoe, geen beslissing: wordt een handelingsaccent op de kaart(en) bij hoort_bij"
+ },
+ "familietoets": [
+  "Beslist dezelfde speler op hetzelfde moment over hetzelfde?",
+  "Is het signaal hetzelfde?",
+  "Verandert de les niet als je de tweede code weglaat?"
+ ],
+ "dilemmas": [
+  {
+   "paar": [
+    "A21",
+    "A29"
+   ],
+   "keuze": "Afspelen of zelf gaan"
+  },
+  {
+   "paar": [
+    "A05",
+    "A18"
+   ],
+   "keuze": "Breed blijven of aansluiten"
+  },
+  {
+   "paar": [
+    "A10",
+    "A11"
+   ],
+   "keuze": "Diep of tussen de linies"
+  },
+  {
+   "paar": [
+    "A17",
+    "V23"
+   ],
+   "keuze": "Roteren of de aanval beschermen"
+  },
+  {
+   "paar": [
+    "V21",
+    "V25"
+   ],
+   "keuze": "Terugjagen of weer compact staan"
+  },
+  {
+   "paar": [
+    "V11",
+    "V13"
+   ],
+   "keuze": "Uitstappen of de diepte bewaken"
+  },
+  {
+   "paar": [
+    "V17",
+    "V18"
+   ],
+   "keuze": "Voorzet voorkomen of de binnenkant dicht"
+  }
+ ],
+ "families_status": "akkoord initiatiefnemer 16-12-2026 (alles akkoord); twijfelgevallen A11 en V22 als toepassing met \"let op\""
 }
