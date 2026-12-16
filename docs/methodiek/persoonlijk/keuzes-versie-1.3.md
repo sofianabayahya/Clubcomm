@@ -135,6 +135,15 @@ De inhoud bepaalt uiteindelijk het aantal pagina's.
 - **A29:** eigen cluster *Duel*; P3 (ook P4), H3 (ook H1); de signalen, accenten, oefenvorm en coachvraag uit het concept blijven.
 - **AZ-lesvorm:** vergelijking en voorstellen in `az-lesvorm-vergelijking.md` (nog geen besluit).
 
+## 5d. Akkoord 16-12: begrippenfamilies
+- **Alles akkoord** op het beslisblad (`beslisblad-begrippenfamilies.md`): 11 families, een rol per code. Er is geen code verwijderd of hernummerd.
+- **41 beslissingen** (leerdoel, planning, themales type 1); 13 toepassingen; 2 uitvoeringsaccenten (A22, V03).
+- **Twijfelgevallen:** A11 en V22 staan als toepassing met een "let op".
+- **Gevolg:** de jaarplanning (werkversie, deel 1) plant nog per code en moet worden omgezet naar beslissingen.
+
+## 5e. Module Derde man (16-12)
+- `handboek/module-derde-man.pdf` is de standaard voor alle modules: kern (één situatie, drie rollen), kaarten in twee lagen, "Kies anders als…", vijf verschijningsvormen, drie beelden (nog te zoeken), praktijkkaart P2, themales en zaterdagobservatie.
+
 ## 6. Huisstijl
 - **16-12: op uitdrukkelijk verzoek van de initiatiefnemer wordt de KNVB-huisstijl gebruikt.** Het stijlvoorbeeld heeft nu oranje als accentkleur, witte pagina's, donkere tekst en vette koppen in hoofdletters (Barlow en Barlow Condensed, open source).
 - **Wat er niet in zit:**

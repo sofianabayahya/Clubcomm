@@ -29,6 +29,8 @@
   - **Daarna op 16-12:** de externe analyse van de 53 vaardigheden beoordeeld (`analyse-53-beoordeling.md`: grotendeels eens, de structuur van 12 lagen te zwaar, de bronnen nog niet gecontroleerd). Eerste themales gemaakt: `handboek/themales-derde-man.pdf` (10 dia's, uit `register/themales_derde_man.py`). **Wacht op:** de bestanden van de analyse en een oordeel over de themales.
   - **Filmkaart FK-001** (Tsjechië – Spanje, opbouw, 36 s) vastgelegd in het register en in `register/filmkaarten.md`, met de regel "geen code zonder seconde en signaal". De video staat niet in de repository. **Volgende stap:** de themales "Afspelen of zelf gaan?" (clip 0:20–0:33).
   - **Beslisblad begrippenfamilies** (`beslisblad-begrippenfamilies.md`): 11 families, alle 54 codes, met een rol per code (beslissing, hoofdbegrip, toepassing, uitvoeringsaccent). Na akkoord: 41 beslissingen. **Wacht op:** de keuzes van de initiatiefnemer. Daarna rol en "hoort bij" in het register en de module Derde man.
+  - **Akkoord (alles):** de rollen en families staan in het register (`register/families.py`): 41 beslissingen. Daarna de jaarplanning per beslissing.
+  - **Module Derde man (M-F4)** gemaakt: `handboek/module-derde-man.pdf` (12 p.), uit `register/module_derde_man.py` en `handboek/module.py`. A08 en A12 in eigen woorden, "Kies anders als…" bij A04/A08/A12, vijf verschijningsvormen, eisen voor drie beelden (nog te zoeken). **Wacht op:** controle door de initiatiefnemer en een besluit over een hoofdstuk didactiek en transfer.
 
 ## Drie sporen (afspraak 29-10)
 - **Spoor 1 – de persoonlijke voetbalmethodiek van de initiatiefnemer (DCG).** Daar gaat deze chat over: profiel, periodisering, vaardigheden, oefenvormen.

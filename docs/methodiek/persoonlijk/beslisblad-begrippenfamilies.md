@@ -1,4 +1,4 @@
-# Beslisblad begrippenfamilies (voorstel Spoor 1, 16-12-2026)
+# Beslisblad begrippenfamilies (Spoor 1, 16-12-2026) — **akkoord: alles akkoord**
 
 *Voor Sofian om aan te vinken. Bronnen:*
 - *de beslismomenttoets van alle 54 codes (review, B2);*
@@ -6,7 +6,7 @@
 - *de externe analyse van de 53 vaardigheden (`analyse-53-beoordeling.md`);*
 - *filmkaart FK-001.*
 
-*Er is nog niets veranderd in het register.*
+*Status: de initiatiefnemer heeft op 16-12 alles akkoord gegeven. De rollen staan in het register (`register/families.py`).*
 
 ## Hoe lees je dit blad?
 **Alle 54 codes blijven bestaan.** Er wordt niets hernummerd en elke kaart blijft als naslag in de encyclopedie. Wat verandert, is de **rol** van een code:
@@ -42,7 +42,7 @@ Is het antwoord op één vraag "nee", dan blijven het twee beslissingen.
 - bij A11 verandert de schouderblik naar de laatste lijn de les misschien wél (toets 3);
 - het register houdt A11 voorlopig apart als "let op" in de planning.
 
-☐ akkoord ☐ anders: …………
+☒ akkoord
 
 ### F2 Loskomen van je verdediger
 | Code | Naam | Voorstel | Waarom |
@@ -50,7 +50,7 @@ Is het antwoord op één vraag "nee", dan blijven het twee beslissingen.
 | A20 | Uit de rug van een verdediger bewegen | **Beslissing** | Eigen signaal: de verdediger kijkt naar de bal |
 | A22 | Vooractie maken | **Uitvoeringsaccent** bij A01, A20 en A10 | Een vooractie is een *hoe* (techniek 16, p. 66). De beslissing is waar je heen gaat |
 
-☐ akkoord ☐ anders: …………
+☒ akkoord
 
 ### F3 Lokken
 | Code | Naam | Voorstel | Waarom |
@@ -61,7 +61,7 @@ Is het antwoord op één vraag "nee", dan blijven het twee beslissingen.
 | A29 | Het duel kiezen | **Beslissing**, eigen familie *Duel* (al besloten op 16-12) | Ander beslismoment: zelf gaan. Wel steeds naast A21 laten zien |
 | A15 | Je pass verbergen | **Beslissing** | Misleiden met de pass zelf, geen positiewissel van de tegenstander |
 
-☐ akkoord ☐ anders: …………
+☒ akkoord
 
 ### F4 Derde man
 | Code | Naam | Voorstel | Waarom |
@@ -73,7 +73,7 @@ Is het antwoord op één vraag "nee", dan blijven het twee beslissingen.
 
 **Voorbeeldmodule:** deze familie wordt de eerste volledige module.
 
-☐ akkoord ☐ anders: …………
+☒ akkoord
 
 ### F5 Over- of underlap
 | Code | Naam | Voorstel | Waarom |
@@ -82,7 +82,7 @@ Is het antwoord op één vraag "nee", dan blijven het twee beslissingen.
 | A13 | Overlap maken | Toepassing (route buitenom) | Zelfde moment, andere uitkomst |
 | A14 | Underlap maken | Toepassing (route binnendoor) | Zie A13 |
 
-☐ akkoord ☐ anders: …………
+☒ akkoord
 
 ### F6 Vrijkomen in de scoringszone
 | Code | Naam | Voorstel | Waarom |
@@ -92,7 +92,7 @@ Is het antwoord op één vraag "nee", dan blijven het twee beslissingen.
 | A24 | Tweede paal aanvallen | Toepassing | Zie A23 |
 | A25 | Vrij voor de teruggetrokken voorzet | Toepassing | Zie A23. FK-001 0:30.3 is een bruikbaar beeld |
 
-☐ akkoord ☐ anders: …………
+☒ akkoord
 
 ### Aanvallen zonder familie: beslissing, ongewijzigd
 | Code | Naam | Waarom |
@@ -108,7 +108,7 @@ Is het antwoord op één vraag "nee", dan blijven het twee beslissingen.
 | A27 | Ruimte maken voor een medespeler | — |
 | A28 | Anticiperen op de tweede bal | — |
 
-☐ akkoord ☐ anders: …………
+☒ akkoord
 
 ---
 
@@ -125,7 +125,7 @@ Is het antwoord op één vraag "nee", dan blijven het twee beslissingen.
 - bij V22 is de eerste reactie na balverlies misschien een eigen les (toets 3);
 - dan wordt V22 een beslissing.
 
-☐ akkoord ☐ anders: …………
+☒ akkoord
 
 ### F8 Sturen en drukzetten
 | Code | Naam | Voorstel | Waarom |
@@ -135,7 +135,7 @@ Is het antwoord op één vraag "nee", dan blijven het twee beslissingen.
 | V04 | Drukmoment herkennen | **Beslissing** | Timing is een eigen beslissing: wanneer versnel ik, wanneer rem ik? |
 | V18 | De binnenkant afsluiten | **Beslissing** | Een eigen opdracht (05); sturen kan ook naar het centrum |
 
-☐ akkoord ☐ anders: …………
+☒ akkoord
 
 ### F9 Ruimte verkleinen
 | Code | Naam | Voorstel | Waarom |
@@ -145,7 +145,7 @@ Is het antwoord op één vraag "nee", dan blijven het twee beslissingen.
 | V10 | Kantelen met de bal | **Hoofdbegrip** | De hele ploeg schuift mee |
 | V07 | Knijpen naar de as | Toepassing van V10 (de verre kant) | B2: variant van V10. In de begrippenlijst wel een **eigen woord** |
 
-☐ akkoord ☐ anders: …………
+☒ akkoord
 
 ### F10 Overnemen
 | Code | Naam | Voorstel | Waarom |
@@ -153,7 +153,7 @@ Is het antwoord op één vraag "nee", dan blijven het twee beslissingen.
 | V09 | Tegenstander opvangen en overgeven | **Hoofdbegrip** *Overnemen en overgeven* | Hetzelfde mechanisme (B2, 05, externe analyse) |
 | V14 | Meelopen of overnemen | Toepassing (diep) | Toets: een doorgaande loper zonder overdracht past alleen hier, daarom blijft V14 als voorbeeld |
 
-☐ akkoord ☐ anders: …………
+☒ akkoord
 
 ### F11 Moment van druk (signaal)
 | Code | Naam | Voorstel | Waarom |
@@ -161,7 +161,7 @@ Is het antwoord op één vraag "nee", dan blijven het twee beslissingen.
 | V04 | Drukmoment herkennen | Beslissing (P7) | Zelfde signaal (los contact), **andere fase**. Eén uitleg van het signaal, twee kaarten |
 | V21 | Directe counterpress herkennen | Beslissing (P8a) | Zie V04 |
 
-☐ akkoord ☐ anders: …………
+☒ akkoord
 
 ### Verdedigen zonder familie: beslissing, ongewijzigd
 | Code | Naam | Waarom |
@@ -179,7 +179,7 @@ Is het antwoord op één vraag "nee", dan blijven het twee beslissingen.
 | V24 | De kortste route naar het eigen doel afsluiten | — |
 | V25 | Weer compact staan | Ook een dilemma met V21 |
 
-☐ akkoord ☐ anders: …………
+☒ akkoord
 
 ---
 
