@@ -256,8 +256,8 @@
      105
     ]
    },
-   "planning_voorstel": "augustus",
-   "familie": "F3"
+   "familie": "F3",
+   "planning_voorstel": "augustus"
   },
   "A03": {
    "code": "A03",
@@ -540,8 +540,8 @@
      111
     ]
    },
-   "planning_voorstel": "augustus",
-   "familie": null
+   "familie": null,
+   "planning_voorstel": "augustus"
   },
   "A06": {
    "code": "A06",
@@ -623,8 +623,8 @@
     ]
    },
    "familie": "F3",
-   "hoort_bij": "A02",
-   "toepassing": "middel: dribbel"
+   "toepassing": "middel: dribbel",
+   "hoort_bij": "A02"
   },
   "A07": {
    "code": "A07",
@@ -706,8 +706,8 @@
     ]
    },
    "familie": "F1",
-   "hoort_bij": "A01",
-   "toepassing": "plek: achter de eerste linie"
+   "toepassing": "plek: achter de eerste linie",
+   "hoort_bij": "A01"
   },
   "A08": {
    "code": "A08",
@@ -921,8 +921,8 @@
      119
     ]
    },
-   "planning_voorstel": "maart",
-   "familie": "F4"
+   "familie": "F4",
+   "planning_voorstel": "maart"
   },
   "A10": {
    "code": "A10",
@@ -994,8 +994,8 @@
      121
     ]
    },
-   "planning_voorstel": "november",
-   "familie": null
+   "familie": null,
+   "planning_voorstel": "november"
   },
   "A11": {
    "code": "A11",
@@ -1063,10 +1063,10 @@
      123
     ]
    },
-   "planning_voorstel": "oktober",
    "familie": "F1",
-   "hoort_bij": "A01",
-   "toepassing": "plek: tussen de linies (let op: schouderblik naar de laatste lijn)"
+   "toepassing": "plek: tussen de linies (let op: schouderblik naar de laatste lijn)",
+   "planning_voorstel": "oktober",
+   "hoort_bij": "A01"
   },
   "A12": {
    "code": "A12",
@@ -1277,10 +1277,10 @@
      127
     ]
    },
-   "planning_voorstel": "maart",
    "familie": "F5",
-   "hoort_bij": "T01",
-   "toepassing": "route buitenom"
+   "toepassing": "route buitenom",
+   "planning_voorstel": "maart",
+   "hoort_bij": "T01"
   },
   "A14": {
    "code": "A14",
@@ -1346,10 +1346,10 @@
      129
     ]
    },
-   "planning_voorstel": "maart",
    "familie": "F5",
-   "hoort_bij": "T01",
-   "toepassing": "route binnendoor"
+   "toepassing": "route binnendoor",
+   "planning_voorstel": "maart",
+   "hoort_bij": "T01"
   },
   "A15": {
    "code": "A15",
@@ -1415,8 +1415,8 @@
      131
     ]
    },
-   "planning_voorstel": "maart",
-   "familie": "F3"
+   "familie": "F3",
+   "planning_voorstel": "maart"
   },
   "A16": {
    "code": "A16",
@@ -1494,8 +1494,8 @@
      133
     ]
    },
-   "planning_voorstel": "oktober",
-   "familie": null
+   "familie": null,
+   "planning_voorstel": "oktober"
   },
   "A17": {
    "code": "A17",
@@ -1569,8 +1569,8 @@
      135
     ]
    },
-   "planning_voorstel": "maart",
-   "familie": null
+   "familie": null,
+   "planning_voorstel": "maart"
   },
   "A18": {
    "code": "A18",
@@ -1636,8 +1636,8 @@
      137
     ]
    },
-   "planning_voorstel": "maart",
-   "familie": null
+   "familie": null,
+   "planning_voorstel": "maart"
   },
   "A19": {
    "code": "A19",
@@ -1784,8 +1784,8 @@
      141
     ]
    },
-   "planning_voorstel": "november",
-   "familie": "F2"
+   "familie": "F2",
+   "planning_voorstel": "november"
   },
   "A21": {
    "code": "A21",
@@ -1873,8 +1873,8 @@
     ]
    },
    "familie": "F3",
-   "hoort_bij": "A02",
-   "toepassing": "situatie: overtal 2 tegen 1"
+   "toepassing": "situatie: overtal 2 tegen 1",
+   "hoort_bij": "A02"
   },
   "A22": {
    "code": "A22",
@@ -1942,8 +1942,8 @@
      145
     ]
    },
-   "planning_voorstel": "oktober",
    "familie": "F2",
+   "planning_voorstel": "oktober",
    "hoort_bij": [
     "A01",
     "A20",
@@ -2020,10 +2020,10 @@
      147
     ]
    },
-   "planning_voorstel": "april",
    "familie": "F6",
-   "hoort_bij": "T02",
-   "toepassing": "zone: eerste paal"
+   "toepassing": "zone: eerste paal",
+   "planning_voorstel": "april",
+   "hoort_bij": "T02"
   },
   "A24": {
    "code": "A24",
@@ -2095,10 +2095,10 @@
      149
     ]
    },
-   "planning_voorstel": "april",
    "familie": "F6",
-   "hoort_bij": "T02",
-   "toepassing": "zone: tweede paal"
+   "toepassing": "zone: tweede paal",
+   "planning_voorstel": "april",
+   "hoort_bij": "T02"
   },
   "A25": {
    "code": "A25",
@@ -2172,10 +2172,10 @@
      151
     ]
    },
-   "planning_voorstel": "april",
    "familie": "F6",
-   "hoort_bij": "T02",
-   "toepassing": "zone: terug, achter de lopers"
+   "toepassing": "zone: terug, achter de lopers",
+   "planning_voorstel": "april",
+   "hoort_bij": "T02"
   },
   "A26": {
    "code": "A26",
@@ -2329,8 +2329,8 @@
      155
     ]
    },
-   "planning_voorstel": "november",
-   "familie": null
+   "familie": null,
+   "planning_voorstel": "november"
   },
   "A28": {
    "code": "A28",
@@ -2616,8 +2616,8 @@
      161
     ]
    },
-   "planning_voorstel": "mei",
-   "familie": "F8"
+   "familie": "F8",
+   "planning_voorstel": "mei"
   },
   "V03": {
    "code": "V03",
@@ -2687,8 +2687,8 @@
      163
     ]
    },
-   "planning_voorstel": "mei",
    "familie": "F8",
+   "planning_voorstel": "mei",
    "hoort_bij": [
     "V02",
     "V01"
@@ -3002,10 +3002,10 @@
      171
     ]
    },
-   "planning_voorstel": "februari",
    "familie": "F9",
-   "hoort_bij": "V10",
-   "toepassing": "de verre kant knijpt naar de as"
+   "toepassing": "de verre kant knijpt naar de as",
+   "planning_voorstel": "februari",
+   "hoort_bij": "V10"
   },
   "V08": {
    "code": "V08",
@@ -3076,10 +3076,10 @@
      173
     ]
    },
-   "planning_voorstel": "december",
    "familie": "F7",
-   "hoort_bij": "V01",
-   "toepassing": "plek: tussen de linies"
+   "toepassing": "plek: tussen de linies",
+   "planning_voorstel": "december",
+   "hoort_bij": "V01"
   },
   "V09": {
    "code": "V09",
@@ -3145,8 +3145,8 @@
      175
     ]
    },
-   "planning_voorstel": "mei",
-   "familie": "F10"
+   "familie": "F10",
+   "planning_voorstel": "mei"
   },
   "V10": {
    "code": "V10",
@@ -3212,8 +3212,8 @@
      177
     ]
    },
-   "planning_voorstel": "februari",
-   "familie": "F9"
+   "familie": "F9",
+   "planning_voorstel": "februari"
   },
   "V11": {
    "code": "V11",
@@ -3410,8 +3410,8 @@
      181
     ]
    },
-   "planning_voorstel": "december",
-   "familie": null
+   "familie": null,
+   "planning_voorstel": "december"
   },
   "V13": {
    "code": "V13",
@@ -3477,8 +3477,8 @@
      183
     ]
    },
-   "planning_voorstel": "februari",
-   "familie": null
+   "familie": null,
+   "planning_voorstel": "februari"
   },
   "V14": {
    "code": "V14",
@@ -3544,10 +3544,10 @@
      185
     ]
    },
-   "planning_voorstel": "februari",
    "familie": "F10",
-   "hoort_bij": "V09",
-   "toepassing": "diep: meelopen of overnemen"
+   "toepassing": "diep: meelopen of overnemen",
+   "planning_voorstel": "februari",
+   "hoort_bij": "V09"
   },
   "V15": {
    "code": "V15",
@@ -3692,8 +3692,8 @@
      189
     ]
    },
-   "planning_voorstel": "april",
-   "familie": null
+   "familie": null,
+   "planning_voorstel": "april"
   },
   "V17": {
    "code": "V17",
@@ -3763,8 +3763,8 @@
      191
     ]
    },
-   "planning_voorstel": "april",
-   "familie": null
+   "familie": null,
+   "planning_voorstel": "april"
   },
   "V18": {
    "code": "V18",
@@ -3836,8 +3836,8 @@
      193
     ]
    },
-   "planning_voorstel": "februari",
-   "familie": "F8"
+   "familie": "F8",
+   "planning_voorstel": "februari"
   },
   "V19": {
    "code": "V19",
@@ -3907,8 +3907,8 @@
      195
     ]
    },
-   "planning_voorstel": "april",
-   "familie": null
+   "familie": null,
+   "planning_voorstel": "april"
   },
   "V20": {
    "code": "V20",
@@ -3980,8 +3980,8 @@
      197
     ]
    },
-   "planning_voorstel": "december",
-   "familie": null
+   "familie": null,
+   "planning_voorstel": "december"
   },
   "V21": {
    "code": "V21",
@@ -4139,8 +4139,8 @@
     ]
    },
    "familie": "F7",
-   "hoort_bij": "V01",
-   "toepassing": "fase: na balverlies (let op: eerste reactie)"
+   "toepassing": "fase: na balverlies (let op: eerste reactie)",
+   "hoort_bij": "V01"
   },
   "V23": {
    "code": "V23",
@@ -4217,8 +4217,8 @@
      203
     ]
    },
-   "planning_voorstel": "januari",
-   "familie": null
+   "familie": null,
+   "planning_voorstel": "januari"
   },
   "V24": {
    "code": "V24",
@@ -4284,8 +4284,8 @@
      205
     ]
    },
-   "planning_voorstel": "januari",
-   "familie": null
+   "familie": null,
+   "planning_voorstel": "januari"
   },
   "V25": {
    "code": "V25",
@@ -4464,8 +4464,8 @@
      "variatie": "Geef de aanvaller een ploeggenoot die vrij mag lopen; dan wordt het een keuze tussen duel en pass"
     }
    },
-   "planning_voorstel": "september",
-   "familie": "F3b"
+   "familie": "F3b",
+   "planning_voorstel": "september"
   }
  },
  "vergelijkingskaarten": {
@@ -4523,8 +4523,8 @@
     ],
     "vraag_speler": "Wat deed hun back toen jij vertrok?"
    },
-   "rol": "beslissing (hoofdbegrip)",
-   "familie": "F5"
+   "familie": "F5",
+   "rol": "beslissing (hoofdbegrip)"
   },
   "T02": {
    "code": "T02",
@@ -4586,8 +4586,8 @@
     ],
     "vraag_speler": "Welke plek bleef leeg toen de bal kwam?"
    },
-   "rol": "beslissing (hoofdbegrip)",
-   "familie": "F6"
+   "familie": "F6",
+   "rol": "beslissing (hoofdbegrip)"
   },
   "T03": {
    "code": "T03",
@@ -4748,6 +4748,12 @@
    "definitie": "De bal naar achteren spelen naar een ploeggenoot die het spel voor zich heeft.",
    "niet": "Kaats.",
    "code": "A25"
+  },
+  {
+   "woord": "Bounce pass",
+   "definitie": "Een ingespeelde speler legt de bal direct terug, zodat de eerste balbezitter verder kan vanuit een veranderde situatie (bijvoorbeeld een tegenstander die is uitgestapt). Term van Rodri; concept 16-12.",
+   "niet": "Geen eigen vaardigheid: een middel bij A02 Lokken of A01 Passlijn openzetten.",
+   "code": "A02, A01"
   },
   {
    "woord": "Tussenstation",
@@ -5833,6 +5839,7 @@
      "Duel, teruggelegde bal; geen afwerking"
     ]
    ],
+   "versie": "2 (16-12-2026): lezing van Sofian leidend; versie 1 van Claude op vier punten gecorrigeerd (zie correcties)",
    "momenten": [
     [
      "0:02.5",
@@ -5840,9 +5847,9 @@
      "8:13–8:19",
      "aanval",
      "A06",
-     "De centrale verdediger dribbelt van de zestien tot over de boog; niemand stapt uit.",
+     "De centrale verdediger dribbelt van de zestien tot over de boog. Aanleiding: hij heeft ruimte, de directe lijnen naar de middenvelders zijn dicht.",
      "zeker",
-     "beide"
+     "beide + Sofian"
     ],
     [
      "0:03",
@@ -5850,7 +5857,7 @@
      "8:14–8:19",
      "verdediging",
      "V08",
-     "Een rode middenvelder houdt de Spaanse controlerende middenvelder in de schaduw; de directe lijn blijft dicht.",
+     "Een rode middenvelder houdt de Spaanse controlerende middenvelder in de schaduw.",
      "waarschijnlijk",
      "claude"
     ],
@@ -5860,9 +5867,19 @@
      "8:14–8:23",
      "verdediging",
      "V01",
-     "De lijnen naar de middenvelders zijn dicht, daarom kiest de centrale verdediger voor indribbelen.",
+     "De lijnen naar de middenvelders zijn dicht; daarom dribbelt de centrale verdediger in.",
      "zeker",
      "beide"
+    ],
+    [
+     "0:08.5",
+     "0:10.5",
+     "8:19–8:21",
+     "aanval",
+     "A02",
+     "Actie: een middenvelder wordt ingespeeld en kaatst direct terug (bounce pass). Reactie: de spits stapt uit en zet druk op de centrale verdediger. Gevolg: de spits is weg uit het midden.",
+     "zeker",
+     "Sofian"
     ],
     [
      "0:08.5",
@@ -5870,59 +5887,39 @@
      "8:19",
      "aanval",
      "A07",
-     "Een middenvelder staat naast/achter de eerste rode linie en krijgt de schuine pass.",
-     "zeker",
-     "beide"
-    ],
-    [
-     "0:08.5",
-     "0:09",
-     "8:19",
-     "aanval",
-     "A01",
-     "Dezelfde ontvanger: hij is op dit moment bereikbaar (niet in 0:00–0:07).",
+     "De middenvelder die de bounce pass speelt, staat naast/achter de eerste rode linie.",
      "waarschijnlijk",
      "beide"
     ],
     [
-     "0:09",
-     "0:10",
-     "8:20–8:21",
-     "verdediging",
-     "V05",
-     "Twee rode spelers sluiten de ontvanger samen in; hij speelt terug.",
-     "waarschijnlijk",
-     "beide"
-    ],
-    [
-     "0:09",
-     "0:10",
-     "8:20–8:21",
-     "verdediging",
-     "V04",
-     "Druk direct na de aanname.",
-     "waarschijnlijk",
-     "beide"
-    ],
-    [
-     "0:10.5",
      "0:11.3",
-     "8:21–8:22",
+     "0:14.5",
+     "8:22–8:25",
      "aanval",
      "A02",
-     "Een rode speler stapt uit op de centrale verdediger.",
+     "Tweede keer lokken: de linker centrale verdediger krijgt de bal en trekt opnieuw een tegenstander naar zich toe. Gevolg: de 6 (nummer 18) komt vrij aan de binnenkant.",
      "zeker",
-     "chatgpt"
+     "Sofian"
     ],
     [
-     "0:11.3",
-     "0:12",
-     "8:22–8:23",
+     "0:14.5",
+     "0:16.5",
+     "8:25–8:27",
      "aanval",
-     "A19",
-     "De centrale verdediger verplaatst het spel naar de verre kant.",
+     "A01",
+     "De 6 (nummer 18) is bereikbaar aan de binnenkant, krijgt de bal en speelt tussen twee rode spelers door.",
+     "waarschijnlijk",
+     "Sofian + beeld"
+    ],
+    [
+     "0:16.5",
+     "0:18.5",
+     "8:27–8:29",
+     "aanval",
+     "A04",
+     "De linksbuiten komt in de bal en laat hem vallen op de spits. Leerpunt timing: de spits reageert pas als de pass al onderweg is, niet ervoor.",
      "zeker",
-     "beide"
+     "Sofian"
     ],
     [
      "0:08",
@@ -5930,7 +5927,7 @@
      "8:19–8:30",
      "verdediging",
      "V10",
-     "Tsjechië schuift mee met de bal naar de verre kant.",
+     "Tsjechië schuift mee naar de kant van de bal; de andere kant raakt leeg.",
      "waarschijnlijk",
      "chatgpt"
     ],
@@ -5940,9 +5937,9 @@
      "8:30–8:31",
      "aanval",
      "A19",
-     "Lange bal naar de lege rechterkant, waar nummer 12 instart.",
+     "Gevolg van het lokken naar één kant: lange bal naar de lege rechterkant, waar nummer 12 (rechtsback) instart.",
      "zeker",
-     "beide"
+     "beide + Sofian"
     ],
     [
      "0:20.5",
@@ -5950,9 +5947,9 @@
      "8:31–8:38",
      "aanval",
      "A16",
-     "Nummer 12 neemt de bal mee en versnelt ongeveer 40 meter door de vrije ruimte.",
+     "Nummer 12 versnelt met de bal. Vragen voor de les: wanneer is het moment om te versnellen, wie versnelt (met bal, zonder bal, met de balsnelheid), en wat is het resultaat (terreinwinst, Tsjechië moet achteruit)?",
      "zeker",
-     "beide"
+     "beide + Sofian"
     ],
     [
      "0:20.5",
@@ -5960,9 +5957,9 @@
      "8:31–8:39",
      "aanval",
      "A05",
-     "Nummer 11 blijft hoog en breed aan de zijlijn en houdt de linksback vast.",
+     "Nummer 11 houdt de breedte, blijft in de lijn van de vier verdedigers en vertraagt om schouder aan schouder te komen, zodat hij vooruit kan aannemen in de ruimte.",
      "zeker",
-     "beide"
+     "Sofian"
     ],
     [
      "0:21",
@@ -6000,49 +5997,51 @@
      "8:38–8:39",
      "aanval",
      "A21",
-     "Nummer 12 dribbelt op de linksback af; die kiest hem; nummer 12 speelt nummer 11 aan.",
-     "zeker",
-     "beide"
+     "Nummer 12 dribbelt op de linksback af en speelt nummer 11 in de ruimte aan.",
+     "waarschijnlijk",
+     "beide (niet besproken door Sofian)"
     ],
     [
-     "0:28.5",
-     "0:30",
+     "0:28.3",
+     "0:30.3",
      "8:39–8:41",
      "aanval",
-     "A29",
-     "Nummer 11 gaat zelf het duel aan en dribbelt de zestien in.",
+     "H1",
+     "Nummer 11 neemt vooruit aan in de ruimte (goede keuze), maar het eerste contact is te ver: hij verliest de controle (uitvoering). Keuze en uitvoering apart beoordelen.",
      "zeker",
-     "claude"
-    ],
-    [
-     "0:28.5",
-     "0:30",
-     "8:39–8:41",
-     "verdediging",
-     "V18",
-     "De binnenkant wordt niet afgesloten (tegenvoorbeeld).",
-     "waarschijnlijk",
-     "claude"
+     "Sofian"
     ],
     [
      "0:30.3",
-     "0:31.2",
-     "8:41–8:42",
+     "0:32",
+     "8:41–8:43",
      "aanval",
-     "A25",
-     "Nummer 11 legt terug; nummer 12 komt achter de eerste golf vrij. Hij wordt direct ingesloten; geen doelpoging.",
+     "—",
+     "De losse bal komt bij nummer 12, die de voorzet geeft. Geen inzichtelijke vaardigheid: de bal komt er toevallig.",
      "zeker",
-     "beide (eerst door Claude onderschat)"
+     "Sofian"
+    ]
+   ],
+   "correcties": [
+    [
+     "A02 i.p.v. alleen terugleggen",
+     "0:08.5–0:10.5",
+     "Claude zag een terugpass onder druk; het is een bounce pass om de spits te lokken."
     ],
     [
-     "0:28",
-     "0:32",
-     "8:39–8:43",
-     "verdediging",
-     "V17",
-     "Poging om de bal uit de gevaarlijke zone te houden; nummer 12 wordt ingesloten.",
-     "waarschijnlijk",
-     "beide"
+     "A02 (tweede keer) i.p.v. A19",
+     "0:11.3–0:14.5",
+     "Claude zag spel verplaatsen naar de verre kant; het is de linker centrale verdediger die opnieuw lokt, waardoor de 6 vrijkomt."
+    ],
+    [
+     "A04 wel zichtbaar",
+     "0:16.5–0:18.5",
+     "Claude zette de verre kant op \"niet vast te stellen\"; Sofian ziet de derde man (linksbuiten op de spits) en een timingpunt."
+    ],
+    [
+     "A29, V18 en A25 vervallen",
+     "0:28.3–0:32",
+     "Geen duel en geen teruggelegde bal: nummer 11 neemt te ver aan en verliest de bal; de voorzet van nummer 12 komt uit een losse bal."
     ]
    ],
    "niet_vast_te_stellen": [
@@ -6057,14 +6056,19 @@
      "Geen loopactie achter de laatste lijn te zien; Tsjechië zakt door de dribbel."
     ],
     [
-     "A11, A12, A04/A08",
+     "A11, A12, A08",
      "0:13–0:19",
-     "Verre kant, spelers te klein; een derde-mancombinatie is niet vast te stellen."
+     "Verre kant, spelers klein; alleen A04 (door Sofian gezien) is geregistreerd."
     ],
     [
      "A27",
      "0:27–0:32",
      "Gaat over een bedoeling; die is op beeld niet te zien."
+    ],
+    [
+     "A25",
+     "0:30–0:32",
+     "Geen uitgespeelde kans: de bal komt toevallig bij de opkomende back."
     ],
     [
      "A17",
@@ -6079,29 +6083,51 @@
    ],
    "lessen": [
     {
-     "titel": "Afspelen of zelf gaan?",
-     "clip": "0:20–0:33",
+     "titel": "Lokken met een bounce pass",
+     "clip": "0:02–0:16.5",
+     "codes": [
+      "A06",
+      "A02",
+      "A07",
+      "A01",
+      "V01"
+     ],
+     "stops": [
+      "0:10.5 De spits zet druk. Wat verandert er achter hem?",
+      "0:14.5 Ook de linker centrale verdediger heeft druk. Wie staat er nu vrij aan de binnenkant?"
+     ],
+     "vraag": "Wie lokken ze, hoe, en wat levert het op voor de 6?"
+    },
+    {
+     "titel": "Derde man en dan verplaatsen",
+     "clip": "0:15–0:21",
+     "codes": [
+      "A04",
+      "A19",
+      "V10"
+     ],
+     "stops": [
+      "0:17 De linksbuiten komt in de bal. Wie kan er als derde vrijkomen?",
+      "0:19.5 Waar staan nu de meeste tegenstanders? Waar is de ruimte?"
+     ],
+     "vraag": "Wanneer vertrekt de spits, en wat gebeurt er als hij eerder vertrekt?"
+    },
+    {
+     "titel": "Versnellen: wanneer, wie, wat levert het op?",
+     "clip": "0:19.5–0:30",
      "codes": [
       "A16",
       "A05",
       "A21",
-      "A29",
-      "A25"
+      "H1",
+      "V12"
      ],
-     "vraag": "Waarom speelt nummer 12 af, en waarom gaat nummer 11 even later zelf?"
-    },
-    {
-     "titel": "De lijn is dicht: wat nu?",
-     "clip": "0:02–0:12",
-     "codes": [
-      "A06",
-      "A07",
-      "A02",
-      "A19",
-      "V01",
-      "V08"
+     "stops": [
+      "0:20.5 De druk is uitgespeeld. Wat doet nummer 12 nu?",
+      "0:25 Waarom blijft nummer 11 breed en in de lijn van de verdedigers?",
+      "0:28.3 Goede keuze, maar wat gaat er mis bij de aanname?"
      ],
-     "vraag": "Waarom speelt de centrale verdediger niet direct naar de middenvelder?"
+     "vraag": "Wanneer versnel je, en wanneer vertraag je juist om een ander te helpen?"
     }
    ]
   }
@@ -6405,5 +6431,39 @@
     "Zaterdagobservatie"
    ]
   }
+ ],
+ "leesregels": [
+  [
+   "Ontleed in volgorde",
+   "Aanleiding → actie → reactie van de tegenstander → gevolg. Benoem een vaardigheid pas als het gevolg te zien is (bij lokken: wie stapt uit, en wat verandert er achter hem?)."
+  ],
+  [
+   "Bedoeling hoeft niet",
+   "De bedoeling van de passer is vaak niet af te lezen. Dat is niet erg: tel wat je ziet en wat het oplevert."
+  ],
+  [
+   "Toeval is geen vaardigheid",
+   "Een bal die per ongeluk bij iemand komt, koppel je niet aan een inzichtelijke vaardigheid (zoals A25: die vraagt een uitgespeelde situatie)."
+  ],
+  [
+   "Keuze en uitvoering apart",
+   "Een goede keuze met een slecht eerste contact is een uitvoeringsfout (H1), geen verkeerde keuze."
+  ],
+  [
+   "Kijk naar timing",
+   "Wie reageert wanneer? Vertrekt de derde man vóór of na de pass?"
+  ],
+  [
+   "Een middel is geen vaardigheid",
+   "Een bounce pass, een vooractie of een gebogen aanloop dient een beslissing (lokken, bereikbaar worden, sturen)."
+  ],
+  [
+   "Versnellen heeft drie vragen",
+   "Wanneer, wie (met bal, zonder bal, met de balsnelheid) en met welk resultaat? Soms vertraagt één speler juist om de aanval te helpen."
+  ],
+  [
+   "Breedte is ook hoogte",
+   "Bij breedte bieden ook kijken naar de positie ten opzichte van de laatste lijn: in de lijn, schouder aan schouder, vertragen om vooruit te kunnen aannemen."
+  ]
  ]
 }

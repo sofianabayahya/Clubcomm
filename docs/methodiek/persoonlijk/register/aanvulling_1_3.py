@@ -24,6 +24,7 @@ R['begrippen'] = [
     dict(woord='Vrije verdediger', definitie='Een verdediger zonder eigen tegenstander die de ruimte achter de anderen bewaakt.', niet='Vrije speler.', code='V06, V13'),
     dict(woord='Kaats', definitie='De bal in één keer doorspelen: terug naar de passer of door naar een derde speler.', niet='Terugleggen.', code='A12'),
     dict(woord='Terugleggen', definitie='De bal naar achteren spelen naar een ploeggenoot die het spel voor zich heeft.', niet='Kaats.', code='A25'),
+    dict(woord='Bounce pass', definitie='Een ingespeelde speler legt de bal direct terug, zodat de eerste balbezitter verder kan vanuit een veranderde situatie (bijvoorbeeld een tegenstander die is uitgestapt). Term van Rodri; concept 16-12.', niet='Geen eigen vaardigheid: een middel bij A02 Lokken of A01 Passlijn openzetten.', code='A02, A01'),
     dict(woord='Tussenstation', definitie='De speler die de bal ontvangt en hem direct doorspeelt naar de derde man.', niet='', code='A08, A12'),
     dict(woord='Derde man', definitie='De speler die de bal via het tussenstation krijgt, met zijn gezicht naar voren.', niet='', code='A04'),
     dict(woord='Lokken', definitie='Met je positie of met de bal een tegenstander verleiden zijn plek te verlaten, zodat er ruimte ontstaat.', niet='Passeren (bij lokken hoeft de bal niet langs hem).', code='A02, A06, A21'),
