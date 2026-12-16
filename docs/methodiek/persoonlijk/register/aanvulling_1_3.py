@@ -9,20 +9,20 @@ V = R['vaardigheden']
 
 # ---------- stap 1: begrippenlijst (één definitie per woord) ----------
 R['begrippen'] = [
-    dict(woord='Drukzetten', definitie='Eén speler gaat op de balbezitter af en neemt hem tijd en ruimte af.', niet='Jagen (dat doe je samen).', code='V03'),
+    dict(woord='Drukzetten', definitie='Eén speler gaat op de balbezitter af en neemt hem tijd en ruimte af. Die speler heet de jager (een rol).', niet='Jagen (dat doe je samen).', code='V03'),
     dict(woord='Jagen', definitie='Samen drukzetten: meerdere spelers gaan tegelijk vooruit en sluiten de korte opties rond de bal af.', niet='Drukzetten (één speler).', code='V04, V05'),
     dict(woord='Terugjagen', definitie='Direct na balverlies druk zetten om de bal meteen terug te winnen.', niet='Herstellen.', code='V21'),
     dict(woord='Herstellen', definitie='Na balverlies eerst terug achter de bal komen en de weg naar het eigen doel dichtmaken.', niet='Terugjagen.', code='V24, V25'),
     dict(woord='Loeren', definitie='Kijken en geduldig wachten tot er een kans ontstaat om in te grijpen.', niet='Afwachten zonder plan.', code='V04'),
     dict(woord='Uitstappen', definitie='Een verdediger verlaat de laatste lijn om een ontvanger vroeg onder druk te zetten.', niet='Doorstappen (dit woord vervalt).', code='V11'),
-    dict(woord='Instappen', definitie='Vóór de ontvanger langs op de bal stappen om te onderscheppen.', niet='Uitstappen (dat gaat over de laatste lijn verlaten).', code='V04, V11'),
+    dict(woord='Instappen', definitie='Op het juiste moment op de bal stappen: onderscheppen of het duel aangaan.', niet='Uitstappen (dat gaat over de laatste lijn verlaten).', code='V04, V11'),
     dict(woord='Passlijn', definitie='De denkbeeldige lijn waarlangs de bal van de balbezitter naar een ploeggenoot kan.', niet='', code='A01, V01'),
     dict(woord='Schaduw', definitie='De ruimte achter een verdediger waar de balbezitter niet naartoe kan passen.', niet='', code='A01, A04, V01'),
     dict(woord='Vrijkomen', definitie='Zonder bal een plek kiezen waar je voor de balbezitter bereikbaar bent (H5).', niet='Vrijmaken.', code='H5'),
-    dict(woord='Vrijmaken', definitie='Met de bal ruimte maken ten opzichte van je directe tegenstander (H4).', niet='Vrijkomen.', code='H4'),
+    dict(woord='Vrijmaken', definitie='Met de bal onder druk de bal speelbaar krijgen voor een volgende actie (H4).', niet='Vrijkomen.', code='H4'),
     dict(woord='Vrije speler', definitie='Een aanvaller zonder directe tegenstander die de balbezitter kan bereiken.', niet='Vrije verdediger.', code='A18'),
     dict(woord='Vrije verdediger', definitie='Een verdediger zonder eigen tegenstander die de ruimte achter de anderen bewaakt.', niet='Vrije speler.', code='V06, V13'),
-    dict(woord='Kaats', definitie='De bal in één keer teruggeven aan de speler die hem speelde.', niet='Terugleggen.', code='A12'),
+    dict(woord='Kaats', definitie='De bal in één keer doorspelen: terug naar de passer of door naar een derde speler.', niet='Terugleggen.', code='A12'),
     dict(woord='Terugleggen', definitie='De bal naar achteren spelen naar een ploeggenoot die het spel voor zich heeft.', niet='Kaats.', code='A25'),
     dict(woord='Tussenstation', definitie='De speler die de bal ontvangt en hem direct doorspeelt naar de derde man.', niet='', code='A08, A12'),
     dict(woord='Derde man', definitie='De speler die de bal via het tussenstation krijgt, met zijn gezicht naar voren.', niet='', code='A04'),
@@ -100,6 +100,7 @@ EIGEN = {
 for c, x in EIGEN.items():
     V[c]['eigen_1_3'] = x
     V[c]['eigen_formulering_nodig'] = False
+V['A29']['cluster'] = 'Duel'  # 16-12: eigen cluster, ander beslismoment dan lokken (akkoord initiatiefnemer)
 if not V['A29']['trainer']:
     V['A29']['trainer'] = EIGEN['A29']['trainer']
 

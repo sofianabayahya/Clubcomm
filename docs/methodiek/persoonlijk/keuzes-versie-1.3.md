@@ -129,6 +129,12 @@ De inhoud bepaalt uiteindelijk het aantal pagina's.
 - **`handboek/werkversie-1.3-deel1.pdf`** (37 pagina's, KNVB-stijl): leeswijzer, begrippen, A29 (twee lagen + spelerskaart), A04, V01, V11, T01–T03, de jaarplanning (aanvallen en verdedigen), negen praktijkkaarten (organisatie en verloop) en een controlelijst.
 - **Gecontroleerd:** elke indeling telt op tot 17 (in het script afgedwongen), en geen tekst valt buiten de pagina (automatische controle in de browser). **Niet gecontroleerd:** of de indelingen op het echte veld werken en hoeveel spelers echt actief zijn (de percentages zijn schattingen).
 
+## 5c. Akkoord 16-12 (begrippen en A29)
+- **Begrippen:** kaats = in één keer doorspelen (terug of naar een derde); vrijmaken = met de bal onder druk de bal speelbaar krijgen (H4, zoals p. 24 van 1.2); instappen = onderscheppen of het duel aangaan; *doorstappen* vervalt; de as = keeper, centrale verdedigers, 6, 10 en 9.
+- **Jagen:** gekozen voor optie b. *Jager* is een rol (de speler die druk zet); *jagen* doet de ploeg samen. Deze keuze heb ik zelf gemaakt omdat het antwoord "ja" was en ik geen voorkeur had gegeven. **Nog bevestigen.**
+- **A29:** eigen cluster *Duel*; P3 (ook P4), H3 (ook H1); de signalen, accenten, oefenvorm en coachvraag uit het concept blijven.
+- **AZ-lesvorm:** vergelijking en voorstellen in `az-lesvorm-vergelijking.md` (nog geen besluit).
+
 ## 6. Huisstijl
 - **16-12: op uitdrukkelijk verzoek van de initiatiefnemer wordt de KNVB-huisstijl gebruikt.** Het stijlvoorbeeld heeft nu oranje als accentkleur, witte pagina's, donkere tekst en vette koppen in hoofdletters (Barlow en Barlow Condensed, open source).
 - **Wat er niet in zit:**

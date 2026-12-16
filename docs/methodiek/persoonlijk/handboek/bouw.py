@@ -118,7 +118,8 @@ SECTIE = {'aanvallen': 'Aanvallen', 'verdedigen': 'Verdedigen'}
 
 CLUSTERTEKST = {
  'Derde man': 'Passer → A08 Derde-mancombinatie · tussenstation → A12 Kaatsen onder druk · derde speler → A04. Dezelfde wedstrijdsituatie, een andere rol en een ander beslismoment.',
- 'Lokken': 'A02 Een tegenstander lokken (hoofdbegrip) · A06 Indribbelen om te lokken · A21 Een verdediger lokken in 2 tegen 1 · A29 Het duel kiezen. A29 is de keuze om zelf te gaan; bij A21 lok je om af te spelen, maar ook daar mag je zelf gaan.',
+ 'Lokken': 'A02 Een tegenstander lokken (hoofdbegrip) · A06 Indribbelen om te lokken · A21 Een verdediger lokken in 2 tegen 1. Je lokt om ruimte te maken of af te spelen.',
+ 'Duel': 'A29 Het duel kiezen. Eigen cluster: het beslismoment is zelf gaan of niet. Verwant: A21 (lokken in 2 tegen 1, waar je ook zelf mag gaan) en H3 Passeren.',
  'Passlijn dicht': 'V01 Passlijn dichtzetten (hoofddefinitie) · V08 Passlijn tussen de linies afsluiten · V22 Eerste voorwaartse pass blokkeren. Hetzelfde idee op een andere plek en een ander moment.',
 }
 
@@ -224,7 +225,7 @@ def leeswijzer(pnr):
 <div class="kader"><h3>Huisstijl</h3><p>Oranje accent en vette koppen naar de stijl van knvb.nl, zonder logo en zonder de eigen letter van de KNVB. De kleuren zijn een benadering: knvb.nl was in deze sessie niet bereikbaar.</p></div></section>"""
 
 def begrippen(pnr):
-    B = REG['begrippen']; helft = (len(B) + 1) // 2; uit = ''
+    B = REG['begrippen']; helft = len(B) // 2 - 1; uit = ''  # eerste pagina heeft ook de inleiding
     for i, deel in enumerate((B[:helft], B[helft:])):
         rij = ''.join(f'<tr><td class="w">{e(b["woord"])}</td><td>{e(b["definitie"])}{f"<small>Niet: {e(b["niet"])}</small>" if b["niet"] else ""}</td><td class="c2">{e(b["code"])}</td></tr>' for b in deel)
         uit += f"""<section class="pagina">{kopw('Begrippenlijst', pnr + i)}

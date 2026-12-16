@@ -25,6 +25,7 @@
   - **`handboek/werkversie-1.3-deel1.pdf`**: 37 pagina's, uit het register gemaakt.
   - **Wacht op:** de controle door de initiatiefnemer (de controlelijst op de laatste pagina). Geen pull request; Spoor 1 publiceert niet.
   - **Volgende stap:** de goedgekeurde delen op "vastgelegd" zetten. Daarna de overige 47 kaarten in twee lagen.
+  - **Later op 16-12:** begrippen en A29 goedgekeurd en verwerkt (keuzes § 5c; *jagen* optie b nog bevestigen). De vergelijking met de lesvorm van AZ staat in `az-lesvorm-vergelijking.md`. **Wacht op:** de keuze welke AZ-lessen we overnemen, en de controle van de jaarplanning.
 
 ## Drie sporen (afspraak 29-10)
 - **Spoor 1 – de persoonlijke voetbalmethodiek van de initiatiefnemer (DCG).** Daar gaat deze chat over: profiel, periodisering, vaardigheden, oefenvormen.

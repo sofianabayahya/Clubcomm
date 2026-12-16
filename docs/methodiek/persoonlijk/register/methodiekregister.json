@@ -4183,7 +4183,7 @@
    "signaal": "Ruimte achter de directe tegenstander; geen tweede verdediger in de looproute; de speler versnelt op hem af en kiest een kant",
    "tegenvoorbeeld": "Een tweede verdediger is al onderweg en een ploeggenoot staat vrij met meer voordeel",
    "advies": "concept; na praktijktoets eventueel vastleggen (54)",
-   "cluster": "Lokken",
+   "cluster": "Duel",
    "vergelijkingskaart": "T01",
    "trainer": {
     "wedstrijdmoment": "De 7 krijgt de bal aan de zijlijn tegenover de 2 van de tegenstander; de 6 van de tegenstander staat nog ver weg",
@@ -4451,7 +4451,7 @@
  "begrippen": [
   {
    "woord": "Drukzetten",
-   "definitie": "Eén speler gaat op de balbezitter af en neemt hem tijd en ruimte af.",
+   "definitie": "Eén speler gaat op de balbezitter af en neemt hem tijd en ruimte af. Die speler heet de jager (een rol).",
    "niet": "Jagen (dat doe je samen).",
    "code": "V03"
   },
@@ -4487,7 +4487,7 @@
   },
   {
    "woord": "Instappen",
-   "definitie": "Vóór de ontvanger langs op de bal stappen om te onderscheppen.",
+   "definitie": "Op het juiste moment op de bal stappen: onderscheppen of het duel aangaan.",
    "niet": "Uitstappen (dat gaat over de laatste lijn verlaten).",
    "code": "V04, V11"
   },
@@ -4511,7 +4511,7 @@
   },
   {
    "woord": "Vrijmaken",
-   "definitie": "Met de bal ruimte maken ten opzichte van je directe tegenstander (H4).",
+   "definitie": "Met de bal onder druk de bal speelbaar krijgen voor een volgende actie (H4).",
    "niet": "Vrijkomen.",
    "code": "H4"
   },
@@ -4529,7 +4529,7 @@
   },
   {
    "woord": "Kaats",
-   "definitie": "De bal in één keer teruggeven aan de speler die hem speelde.",
+   "definitie": "De bal in één keer doorspelen: terug naar de passer of door naar een derde speler.",
    "niet": "Terugleggen.",
    "code": "A12"
   },
