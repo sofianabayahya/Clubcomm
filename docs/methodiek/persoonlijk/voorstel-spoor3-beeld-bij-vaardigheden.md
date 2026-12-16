@@ -40,10 +40,11 @@ Komt uit het methodiekregister, per clubprofiel en niet in de code (Besluit 123)
    Dit is de kern van de wens: *zelf een fragment toevoegen, stilzetten, ontleden en presenteren*.
 
 ## Te beslissen door de initiatiefnemer en Spoor 3
-1. **Wie ziet het:**
-   - alleen de beheerder van het profiel;
-   - de trainers van de club;
-   - ook spelers, bijvoorbeeld via een gedeelde les zonder trainerslaag.
+1. **Wie ziet het: besloten door de initiatiefnemer op 16-12: alleen hij zelf** (de beheerder van het profiel).
+   - Geen trainers en geen spelers.
+   - Lessen geeft hij zelf, vanaf zijn eigen scherm.
+   - Daarmee blijft de autorisatie klein: één rol, geen delen.
+   - Delen met trainers of spelers kan later, maar alleen met een nieuw besluit.
 2. **Rechten op uitzendbeelden.**
    - Het advies: **niet openbaar**. Alleen ingelogd, of via een niet-openbare link, en korte fragmenten.
    - Dit is geen juridisch advies. Bij twijfel: linken naar de bron in plaats van zelf opslaan.
