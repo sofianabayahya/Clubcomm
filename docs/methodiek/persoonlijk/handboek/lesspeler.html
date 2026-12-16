@@ -1,0 +1,103 @@
+<!doctype html><html lang="nl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lesspeler — Leerlijn Sofian</title>
+<style>
+@font-face{font-family:K;src:url('fonts/BarlowCondensed-800-normal.woff2') format('woff2');font-weight:800}
+@font-face{font-family:T;src:url('fonts/Barlow-400-normal.woff2') format('woff2');font-weight:400}
+@font-face{font-family:T;src:url('fonts/Barlow-600-normal.woff2') format('woff2');font-weight:600 700}
+:root{--o:#ff6600;--bg:#1d1f23;--p:#2a2d33;--p2:#353941;--t:#f2f2f2;--z:#b9bec5}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--t);font:16px/1.45 T,system-ui,sans-serif}
+header{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;padding:12px 16px;border-bottom:3px solid var(--o)}
+h1,h2,h3{font-family:K,sans-serif;text-transform:uppercase;margin:0;line-height:1}h1{font-size:28px}h2{font-size:26px}h3{font-size:18px;color:var(--z)}
+.rol{display:flex;border:2px solid var(--o);border-radius:22px;overflow:hidden}.rol button{background:none;border:0;color:var(--t);min-height:44px;padding:0 16px;font:600 15px T}
+.rol button[aria-pressed=true]{background:var(--o)}
+main{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(300px,1fr);gap:16px;padding:16px}
+@media(max-width:900px){main{grid-template-columns:1fr}main>section.vak{position:sticky;top:0;z-index:2}}
+.vak{background:var(--p);border-radius:8px;padding:14px}
+video{width:100%;background:#000;border-radius:6px;display:block;aspect-ratio:16/9}
+.bron{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px;align-items:center}.bron input[type=url]{flex:1;min-width:200px;min-height:44px;border-radius:6px;border:1px solid #555;background:#111;color:var(--t);padding:0 10px;font:16px T}
+button.k,label.k{display:inline-flex;align-items:center;justify-content:center;min-height:44px;min-width:44px;padding:0 14px;border-radius:6px;border:0;background:var(--p2);color:var(--t);font:600 15px T;cursor:pointer}
+button.k.hoofd{background:var(--o)}button.k:disabled{opacity:.4}
+.bediening{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px;align-items:center}.tijd{font:800 20px K;color:var(--o);margin-left:auto}
+.lessen{display:grid;gap:8px;margin-top:10px}.lessen button{text-align:left;min-height:56px;padding:10px 12px;border-radius:6px;border:2px solid transparent;background:var(--p2);color:var(--t);font:600 16px T;cursor:pointer}
+.lessen button[aria-current=true]{border-color:var(--o)}.lessen small{display:block;color:var(--z);font-weight:400;font-size:14px}
+.vraag{font-size:20px;font-weight:600;margin:10px 0}.stap{color:var(--o);font:800 16px K;letter-spacing:.06em}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}.chips span{background:var(--p2);padding:6px 10px;border-radius:14px;font-size:14px}.chips b{color:var(--o)}
+.trainer{border-top:1px solid #444;margin-top:12px;padding-top:10px}.trainer li{margin-bottom:8px}.trainer .z{font-size:13px;color:var(--z)}
+.melding{color:var(--z);font-size:14px}[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style></head><body>
+<header><div><h1>Lesspeler</h1><span class="melding">Leerlijn Sofian · prototype · concept</span></div>
+<div class="rol" role="group" aria-label="Weergave"><button id="rSpeler" aria-pressed="true">Spelers</button><button id="rTrainer" aria-pressed="false">Trainer</button></div></header>
+<main>
+<section class="vak">
+<video id="v" playsinline preload="auto"></video>
+<div class="bron"><label class="k" for="bestand">Kies video op dit apparaat</label><input id="bestand" type="file" accept="video/*" hidden>
+<input id="link" type="url" placeholder="of plak een link naar de video (mp4)" aria-label="Link naar de video"><button class="k" id="laad">Laden</button></div>
+<p class="melding" id="bronmelding">Nog geen video gekozen. De video blijft op je eigen apparaat of komt van je eigen opslag; er wordt niets geüpload.</p>
+<div class="bediening">
+<button class="k" id="terug" aria-label="Eén beeld terug">◀︎ beeld</button><button class="k" id="vooruit" aria-label="Eén beeld vooruit">beeld ▶︎</button>
+<button class="k" id="traag">Herhaal vertraagd</button><button class="k" id="speel">Afspelen</button><span class="tijd" id="tijd">0:00.0</span></div>
+</section>
+<aside class="vak">
+<h2 id="lestitel">Kies een les</h2><div class="melding" id="wedstrijd"></div>
+<div class="lessen" id="lessen"></div>
+<div id="paneel" hidden>
+<p class="stap" id="stap"></p><p class="vraag" id="vraag"></p>
+<div class="bediening"><button class="k hoofd" id="verder">Speel verder</button><button class="k" id="opnieuw">Les opnieuw</button></div>
+<div id="slot" hidden><h3>Welke kaarten horen hierbij?</h3><div class="chips" id="codes"></div></div>
+<div class="trainer" id="trainer" hidden><h3>Trainer · wat er te zien is</h3><ul id="tlijst"></ul><p class="melding" id="regel"></p></div>
+<div class="trainer" id="kijk"><h3>Kijk naar</h3><div class="chips" id="kijkpunten"></div></div>
+</div>
+</aside></main>
+<script>
+const D = {"lessen": [{"film": "FK-001", "wedstrijd": "Tsjechië – Spanje (08:11–08:44)", "titel": "Lokken met een bounce pass", "van": 2.0, "tot": 16.5, "vraag": "Wie lokken ze, hoe, en wat levert het op voor de 6?", "codes": [{"code": "A06", "naam": "Indribbelen om te lokken"}, {"code": "A02", "naam": "Een tegenstander lokken"}, {"code": "A07", "naam": "Achter de eerste druk positioneren"}, {"code": "A01", "naam": "Passlijn openzetten"}, {"code": "V01", "naam": "Passlijn dichtzetten"}], "stops": [{"t": 10.5, "vraag": "De spits zet druk. Wat verandert er achter hem?"}, {"t": 14.5, "vraag": "Ook de linker centrale verdediger heeft druk. Wie staat er nu vrij aan de binnenkant?"}], "trainer": [{"van": 2.5, "tot": 8.0, "team": "aanval", "code": "A06", "naam": "Indribbelen om te lokken", "tekst": "De centrale verdediger dribbelt van de zestien tot over de boog. Aanleiding: hij heeft ruimte, de directe lijnen naar de middenvelders zijn dicht.", "zeker": "zeker", "door": "beide + Sofian"}, {"van": 3.0, "tot": 8.0, "team": "verdediging", "code": "V08", "naam": "Passlijn tussen de linies afsluiten", "tekst": "Een rode middenvelder houdt de Spaanse controlerende middenvelder in de schaduw.", "zeker": "waarschijnlijk", "door": "claude"}, {"van": 3.0, "tot": 12.0, "team": "verdediging", "code": "V01", "naam": "Passlijn dichtzetten", "tekst": "De lijnen naar de middenvelders zijn dicht; daarom dribbelt de centrale verdediger in.", "zeker": "zeker", "door": "beide"}, {"van": 8.0, "tot": 19.0, "team": "verdediging", "code": "V10", "naam": "Kantelen met de bal", "tekst": "Tsjechië schuift mee naar de kant van de bal; de andere kant raakt leeg.", "zeker": "waarschijnlijk", "door": "chatgpt"}, {"van": 8.5, "tot": 10.5, "team": "aanval", "code": "A02", "naam": "Een tegenstander lokken", "tekst": "Actie: een middenvelder wordt ingespeeld en kaatst direct terug (bounce pass). Reactie: de spits stapt uit en zet druk op de centrale verdediger. Gevolg: de spits is weg uit het midden.", "zeker": "zeker", "door": "Sofian"}, {"van": 8.5, "tot": 9.0, "team": "aanval", "code": "A07", "naam": "Achter de eerste druk positioneren", "tekst": "De middenvelder die de bounce pass speelt, staat naast/achter de eerste rode linie.", "zeker": "waarschijnlijk", "door": "beide"}, {"van": 11.3, "tot": 14.5, "team": "aanval", "code": "A02", "naam": "Een tegenstander lokken", "tekst": "Tweede keer lokken: de linker centrale verdediger krijgt de bal en trekt opnieuw een tegenstander naar zich toe. Gevolg: de 6 (nummer 18) komt vrij aan de binnenkant.", "zeker": "zeker", "door": "Sofian"}, {"van": 14.5, "tot": 16.5, "team": "aanval", "code": "A01", "naam": "Passlijn openzetten", "tekst": "De 6 (nummer 18) is bereikbaar aan de binnenkant, krijgt de bal en speelt tussen twee rode spelers door.", "zeker": "waarschijnlijk", "door": "Sofian + beeld"}]}, {"film": "FK-001", "wedstrijd": "Tsjechië – Spanje (08:11–08:44)", "titel": "Derde man en dan verplaatsen", "van": 15.0, "tot": 21.0, "vraag": "Wanneer vertrekt de spits, en wat gebeurt er als hij eerder vertrekt?", "codes": [{"code": "A04", "naam": "Derde man worden"}, {"code": "A19", "naam": "Spel verplaatsen naar de vrije kant"}, {"code": "V10", "naam": "Kantelen met de bal"}], "stops": [{"t": 17.0, "vraag": "De linksbuiten komt in de bal. Wie kan er als derde vrijkomen?"}, {"t": 19.5, "vraag": "Waar staan nu de meeste tegenstanders? Waar is de ruimte?"}], "trainer": [{"van": 8.0, "tot": 19.0, "team": "verdediging", "code": "V10", "naam": "Kantelen met de bal", "tekst": "Tsjechië schuift mee naar de kant van de bal; de andere kant raakt leeg.", "zeker": "waarschijnlijk", "door": "chatgpt"}, {"van": 14.5, "tot": 16.5, "team": "aanval", "code": "A01", "naam": "Passlijn openzetten", "tekst": "De 6 (nummer 18) is bereikbaar aan de binnenkant, krijgt de bal en speelt tussen twee rode spelers door.", "zeker": "waarschijnlijk", "door": "Sofian + beeld"}, {"van": 16.5, "tot": 18.5, "team": "aanval", "code": "A04", "naam": "Derde man worden", "tekst": "De linksbuiten komt in de bal en laat hem vallen op de spits. Leerpunt timing: de spits reageert pas als de pass al onderweg is, niet ervoor.", "zeker": "zeker", "door": "Sofian"}, {"van": 19.5, "tot": 20.5, "team": "aanval", "code": "A19", "naam": "Spel verplaatsen naar de vrije kant", "tekst": "Gevolg van het lokken naar één kant: lange bal naar de lege rechterkant, waar nummer 12 (rechtsback) instart.", "zeker": "zeker", "door": "beide + Sofian"}, {"van": 20.5, "tot": 27.5, "team": "aanval", "code": "A16", "naam": "Versnellen na het uitspelen van druk", "tekst": "Nummer 12 versnelt met de bal. Vragen voor de les: wanneer is het moment om te versnellen, wie versnelt (met bal, zonder bal, met de balsnelheid), en wat is het resultaat (terreinwinst, Tsjechië moet achteruit)?", "zeker": "zeker", "door": "beide + Sofian"}, {"van": 20.5, "tot": 28.0, "team": "aanval", "code": "A05", "naam": "Breedte bieden", "tekst": "Nummer 11 houdt de breedte, blijft in de lijn van de vier verdedigers en vertraagt om schouder aan schouder te komen, zodat hij vooruit kan aannemen in de ruimte.", "zeker": "zeker", "door": "Sofian"}]}, {"film": "FK-001", "wedstrijd": "Tsjechië – Spanje (08:11–08:44)", "titel": "Versnellen: wanneer, wie, wat levert het op?", "van": 19.5, "tot": 30.0, "vraag": "Wanneer versnel je, en wanneer vertraag je juist om een ander te helpen?", "codes": [{"code": "A16", "naam": "Versnellen na het uitspelen van druk"}, {"code": "A05", "naam": "Breedte bieden"}, {"code": "A21", "naam": "Een verdediger lokken in 2 tegen 1"}, {"code": "H1", "naam": "Aannemen en meenemen (hoofdvaardigheid)"}, {"code": "V12", "naam": "Aanval ophouden"}], "stops": [{"t": 20.5, "vraag": "De druk is uitgespeeld. Wat doet nummer 12 nu?"}, {"t": 25.0, "vraag": "Waarom blijft nummer 11 breed en in de lijn van de verdedigers?"}, {"t": 28.3, "vraag": "Goede keuze, maar wat gaat er mis bij de aanname?"}], "trainer": [{"van": 19.5, "tot": 20.5, "team": "aanval", "code": "A19", "naam": "Spel verplaatsen naar de vrije kant", "tekst": "Gevolg van het lokken naar één kant: lange bal naar de lege rechterkant, waar nummer 12 (rechtsback) instart.", "zeker": "zeker", "door": "beide + Sofian"}, {"van": 20.5, "tot": 27.5, "team": "aanval", "code": "A16", "naam": "Versnellen na het uitspelen van druk", "tekst": "Nummer 12 versnelt met de bal. Vragen voor de les: wanneer is het moment om te versnellen, wie versnelt (met bal, zonder bal, met de balsnelheid), en wat is het resultaat (terreinwinst, Tsjechië moet achteruit)?", "zeker": "zeker", "door": "beide + Sofian"}, {"van": 20.5, "tot": 28.0, "team": "aanval", "code": "A05", "naam": "Breedte bieden", "tekst": "Nummer 11 houdt de breedte, blijft in de lijn van de vier verdedigers en vertraagt om schouder aan schouder te komen, zodat hij vooruit kan aannemen in de ruimte.", "zeker": "zeker", "door": "Sofian"}, {"van": 21.0, "tot": 27.0, "team": "verdediging", "code": "V12", "naam": "Aanval ophouden", "tekst": "De linksback wijkt terug tegenover de opkomende balbezitter terwijl ploeggenoten herstellen.", "zeker": "zeker", "door": "beide"}, {"van": 21.0, "tot": 28.0, "team": "verdediging", "code": "V15", "naam": "Samen vooruit of achteruit", "tekst": "De rode linie zakt samen terug.", "zeker": "waarschijnlijk", "door": "chatgpt"}, {"van": 21.0, "tot": 30.0, "team": "verdediging", "code": "V25", "naam": "Weer compact staan", "tekst": "Tsjechië sluit weer aan rond de eigen zestien.", "zeker": "waarschijnlijk", "door": "beide"}, {"van": 27.5, "tot": 28.3, "team": "aanval", "code": "A21", "naam": "Een verdediger lokken in 2 tegen 1", "tekst": "Nummer 12 dribbelt op de linksback af en speelt nummer 11 in de ruimte aan.", "zeker": "waarschijnlijk", "door": "beide (niet besproken door Sofian)"}, {"van": 28.3, "tot": 30.3, "team": "aanval", "code": "H1", "naam": "Aannemen en meenemen (hoofdvaardigheid)", "tekst": "Nummer 11 neemt vooruit aan in de ruimte (goede keuze), maar het eerste contact is te ver: hij verliest de controle (uitvoering). Keuze en uitvoering apart beoordelen.", "zeker": "zeker", "door": "Sofian"}]}], "kijkpunten": [["Tegenstander", "Waar kijkt hij naar? Welke lijn sluit hij?"], ["Ik", "Stel je voor dat jij de balbezitter bent. Wat zie je?"], ["Medespeler", "Wie is vrij, en wie niet?"], ["Plek", "Waar op het veld gebeurt het? Waar is de ruimte?"], ["Gevolg", "Wat gebeurde er daarna? Kwam iemand met zijn gezicht naar voren?"]], "regel": "Geen code zonder seconde en signaal."};
+const v = document.getElementById('v'), $ = id => document.getElementById(id);
+let les = null, stopIdx = 0, trainer = false, wacht = null;
+const fmt = t => Math.floor(t/60) + ':' + (t%60).toFixed(1).padStart(4,'0');
+function zetBron(url, naam){ v.src = url; v.load(); $('bronmelding').textContent = 'Video: ' + naam; }
+$('bestand').onchange = e => { const f = e.target.files[0]; if (f) zetBron(URL.createObjectURL(f), f.name); };
+$('laad').onclick = () => { const u = $('link').value.trim(); if (u) zetBron(u, u); };
+function rol(t){ trainer = t; $('rSpeler').setAttribute('aria-pressed', !t); $('rTrainer').setAttribute('aria-pressed', t); toonTrainer(); }
+$('rSpeler').onclick = () => rol(false); $('rTrainer').onclick = () => rol(true);
+D.kijkpunten.forEach(([a,b]) => { const s = document.createElement('span'); s.innerHTML = '<b>' + a + '</b> ' + b; $('kijkpunten').append(s); });
+$('regel').textContent = 'Regel: ' + D.regel;
+D.lessen.forEach((l, i) => { const b = document.createElement('button'); b.innerHTML = l.titel + '<small>clip ' + fmt(l.van) + '–' + fmt(l.tot) + ' · ' + l.stops.length + ' stopmomenten</small>'; b.onclick = () => start(i); $('lessen').append(b); });
+function start(i){
+  les = D.lessen[i]; stopIdx = 0;
+  [...$('lessen').children].forEach((b, j) => b.setAttribute('aria-current', j === i));
+  $('lestitel').textContent = les.titel; $('wedstrijd').textContent = les.wedstrijd;
+  $('paneel').hidden = false; $('slot').hidden = true;
+  $('codes').innerHTML = les.codes.map(c => '<span><b>' + c.code + '</b> ' + c.naam + '</span>').join('');
+  toonTrainer();
+  if (!v.src){ $('stap').textContent = 'Eerst een video kiezen'; $('vraag').textContent = 'Kies hierboven de video van ' + les.wedstrijd + '.'; return; }
+  $('stap').textContent = 'Kijk eerst zonder uitleg'; $('vraag').textContent = 'Wat valt je op?';
+  v.currentTime = les.van; v.playbackRate = 1; v.play();
+}
+function toonTrainer(){
+  $('trainer').hidden = !trainer || !les;
+  if (!les) return;
+  $('tlijst').innerHTML = les.trainer.map(m => '<li><b>' + fmt(m.van) + ' ' + m.code + '</b> ' + (m.naam ? m.naam + ' — ' : '') + m.tekst + '<div class="z">' + m.team + ' · ' + m.zeker + ' · gezien door ' + m.door + '</div></li>').join('');
+}
+function bewaak(){
+  if (les && !v.paused){
+    const t = v.currentTime;
+    if (stopIdx < les.stops.length && t >= les.stops[stopIdx].t){ v.pause(); v.currentTime = les.stops[stopIdx].t;
+      $('stap').textContent = 'Stop ' + (stopIdx+1) + ' van ' + les.stops.length + ' · ' + fmt(les.stops[stopIdx].t);
+      $('vraag').textContent = les.stops[stopIdx].vraag; stopIdx++; }
+    else if (stopIdx >= les.stops.length && t >= les.tot){ v.pause(); $('stap').textContent = 'Einde van de clip';
+      $('vraag').textContent = les.vraag; $('slot').hidden = false; }
+  }
+  $('tijd').textContent = fmt(v.currentTime || 0);
+  requestAnimationFrame(bewaak);
+}
+requestAnimationFrame(bewaak);
+$('verder').onclick = () => { if (les && v.src){ v.playbackRate = 1; v.play(); } };
+$('opnieuw').onclick = () => { if (les) start(D.lessen.indexOf(les)); };
+$('speel').onclick = () => v.paused ? v.play() : v.pause();
+const stap = d => { v.pause(); v.currentTime = Math.max(0, v.currentTime + d); };
+$('terug').onclick = () => stap(-1/25); $('vooruit').onclick = () => stap(1/25);
+$('traag').onclick = () => { const t = v.currentTime; v.currentTime = Math.max(les ? les.van : 0, t - 3); v.playbackRate = 0.5; v.play();
+  setTimeout(() => { v.pause(); v.playbackRate = 1; v.currentTime = t; }, 6000); };
+document.addEventListener('keydown', e => { if (e.target.tagName === 'INPUT') return;
+  if (e.key === ' '){ e.preventDefault(); $('verder').click(); } if (e.key === ',') stap(-1/25); if (e.key === '.') stap(1/25); });
+</script></body></html>
