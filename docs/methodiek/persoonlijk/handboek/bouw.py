@@ -7,7 +7,7 @@ V = REG['vaardigheden']
 e = html.escape
 
 # ---------- veldtekening (SVG): eigen ploeg rood met nummer, tegenstander lichtblauw zonder nummer ----------
-def veld(spelers, tegen, bal=None, pijlen=(), w=300, deel=None, vakken=()):
+def veld(spelers, tegen, bal=None, pijlen=(), w=300, deel=None, vakken=(), nadruk=()):
     # coördinaten in meters: x 0–68, y 0–105, eigen doel onder; deel=(y0,y1) toont een deel van het veld
     y0, y1 = deel or (0, 105)
     s = w / 68
@@ -39,6 +39,7 @@ def veld(spelers, tegen, bal=None, pijlen=(), w=300, deel=None, vakken=()):
         A, B = P(x, y); o.append(f'<circle cx="{A:.1f}" cy="{B:.1f}" r="{min(max(6,2.3*s),8):.1f}" fill="var(--tegen)" stroke="#fff" stroke-width="1.5"/>')
     for (x, y, nr) in spelers:
         A, B = P(x, y); r = min(max(8, 2.7 * s), 9.5)
+        if nr in nadruk: o.append(f'<circle cx="{A:.1f}" cy="{B:.1f}" r="{r+5:.1f}" fill="none" stroke="#fff" stroke-width="2.6"/>')
         o.append(f'<circle cx="{A:.1f}" cy="{B:.1f}" r="{r:.1f}" fill="var(--rood)" stroke="#fff" stroke-width="1.6"/><text x="{A:.1f}" y="{B+4:.1f}" class="nr">{e(str(nr))}</text>')
     if bal:
         A, B = P(*bal); o.append(f'<circle cx="{A+7:.1f}" cy="{B+7:.1f}" r="3.6" fill="#fff" stroke="#111" stroke-width="1.2"/>')
@@ -334,8 +335,9 @@ STIJL = 'eigen' if '--eigen' in sys.argv else 'knvb'
 CSS = (HIER / 'stijl.css').read_text() + (HIER / 'stijl-werk.css').read_text() + ((HIER / 'stijl-knvb.css').read_text() if STIJL == 'knvb' else '')
 def schrijf(naam, titel, paginas):
     (HIER / naam).write_text(f'<!doctype html><html lang="nl"><head><meta charset="utf-8"><title>{titel}</title><style>{CSS}</style></head><body>{"".join(paginas)}</body></html>')
-paginas = [omslag(), inhoud(), twee_lagen(), vaardigheid('A04', 4), spelerskaart('A04', 6), praktijk(7), register_pagina(8)]
-schrijf('voorbeeld.html', 'Leerlijn Sofian 1.3 — stijlvoorbeeld', paginas)
-w = werkversie()
-schrijf('werkversie-1.3-deel1.html', 'Leerlijn Sofian — werkversie 1.3 deel 1', w)
-print('voorbeeld.html en werkversie-1.3-deel1.html gemaakt')
+if __name__ == '__main__':
+    paginas = [omslag(), inhoud(), twee_lagen(), vaardigheid('A04', 4), spelerskaart('A04', 6), praktijk(7), register_pagina(8)]
+    schrijf('voorbeeld.html', 'Leerlijn Sofian 1.3 — stijlvoorbeeld', paginas)
+    w = werkversie()
+    schrijf('werkversie-1.3-deel1.html', 'Leerlijn Sofian — werkversie 1.3 deel 1', w)
+    print('voorbeeld.html en werkversie-1.3-deel1.html gemaakt')

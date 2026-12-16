@@ -26,6 +26,7 @@
   - **Wacht op:** de controle door de initiatiefnemer (de controlelijst op de laatste pagina). Geen pull request; Spoor 1 publiceert niet.
   - **Volgende stap:** de goedgekeurde delen op "vastgelegd" zetten. Daarna de overige 47 kaarten in twee lagen.
   - **Later op 16-12:** begrippen en A29 goedgekeurd en verwerkt (keuzes § 5c; *jagen* optie b nog bevestigen). De vergelijking met de lesvorm van AZ staat in `az-lesvorm-vergelijking.md`. **Wacht op:** de keuze welke AZ-lessen we overnemen, en de controle van de jaarplanning.
+  - **Daarna op 16-12:** de externe analyse van de 53 vaardigheden beoordeeld (`analyse-53-beoordeling.md`: grotendeels eens, de structuur van 12 lagen te zwaar, de bronnen nog niet gecontroleerd). Eerste themales gemaakt: `handboek/themales-derde-man.pdf` (10 dia's, uit `register/themales_derde_man.py`). **Wacht op:** de bestanden van de analyse en een oordeel over de themales.
 
 ## Drie sporen (afspraak 29-10)
 - **Spoor 1 – de persoonlijke voetbalmethodiek van de initiatiefnemer (DCG).** Daar gaat deze chat over: profiel, periodisering, vaardigheden, oefenvormen.
