@@ -30,7 +30,7 @@ LES = dict(
             anders='Je tegenstander staat niet dichtbij. Draai dan zelf.'),
         'A04': dict(rol='Derde man', nr=8, zin=('Door vrij te komen via een tweede speler, ', 'krijg je de bal achter de druk', ' met je gezicht naar voren.'),
             balken=[('Sta in beeld', 'Sta zo dat het tussenstation je kan zien.'), ('Herken', 'Jouw lijn is dicht, die van je maat is open.'),
-                    ('Kies het moment', 'Vertrek als je verdediger naar de bal kijkt, vóór de aanname.'), ('Neem hem mee', 'Open je heupen en ga met de bal naar voren.')],
+                    ('Kies het moment', 'Wees bereikbaar als je maat kan doorspelen. Vertrek als je verdediger naar de bal kijkt.'), ('Neem hem mee', 'Open je heupen en ga met de bal naar voren.')],
             anders='Je maat kan zelf draaien. Geef hem dan diepte.'),
     },
     clips=[

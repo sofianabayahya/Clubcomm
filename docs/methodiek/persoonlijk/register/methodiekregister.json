@@ -352,7 +352,7 @@
    "p_h_1_2": "P2 / H5",
    "verwant": "A08, A12, A09",
    "beslismoment": "zelfde als A08, andere rol",
-   "signaal": "Vertrekt vóór de aanname van het tussenstation en ontvangt de kaats met het gezicht vooruit",
+   "signaal": "Is bereikbaar op het moment dat het tussenstation kan doorspelen, en ontvangt met het gezicht vooruit. Het vertrek is afgestemd op balsnelheid, afstand en tegenstander.",
    "tegenvoorbeeld": "Vertrekt na de aanname. Of de combinatie wordt geforceerd terwijl de directe lijn open was (01)",
    "advies": "behouden, cluster *Derde man*",
    "cluster": "Derde man",
@@ -438,8 +438,8 @@
       "Beweeg op het moment dat jouw verdediger naar de bal kijkt."
      ],
      [
-      "Wees er vóór de aanname",
-      "De bal rolt nog naar je ploeggenoot als jij al vrij bent."
+      "Wees op tijd bereikbaar",
+      "Stem je vertrek af op de balsnelheid, de afstand en je tegenstander. Te vroeg is te lezen, te laat is geen optie meer."
      ],
      [
       "Open je heupen",
@@ -453,7 +453,7 @@
      "de 6 draait zelf door als hij ruimte heeft"
     ],
     "uitlokken": "De jager kiest zelf welke lijn hij sluit. Zijn beide lijnen steeds dicht, maak het vak breder. Laat de jager wisselen tussen volgen en afschermen.",
-    "gelukt": "8 is uit de schaduw vóór de 6 aanneemt en ontvangt met zijn gezicht vooruit.",
+    "gelukt": "8 is bereikbaar op het moment dat de 6 kan doorspelen, en ontvangt met zijn gezicht vooruit.",
     "ook": "Een directe pass van 3 naar 8 als die lijn open was.",
     "speler": {
      "Wat zie je?": "Wie kan de bal nu wél krijgen?",
@@ -472,7 +472,8 @@
      "Je verdediger volgt je. Dan ontstaat elders ruimte voor een ander (A27)."
     ]
    },
-   "familie": "F4"
+   "familie": "F4",
+   "signaal_1_2": "Vertrekt vóór de aanname van het tussenstation en ontvangt de kaats met het gezicht vooruit"
   },
   "A05": {
    "code": "A05",
@@ -5718,7 +5719,7 @@
       ],
       [
        "Kies het moment",
-       "Vertrek als je verdediger naar de bal kijkt, vóór de aanname."
+       "Wees bereikbaar als je maat kan doorspelen. Vertrek als je verdediger naar de bal kijkt."
       ],
       [
        "Neem hem mee",
@@ -6429,7 +6430,7 @@
      {
       "nr": 1,
       "soort": "Basisvoorbeeld",
-      "moet_zien": "Alle drie de rollen in beeld; een verdediger staat aantoonbaar in de directe lijn; de derde man vertrekt vóór de aanname van het tussenstation; hij ontvangt met zijn gezicht naar voren."
+      "moet_zien": "Alle drie de rollen in beeld; een verdediger staat aantoonbaar in de directe lijn; de derde man is bereikbaar op het moment dat het tussenstation kan doorspelen; hij ontvangt met zijn gezicht naar voren."
      },
      {
       "nr": 2,
@@ -6439,7 +6440,7 @@
      {
       "nr": 3,
       "soort": "Tegenvoorbeeld",
-      "moet_zien": "Een combinatie terwijl de directe lijn open was, of een derde man die pas na de aanname vertrekt."
+      "moet_zien": "Een combinatie terwijl de directe lijn open was, of een derde man die te laat bereikbaar is (het tussenstation moet wachten of terugspelen)."
      }
     ],
     "camera": "Bij voorkeur een hoge, brede camera (tactische camera). Altijd naar de bron linken; niet downloaden of verspreiden. Eigen DCG-beelden alleen met toestemming van ouders."

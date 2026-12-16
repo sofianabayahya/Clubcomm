@@ -146,7 +146,7 @@ De inhoud bepaalt uiteindelijk het aantal pagina's.
 
 ## 5f. Onderzoekspunten uit de filmanalyse (16-12)
 - **Vrijgekomen ruimte benutten:** de speler die reageert op de ruimte die een maat achterlaat (FK-001, 0:15–0:18: de linksbuiten in de ruimte van de 6). Is dat een eigen beslissing, of een verschijningsvorm van A01 of A04? Eerst de familietoets (drie vragen), nog **geen nieuwe code**.
-- **Timing van de derde man (A04):** in FK-001 vertrekt de spits pas als de pass onderweg is, en is toch op tijd. Voorstel: het accent *"Wees er vóór de aanname"* en het signaal *"vertrekt vóór de aanname"* aanpassen naar *"op tijd bereikbaar, vertrek afgestemd op balsnelheid, afstand en tegenstander"*. **Wacht op Sofian.**
+- **Timing van de derde man (A04):** in FK-001 vertrekt de spits pas als de pass onderweg is, en is toch op tijd. Voorstel: het accent *"Wees er vóór de aanname"* en het signaal *"vertrekt vóór de aanname"* aanpassen naar *"op tijd bereikbaar, vertrek afgestemd op balsnelheid, afstand en tegenstander"*. **Akkoord Sofian 16-12: aangepast** (accent, observatiecriterium, signaal, beeldeis en themales).
 
 ## 6. Huisstijl
 - **16-12: op uitdrukkelijk verzoek van de initiatiefnemer wordt de KNVB-huisstijl gebruikt.** Het stijlvoorbeeld heeft nu oranje als accentkleur, witte pagina's, donkere tekst en vette koppen in hoofdletters (Barlow en Barlow Condensed, open source).

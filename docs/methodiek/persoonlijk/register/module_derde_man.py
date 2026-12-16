@@ -33,6 +33,9 @@ V['A12']['eigen_1_3'] = dict(
             'Wat zou jij kiezen?': 'En op welke voet speel je hem?', 'Wat gebeurde er na jouw keuze?': 'Kon je maat in één keer verder?'})
 for c in ('A08', 'A12'):
     V[c]['eigen_formulering_nodig'] = False
+# A04 timing (akkoord Sofian 16-12, na FK-001: de spits vertrekt pas als de pass onderweg is en is toch op tijd)
+V['A04'].setdefault('signaal_1_2', V['A04']['signaal'])
+V['A04']['signaal'] = 'Is bereikbaar op het moment dat het tussenstation kan doorspelen, en ontvangt met het gezicht vooruit. Het vertrek is afgestemd op balsnelheid, afstand en tegenstander.'
 
 ANDERS = {
  'A08': ['De directe lijn is open. Speel dan direct.', 'Het tussenstation staat onder te veel druk om in één keer door te spelen. Kies een andere maat of houd de bal.',
@@ -58,9 +61,9 @@ R['modules'] = [dict(
         dict(situatie='Langs de zijlijn', rollen='2 passer · 7 tussenstation · 8 derde man', accent='Onder de druk aan de lijn vandaan komen'),
         dict(situatie='Rond de zestien', rollen='8 passer · 9 tussenstation · 10 derde man', accent='Een schotkans maken')],
     beelden=dict(status='nog te zoeken', regel='Geen code zonder seconde en signaal. FK-001 (Tsjechië – Spanje) telt hier niet: de derde-mancombinatie is daar niet vast te stellen.',
-        eisen=[dict(nr=1, soort='Basisvoorbeeld', moet_zien='Alle drie de rollen in beeld; een verdediger staat aantoonbaar in de directe lijn; de derde man vertrekt vóór de aanname van het tussenstation; hij ontvangt met zijn gezicht naar voren.'),
+        eisen=[dict(nr=1, soort='Basisvoorbeeld', moet_zien='Alle drie de rollen in beeld; een verdediger staat aantoonbaar in de directe lijn; de derde man is bereikbaar op het moment dat het tussenstation kan doorspelen; hij ontvangt met zijn gezicht naar voren.'),
                dict(nr=2, soort='Andere situatie', moet_zien='Dezelfde drie rollen in een andere verschijningsvorm (zijlijn of rond de zestien).'),
-               dict(nr=3, soort='Tegenvoorbeeld', moet_zien='Een combinatie terwijl de directe lijn open was, of een derde man die pas na de aanname vertrekt.')],
+               dict(nr=3, soort='Tegenvoorbeeld', moet_zien='Een combinatie terwijl de directe lijn open was, of een derde man die te laat bereikbaar is (het tussenstation moet wachten of terugspelen).')],
         camera='Bij voorkeur een hoge, brede camera (tactische camera). Altijd naar de bron linken; niet downloaden of verspreiden. Eigen DCG-beelden alleen met toestemming van ouders.'),
     training=dict(praktijkkaart='P2', titel='Direct of via de derde man', themales='TL-derde-man'),
     zaterdag='Kijk zonder voor te zeggen. Noteer per poging: welke rol, wie herkende het (begeleid of zonder hulp), en of de directe lijn open was.',
