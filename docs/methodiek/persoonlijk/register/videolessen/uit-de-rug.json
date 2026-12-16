@@ -1,0 +1,292 @@
+{
+ "id": "VL-001",
+ "titel": "Uit de rug",
+ "ondertitel": "Hij kijkt naar de bal. Jij bent er al.",
+ "teaservraag": "Waar sta jij als je verdediger naar de bal kijkt?",
+ "status": "concept 16-12-2026, Spoor 1",
+ "wedstrijd": "Nederland – Griekenland, Nations League, 39:09–39:19",
+ "bron": "Fragment uit het voorbeeld van de initiatiefnemer (Themalessen_De_blinde_kant_1080p.mp4, 1:50.5–2:03.1). Beelden niet in de repository.",
+ "codes": [
+  [
+   "A20",
+   "Uit de rug van een verdediger bewegen",
+   "hoofdvaardigheid van de les (F2)"
+  ],
+  [
+   "A10",
+   "Diepte aanvallen",
+   "nummer 18"
+  ],
+  [
+   "A23",
+   "Eerste paal aanvallen",
+   "toepassing (F6)"
+  ]
+ ],
+ "clip": [
+  0.0,
+  12.6
+ ],
+ "stops": [
+  {
+   "t": 5.4,
+   "naam": "Signaal",
+   "kijk": "Kijk naar nummer 18. Wat doet hij met zijn arm, nog vóór de pass?",
+   "denk": "Wat vertelt hij zijn maat daarmee? Waar verwacht jij de bal?",
+   "ringen": [
+    [
+     1437,
+     572,
+     40,
+     "oranje",
+     "18"
+    ],
+    [
+     580,
+     848,
+     34,
+     "geel",
+     "bal"
+    ]
+   ],
+   "licht": [
+    [
+     1437,
+     572,
+     150
+    ],
+    [
+     580,
+     848,
+     110
+    ]
+   ],
+   "antwoord": "Nummer 18 wijst de ruimte aan en vertrekt. De pass gaat vóór hem, niet naar hem.",
+   "pijlen": [
+    [
+     580,
+     848,
+     1300,
+     780,
+     "pass"
+    ],
+    [
+     1437,
+     572,
+     1430,
+     690,
+     "loop"
+    ]
+   ]
+  },
+  {
+   "t": 8.0,
+   "naam": "Positie",
+   "kijk": "Kijk naar de loper in de turquoise ring. Waar kijkt zijn verdediger naar?",
+   "denk": "Kan die verdediger de bal én de loper tegelijk zien?",
+   "ringen": [
+    [
+     480,
+     432,
+     36,
+     "turquoise",
+     "loper"
+    ],
+    [
+     634,
+     445,
+     34,
+     "wit",
+     "verdediger",
+     "onder"
+    ],
+    [
+     1432,
+     702,
+     34,
+     "oranje",
+     "18"
+    ]
+   ],
+   "licht": [
+    [
+     555,
+     438,
+     190
+    ],
+    [
+     1432,
+     702,
+     120
+    ]
+   ],
+   "antwoord": "De verdediger kijkt naar de bal. De loper staat in zijn rug: uit het zicht.",
+   "kegel": [
+    [
+     634,
+     440
+    ],
+    [
+     1520,
+     610
+    ],
+    [
+     1360,
+     800
+    ]
+   ]
+  },
+  {
+   "t": 9.8,
+   "naam": "Moment",
+   "kijk": "Nummer 18 gaat buitenom. Wat doet de loper nu?",
+   "denk": "Wat gebeurt er als hij te vroeg gaat? En als hij te laat gaat?",
+   "ringen": [
+    [
+     540,
+     415,
+     36,
+     "turquoise",
+     "loper"
+    ],
+    [
+     618,
+     440,
+     34,
+     "wit",
+     "verdediger",
+     "onder"
+    ],
+    [
+     1455,
+     728,
+     34,
+     "oranje",
+     "18"
+    ]
+   ],
+   "licht": [
+    [
+     580,
+     428,
+     180
+    ],
+    [
+     1455,
+     728,
+     120
+    ]
+   ],
+   "antwoord": "Hij versnelt als 18 de lijn haalt: vroeg genoeg om er te zijn, laat genoeg om niet gezien te worden.",
+   "pijlen": [
+    [
+     540,
+     415,
+     770,
+     446,
+     "loop"
+    ],
+    [
+     1455,
+     728,
+     1540,
+     668,
+     "dribbel"
+    ]
+   ]
+  },
+  {
+   "t": 11.2,
+   "naam": "Plek",
+   "kijk": "Aan welke kant van zijn verdediger komt de loper nu?",
+   "denk": "Waar moet de voorzet komen, zodat hij er als eerste bij is? Wie is er nog vrij?",
+   "ringen": [
+    [
+     731,
+     447,
+     36,
+     "turquoise",
+     "loper"
+    ],
+    [
+     700,
+     440,
+     30,
+     "wit",
+     ""
+    ],
+    [
+     1520,
+     662,
+     34,
+     "oranje",
+     "18"
+    ],
+    [
+     970,
+     600,
+     30,
+     "oranje",
+     "maat"
+    ]
+   ],
+   "licht": [
+    [
+     716,
+     444,
+     150
+    ],
+    [
+     1520,
+     662,
+     120
+    ],
+    [
+     975,
+     610,
+     100
+    ]
+   ],
+   "antwoord": "Hij komt vóór zijn man bij de eerste paal. Een lage voorzet daar is voor hem. Een maat bij de penaltystip is de tweede optie.",
+   "pijlen": [
+    [
+     1520,
+     668,
+     790,
+     470,
+     "voorzet"
+    ],
+    [
+     1520,
+     668,
+     985,
+     615,
+     "voorzet"
+    ]
+   ]
+  }
+ ],
+ "anders": [
+  [
+   "Je verdediger draait mee en ziet je.",
+   "Maak een vooractie of kom kort (A22, A01)."
+  ],
+  [
+   "Je maat kan de bal niet in de ruimte spelen.",
+   "Blijf in zijn rug en wacht op het volgende moment."
+  ],
+  [
+   "De eerste paal is al bezet.",
+   "Ga naar de tweede paal of blijf terug (A24, A25)."
+  ]
+ ],
+ "meenemen": {
+  "kern": "Sta waar je verdediger jou en de bal niet tegelijk kan zien. Vertrek als hij naar de bal kijkt.",
+  "vragen": [
+   "Waar kijkt jouw verdediger naar?",
+   "Wanneer vertrek jij?",
+   "Aan welke kant kom jij vrij?"
+  ],
+  "veld": "Deze week op het veld: A20 · Uit de rug van een verdediger bewegen"
+ }
+}
