@@ -124,9 +124,9 @@ CLUSTERTEKST = {
  'Passlijn dicht': 'V01 Passlijn dichtzetten (hoofddefinitie) · V08 Passlijn tussen de linies afsluiten · V22 Eerste voorwaartse pass blokkeren. Hetzelfde idee op een andere plek en een ander moment.',
 }
 
-def vaardigheid(code, pnr):
-    v = V[code]; x = v['eigen_1_3']; t = TEKENINGEN[code]
-    tek = veld(t['spelers'], t['tegen'], bal=t['bal'], pijlen=t['pijlen'], w=300, deel=t['deel'])
+def vaardigheid(code, pnr, tekening=None, nadruk=(), moment=None):
+    v = V[code]; x = v['eigen_1_3']; t = tekening or TEKENINGEN[code]
+    tek = veld(t['spelers'], t['tegen'], bal=t['bal'], pijlen=t['pijlen'], w=300, deel=t['deel'], nadruk=nadruk)
     bron12 = f'Clubeditie 1.2 p. {v["bron_1_2"]["paginas"][0]}–{v["bron_1_2"]["paginas"][1]}' if v['bron_1_2'] else 'nieuw in 1.3 (concept)'
     tv = x.get('tegenvoorbeeld') or v['tegenvoorbeeld']
     clus = CLUSTERTEKST.get(v['cluster'] or '', '')
@@ -136,7 +136,7 @@ def vaardigheid(code, pnr):
     blad1 = f'''<section class="pagina vaardigheidspagina">{kop(f'7 · Inzichtelijke vaardigheden · {SECTIE[v["soort"]]}', pnr)}
 <div class="vkop"><span class="code">{code}</span><div><h2>{e(v["naam"])}</h2><p class="meta">{e(v["p_primair"])} {e(REG["voetbalproblemen"][v["p_primair"]])} · {e(hk)} {(' · cluster <b>' + e(v["cluster"]) + '</b>') if v["cluster"] else ''} · rol: {e(rolnaam(x["rolnr"]))}{' · <span class="chip concept">concept</span>' if v['status_code'] == 'concept' else ''}</p></div></div>
 <p class="lead">{e(v["betekenis"])}</p>
-<div class="raster"><figure>{tek}{LEGENDA}<figcaption><b>Wedstrijdmoment</b> {e(v["trainer"]["wedstrijdmoment"])}.</figcaption></figure>
+<div class="raster"><figure>{tek}{LEGENDA}<figcaption><b>Wedstrijdmoment</b> {e(moment or v["trainer"]["wedstrijdmoment"] + ".")}</figcaption></figure>
 <div class="laag speler compact"><h3>De speler ontdekt</h3><ol class="vragen">{sp}</ol><p class="noot">Er is meer dan één goede oplossing.</p></div></div>
 <div class="kader"><h3>Observatiecriteria</h3><div class="drie"><div><b>Telt als gelukt</b><p>{e(x["gelukt"])}</p></div><div><b>Telt ook</b><p>{e(x["ook"])}</p></div><div><b>Tegenvoorbeeld</b><p>{e(tv)}</p></div></div></div>
 <p class="coach">“{e(v["trainer"]["coachvraag"])}”</p>
@@ -146,7 +146,7 @@ def vaardigheid(code, pnr):
 <div class="twee trainerblad"><div><h4>Spelbedoeling</h4><p>{e(x["bedoeling"])}</p><h4>Herkenningssignalen</h4><ul>{''.join(f'<li>{e(s)}</li>' for s in x["signalen"])}</ul>
 <h4>Handelingsaccenten</h4><ol class="acc">{acc}</ol></div>
 <div><h4>Mogelijke oplossingen</h4><ul>{''.join(f'<li>{e(s)}</li>' for s in x["oplossingen"])}</ul><h4>Zo lok je de keuze uit</h4><p>{e(x["uitlokken"])}</p>
-<h4>Als de situatie verandert</h4><p>{e(v["trainer"]["als_situatie_verandert"])}.</p><h4>Waar ik op let</h4><p>{e(v["trainer"]["waar_ik_op_let"])}</p>
+{('<h4>Kies anders als…</h4><ul>' + ''.join(f'<li>{e(a)}</li>' for a in x['anders_als']) + '</ul>') if x.get('anders_als') else f'<h4>Als de situatie verandert</h4><p>{e(v["trainer"]["als_situatie_verandert"])}.</p>'}<h4>Waar ik op let</h4><p>{e(v["trainer"]["waar_ik_op_let"])}</p>
 <h4>Oefenvorm en variatie</h4><p>{e(v["trainer"]["oefenvorm"])}. {e(v["trainer"]["variatie"])}.</p></div></div>
 {f'<div class="kader"><h3>Cluster {e(v["cluster"])}</h3><p>{e(clus)}</p></div>' if clus else ''}
 <p class="bron">Eigen formulering (concept 1.3, te controleren door Sofian). Handelingsaccenten: zie de technische onderbouw in de Voetbalencyclopedie.</p></section>'''
