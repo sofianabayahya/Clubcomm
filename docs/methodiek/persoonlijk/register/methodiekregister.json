@@ -5873,11 +5873,21 @@
     ],
     [
      "0:08.5",
-     "0:10.5",
+     "0:10.1",
      "8:19–8:21",
      "aanval",
      "A02",
-     "Actie: een middenvelder wordt ingespeeld en kaatst direct terug (bounce pass). Reactie: de spits stapt uit en zet druk op de centrale verdediger. Gevolg: de spits is weg uit het midden.",
+     "Actie: een middenvelder wordt ingespeeld en kaatst direct terug (bounce pass). Die kaats is de trigger: de spits ziet de bal terug naar de centrale verdediger gaan.",
+     "zeker",
+     "Sofian"
+    ],
+    [
+     "0:10.1",
+     "0:11.1",
+     "8:21–8:22",
+     "verdediging",
+     "V04",
+     "Reactie: de spits stapt uit op de centrale verdediger (zijn drukmoment is de terugkaats). Gevolg: hij verlaat de 6.",
      "zeker",
      "Sofian"
     ],
@@ -5897,19 +5907,29 @@
      "8:22–8:25",
      "aanval",
      "A02",
-     "Tweede keer lokken: de linker centrale verdediger krijgt de bal en trekt opnieuw een tegenstander naar zich toe. Gevolg: de 6 (nummer 18) komt vrij aan de binnenkant.",
+     "Na de pass naar links zakt de linker centrale verdediger uit en gaat breder staan: de afstand tot de spits wordt groter. Dilemma voor de spits: blijft hij bij de 6, dan moet hij een grote afstand overbruggen; gaat hij door, dan gaat de lijn naar de 6 open.",
      "zeker",
      "Sofian"
     ],
     [
      "0:14.5",
-     "0:16.5",
-     "8:25–8:27",
+     "0:15.5",
+     "8:25–8:26",
      "aanval",
      "A01",
-     "De 6 (nummer 18) is bereikbaar aan de binnenkant, krijgt de bal en speelt tussen twee rode spelers door.",
+     "De spits kiest voor de centrale verdediger; de 6 (nummer 18) is bereikbaar aan de binnenkant en krijgt de bal.",
      "waarschijnlijk",
      "Sofian + beeld"
+    ],
+    [
+     "0:15",
+     "0:16.8",
+     "8:26–8:27",
+     "aanval",
+     "A27",
+     "De speler die naar de bal komt, laat een ruimte achter: daar ontstaat een opening voor de linksbuiten. Kijk naar de speler zónder bal.",
+     "zeker",
+     "Sofian"
     ],
     [
      "0:16.5",
@@ -5917,8 +5937,18 @@
      "8:27–8:29",
      "aanval",
      "A04",
-     "De linksbuiten komt in de bal en laat hem vallen op de spits. Leerpunt timing: de spits reageert pas als de pass al onderweg is, niet ervoor.",
+     "Zodra de balbezitter de bal onder controle heeft, komt de linksbuiten in de bal (in de vrijgekomen ruimte) en laat hem vallen op de spits. De spits reageert daarop: hij vertrekt pas als de pass onderweg is. De bal komt steeds in de ruimte die vrij is.",
      "zeker",
+     "Sofian"
+    ],
+    [
+     "0:16.5",
+     "0:19",
+     "8:27–8:30",
+     "aanval",
+     "A18",
+     "De back herkent waar de bal naartoe gaat en sluit aan.",
+     "waarschijnlijk",
      "Sofian"
     ],
     [
@@ -6005,7 +6035,7 @@
      "0:28.3",
      "0:30.3",
      "8:39–8:41",
-     "aanval",
+     "uitvoering",
      "H1",
      "Nummer 11 neemt vooruit aan in de ruimte (goede keuze), maar het eerste contact is te ver: hij verliest de controle (uitvoering). Keuze en uitvoering apart beoordelen.",
      "zeker",
@@ -6083,49 +6113,49 @@
    ],
    "lessen": [
     {
-     "titel": "Lokken met een bounce pass",
-     "clip": "0:02–0:16.5",
+     "titel": "Lokken: oorzaak en gevolg",
+     "clip": "0:02–0:15.3",
      "codes": [
       "A06",
       "A02",
-      "A07",
       "A01",
-      "V01"
+      "V04"
      ],
      "stops": [
-      "0:10.5 De spits zet druk. Wat verandert er achter hem?",
-      "0:14.5 Ook de linker centrale verdediger heeft druk. Wie staat er nu vrij aan de binnenkant?"
+      "0:10.8 De spits stapt uit. Wat zag hij net daarvoor, waardoor hij vertrekt?",
+      "0:13 De linker centrale verdediger gaat breder staan. Welke keuze heeft de spits nu?",
+      "0:15 De spits kiest voor de centrale verdediger. Wie staat er nu vrij?"
      ],
-     "vraag": "Wie lokken ze, hoe, en wat levert het op voor de 6?"
+     "vraag": "Welke actie lokte de spits, en wat leverde dat op voor de 6?"
     },
     {
-     "titel": "Derde man en dan verplaatsen",
-     "clip": "0:15–0:21",
+     "titel": "Ruimte maken en benutten",
+     "clip": "0:14.5–0:21",
      "codes": [
+      "A27",
       "A04",
-      "A19",
-      "V10"
+      "A18",
+      "A19"
      ],
      "stops": [
-      "0:17 De linksbuiten komt in de bal. Wie kan er als derde vrijkomen?",
-      "0:19.5 Waar staan nu de meeste tegenstanders? Waar is de ruimte?"
+      "0:15.6 De 6 komt naar de bal. Welke ruimte laat hij achter?",
+      "0:16.8 Wie ziet die ruimte? Wanneer komt de linksbuiten?",
+      "0:17.6 Wat doet de spits nu de linksbuiten daar verschijnt?"
      ],
-     "vraag": "Wanneer vertrekt de spits, en wat gebeurt er als hij eerder vertrekt?"
+     "vraag": "Waar komt de bal steeds terecht, en wie sluit daar aan?"
     },
     {
-     "titel": "Versnellen: wanneer, wie, wat levert het op?",
-     "clip": "0:19.5–0:30",
+     "titel": "Versnellen en breedte",
+     "clip": "0:19.5–0:28.3",
      "codes": [
       "A16",
       "A05",
       "A21",
-      "H1",
       "V12"
      ],
      "stops": [
       "0:20.5 De druk is uitgespeeld. Wat doet nummer 12 nu?",
-      "0:25 Waarom blijft nummer 11 breed en in de lijn van de verdedigers?",
-      "0:28.3 Goede keuze, maar wat gaat er mis bij de aanname?"
+      "0:25 Waarom blijft nummer 11 breed en in de lijn van de verdedigers?"
      ],
      "vraag": "Wanneer versnel je, en wanneer vertraag je juist om een ander te helpen?"
     }
@@ -6460,6 +6490,18 @@
   [
    "Versnellen heeft drie vragen",
    "Wanneer, wie (met bal, zonder bal, met de balsnelheid) en met welk resultaat? Soms vertraagt één speler juist om de aanval te helpen."
+  ],
+  [
+   "Oorzaak vóór oplossing",
+   "Een stopmoment komt pas als het gevolg of de trigger te zien is. De vraag gaat over oorzaak en gevolg (wat zag de spits, waarom stapt hij uit?), niet over wie er in beweging komt."
+  ],
+  [
+   "Kijk naar de spelers zonder bal",
+   "De kwaliteit van een inzichtelijke vaardigheid is vaak al te zien vóór iemand de bal raakt: wie laat ruimte achter, wie ziet het, wie sluit aan?"
+  ],
+  [
+   "Geen voetbalhandelingen in de themales",
+   "De themales gaat over inzichtelijke vaardigheden. Hoe goed iemand aanneemt of passt (H1–H7) hoort bij een andere training; in de filmkaart staat het alleen als \"uitvoering\"."
   ],
   [
    "Breedte is ook hoogte",
