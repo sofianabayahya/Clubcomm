@@ -37,6 +37,7 @@
   - **A04 timing aangepast** (akkoord 16-12): *"Wees op tijd bereikbaar"* in plaats van *"vóór de aanname"*, ook in het signaal, het observatiecriterium, de beeldeis en de themales.
   - **Videoles VL-001 "Uit de rug"** (A20) als mp4, naar het voorbeeld van de initiatiefnemer opnieuw gemaakt: teaser, kijk eerst, 4 stops (signaal, positie, moment, plek) met kijk- en denkvraag, vertraagd terugkijken met tekeningen, "Kies anders als…", meenemen. Les in `register/videolessen/uit-de-rug.json`, maker `handboek/videoles.py`. De video staat niet in de repository.
   - **Magneetborden MB-001** "Spanje speelt de druk uit" (FK-001, 0:02–0:21): 8 borden van indribbelen tot versnellen, schematisch. Data in `register/videolessen/fk001-magneten.json`, maker `handboek/magneten.py`, PDF `handboek/magneten-mb-001.pdf`.
+  - **Bewegende magneten** (mp4, 1:11): `handboek/magneet_video.py` maakt uit hetzelfde bestand een video waarin de magneten van bord naar bord bewegen en de bal de passes volgt. De video staat niet in de repository.
 
 ## Drie sporen (afspraak 29-10)
 - **Spoor 1 – de persoonlijke voetbalmethodiek van de initiatiefnemer (DCG).** Daar gaat deze chat over: profiel, periodisering, vaardigheden, oefenvormen.
