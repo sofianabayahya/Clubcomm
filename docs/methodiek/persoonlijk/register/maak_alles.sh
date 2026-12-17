@@ -7,4 +7,4 @@ python3 families.py
 python3 module_derde_man.py
 python3 themales_derde_man.py
 python3 filmkaarten.py
-cd ../handboek && python3 bouw.py && python3 module.py && python3 themales.py && python3 lesspeler.py
+cd ../handboek && python3 bouw.py && python3 module.py && python3 themales.py && python3 lesspeler.py && python3 magneten.py ../register/videolessen/fk001-magneten.json

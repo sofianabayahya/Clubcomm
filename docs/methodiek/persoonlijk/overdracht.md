@@ -36,6 +36,7 @@
   - **Tweede feedbackronde op FK-001 verwerkt:** de stops volgen oorzaak en gevolg (trigger, dilemma van de spits, de 6 vrij), A27 (ruimte maken) en aansluiten (A18) toegevoegd, geen voetbalhandelingen meer in de lessen, drie nieuwe leesregels (11 in totaal). Lesspeler: 3 lessen, 8 stops, getest. Onderzoekspunten in keuzes § 5f.
   - **A04 timing aangepast** (akkoord 16-12): *"Wees op tijd bereikbaar"* in plaats van *"vóór de aanname"*, ook in het signaal, het observatiecriterium, de beeldeis en de themales.
   - **Videoles VL-001 "Uit de rug"** (A20) als mp4, naar het voorbeeld van de initiatiefnemer opnieuw gemaakt: teaser, kijk eerst, 4 stops (signaal, positie, moment, plek) met kijk- en denkvraag, vertraagd terugkijken met tekeningen, "Kies anders als…", meenemen. Les in `register/videolessen/uit-de-rug.json`, maker `handboek/videoles.py`. De video staat niet in de repository.
+  - **Magneetborden MB-001** "Spanje speelt de druk uit" (FK-001, 0:02–0:21): 8 borden van indribbelen tot versnellen, schematisch. Data in `register/videolessen/fk001-magneten.json`, maker `handboek/magneten.py`, PDF `handboek/magneten-mb-001.pdf`.
 
 ## Drie sporen (afspraak 29-10)
 - **Spoor 1 – de persoonlijke voetbalmethodiek van de initiatiefnemer (DCG).** Daar gaat deze chat over: profiel, periodisering, vaardigheden, oefenvormen.

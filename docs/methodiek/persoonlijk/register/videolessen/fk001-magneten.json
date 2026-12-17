@@ -1,0 +1,717 @@
+{
+ "id": "MB-001",
+ "titel": "Spanje speelt de druk uit",
+ "wedstrijd": "Tsjechië – Spanje, Nations League, 08:13–08:31 (filmkaart FK-001)",
+ "let_op": "Schematisch: posities benaderd vanaf het uitzendbeeld (één camera, verre kant klein). Rolnummers volgens de leerlijn, niet de rugnummers van Spanje.",
+ "rugnummers": "Shirtnummers in het filmpje: de 6 = nr. 18, rechtsback = nr. 12, rechtsbuiten = nr. 11.",
+ "basis": {
+  "eigen": {
+   "1": [
+    4,
+    34
+   ],
+   "3": [
+    16,
+    20
+   ],
+   "4": [
+    18,
+    48
+   ],
+   "2": [
+    34,
+    64
+   ],
+   "5": [
+    30,
+    6
+   ],
+   "6": [
+    36,
+    34
+   ],
+   "8": [
+    42,
+    50
+   ],
+   "10": [
+    46,
+    22
+   ],
+   "7": [
+    62,
+    63
+   ],
+   "11": [
+    60,
+    6
+   ],
+   "9": [
+    70,
+    34
+   ]
+  },
+  "tegen": {
+   "S1": [
+    40,
+    40
+   ],
+   "S2": [
+    40,
+    24
+   ],
+   "M1": [
+    52,
+    10
+   ],
+   "M2": [
+    52,
+    26
+   ],
+   "M3": [
+    52,
+    40
+   ],
+   "M4": [
+    53,
+    56
+   ],
+   "V1": [
+    74,
+    14
+   ],
+   "V2": [
+    75,
+    28
+   ],
+   "V3": [
+    75,
+    42
+   ],
+   "V4": [
+    73,
+    58
+   ],
+   "K": [
+    101,
+    34
+   ]
+  }
+ },
+ "borden": [
+  {
+   "tijd": "0:02–0:08",
+   "titel": "Indribbelen",
+   "codes": "A06 · V01",
+   "tekst": "De lijnen naar de middenvelders zijn dicht. De centrale verdediger heeft ruimte en dribbelt in.",
+   "vraag": "Waarom speelt hij de bal niet direct naar de 6?",
+   "eigen": {},
+   "tegen": {},
+   "bal": "4",
+   "pijlen": [
+    [
+     "dribbel",
+     [
+      18,
+      48
+     ],
+     [
+      30,
+      46
+     ]
+    ]
+   ],
+   "ringen": [
+    "4"
+   ],
+   "schaduw": [
+    [
+     "S1",
+     "6"
+    ]
+   ]
+  },
+  {
+   "tijd": "0:08–0:10",
+   "titel": "Bounce pass",
+   "codes": "A02 · A07",
+   "tekst": "De 8 staat naast de eerste linie, krijgt de bal en kaatst direct terug.",
+   "vraag": "Wat ziet de spits als de bal terugkomt?",
+   "eigen": {
+    "4": [
+     30,
+     46
+    ],
+    "8": [
+     40,
+     52
+    ]
+   },
+   "tegen": {},
+   "bal": "4",
+   "pijlen": [
+    [
+     "pass",
+     [
+      30,
+      46
+     ],
+     [
+      39,
+      51
+     ]
+    ],
+    [
+     "pass",
+     [
+      40,
+      53
+     ],
+     [
+      31,
+      47.5
+     ]
+    ]
+   ],
+   "ringen": [
+    "8"
+   ]
+  },
+  {
+   "tijd": "0:10–0:11",
+   "titel": "De spits stapt uit",
+   "codes": "V04 · A02",
+   "tekst": "De terugkaats is zijn trigger: de spits gaat drukzetten en laat de 6 los. De bal gaat naar de linker centrale verdediger.",
+   "vraag": "Wie laat de spits los als hij uitstapt?",
+   "eigen": {
+    "4": [
+     30,
+     46
+    ],
+    "8": [
+     40,
+     52
+    ],
+    "3": [
+     24,
+     18
+    ]
+   },
+   "tegen": {
+    "S1": [
+     35,
+     42
+    ]
+   },
+   "bal": "4",
+   "pijlen": [
+    [
+     "loop",
+     [
+      40,
+      40
+     ],
+     [
+      34,
+      43
+     ]
+    ],
+    [
+     "pass",
+     [
+      30,
+      45
+     ],
+     [
+      25,
+      19
+     ]
+    ]
+   ],
+   "ringen": [
+    "S1"
+   ]
+  },
+  {
+   "tijd": "0:11–0:14",
+   "titel": "Tweede keer lokken",
+   "codes": "A02",
+   "tekst": "De linker centrale verdediger gaat breder staan. De andere spits moet kiezen: bij de 6 blijven of drukzetten.",
+   "vraag": "Wat gebeurt er als de spits voor de centrale verdediger kiest?",
+   "eigen": {
+    "4": [
+     28,
+     48
+    ],
+    "8": [
+     42,
+     52
+    ],
+    "3": [
+     24,
+     11
+    ],
+    "6": [
+     37,
+     30
+    ]
+   },
+   "tegen": {
+    "S1": [
+     33,
+     42
+    ],
+    "S2": [
+     31,
+     16
+    ]
+   },
+   "bal": "3",
+   "pijlen": [
+    [
+     "loop",
+     [
+      25,
+      18
+     ],
+     [
+      24,
+      12
+     ]
+    ],
+    [
+     "loop",
+     [
+      40,
+      24
+     ],
+     [
+      32,
+      16
+     ]
+    ]
+   ],
+   "ringen": [
+    "S2",
+    "6"
+   ]
+  },
+  {
+   "tijd": "0:14–0:16",
+   "titel": "De 6 is vrij",
+   "codes": "A01 · A27",
+   "tekst": "De 6 krijgt de bal aan de binnenkant. De 10 komt naar de bal en neemt zijn man mee: achter hem gaat ruimte open.",
+   "vraag": "Welke ruimte laat de 10 achter, en wie ziet die?",
+   "eigen": {
+    "4": [
+     28,
+     48
+    ],
+    "8": [
+     42,
+     52
+    ],
+    "3": [
+     24,
+     11
+    ],
+    "6": [
+     37,
+     30
+    ],
+    "10": [
+     42,
+     24
+    ]
+   },
+   "tegen": {
+    "S1": [
+     33,
+     42
+    ],
+    "S2": [
+     30,
+     14
+    ],
+    "M2": [
+     46,
+     20
+    ]
+   },
+   "bal": "3",
+   "pijlen": [
+    [
+     "pass",
+     [
+      24.5,
+      12
+     ],
+     [
+      36,
+      29
+     ]
+    ],
+    [
+     "loop",
+     [
+      47,
+      22
+     ],
+     [
+      43,
+      24
+     ]
+    ],
+    [
+     "loop",
+     [
+      60,
+      6
+     ],
+     [
+      53,
+      15
+     ]
+    ]
+   ],
+   "ringen": [
+    "6",
+    "11"
+   ],
+   "ruimte": [
+    [
+     54,
+     16,
+     6
+    ]
+   ]
+  },
+  {
+   "tijd": "0:16–0:19",
+   "titel": "Derde man",
+   "codes": "A04 · A27",
+   "tekst": "De linksbuiten komt in de vrije ruimte in de bal en laat hem vallen op de spits. De spits vertrekt pas als de pass onderweg is.",
+   "vraag": "Wanneer vertrekt de spits, en waarom is dat op tijd?",
+   "eigen": {
+    "6": [
+     38,
+     30
+    ],
+    "10": [
+     43,
+     25
+    ],
+    "11": [
+     53,
+     15
+    ],
+    "9": [
+     66,
+     28
+    ],
+    "8": [
+     44,
+     46
+    ]
+   },
+   "tegen": {
+    "S2": [
+     32,
+     18
+    ],
+    "M2": [
+     47,
+     21
+    ],
+    "M1": [
+     57,
+     9
+    ]
+   },
+   "bal": "6",
+   "pijlen": [
+    [
+     "pass",
+     [
+      38,
+      29
+     ],
+     [
+      52,
+      16
+     ]
+    ],
+    [
+     "loop",
+     [
+      66,
+      28
+     ],
+     [
+      58,
+      22
+     ]
+    ],
+    [
+     "pass",
+     [
+      53,
+      16.5
+     ],
+     [
+      57.5,
+      21.5
+     ]
+    ]
+   ],
+   "ringen": [
+    "11",
+    "9"
+   ]
+  },
+  {
+   "tijd": "0:19–0:20",
+   "titel": "Verplaatsen",
+   "codes": "A19 · V10",
+   "tekst": "Tsjechië is naar één kant gelokt. Via de 8 gaat de bal ver naar de lege rechterkant, waar de rechtsback instart.",
+   "vraag": "Waar staan de meeste tegenstanders? Waar is de ruimte?",
+   "eigen": {
+    "6": [
+     40,
+     28
+    ],
+    "10": [
+     46,
+     24
+    ],
+    "11": [
+     54,
+     14
+    ],
+    "9": [
+     58,
+     22
+    ],
+    "8": [
+     50,
+     34
+    ],
+    "2": [
+     48,
+     64
+    ],
+    "7": [
+     68,
+     64
+    ]
+   },
+   "tegen": {
+    "S1": [
+     36,
+     34
+    ],
+    "S2": [
+     36,
+     18
+    ],
+    "M1": [
+     56,
+     10
+    ],
+    "M2": [
+     52,
+     20
+    ],
+    "M3": [
+     56,
+     28
+    ],
+    "M4": [
+     58,
+     40
+    ],
+    "V1": [
+     70,
+     12
+    ],
+    "V2": [
+     72,
+     24
+    ],
+    "V3": [
+     73,
+     36
+    ],
+    "V4": [
+     72,
+     50
+    ]
+   },
+   "bal": "8",
+   "pijlen": [
+    [
+     "pass",
+     [
+      58,
+      23
+     ],
+     [
+      51,
+      33
+     ]
+    ],
+    [
+     "pass",
+     [
+      51,
+      35
+     ],
+     [
+      59,
+      61
+     ]
+    ],
+    [
+     "loop",
+     [
+      48,
+      64
+     ],
+     [
+      59,
+      62
+     ]
+    ]
+   ],
+   "ringen": [
+    "2"
+   ],
+   "ruimte": [
+    [
+     60,
+     58,
+     9
+    ]
+   ]
+  },
+  {
+   "tijd": "0:20–0:21",
+   "titel": "Versnellen",
+   "codes": "A16 · A05 · V12",
+   "tekst": "De druk is uitgespeeld. De rechtsback versnelt met de bal. De rechtsbuiten blijft breed in de lijn van de verdedigers. De linksback van Tsjechië wijkt terug.",
+   "vraag": "Wanneer versnel je, en wie vertraagt juist om te helpen?",
+   "eigen": {
+    "6": [
+     44,
+     30
+    ],
+    "10": [
+     52,
+     26
+    ],
+    "11": [
+     60,
+     16
+    ],
+    "9": [
+     64,
+     28
+    ],
+    "8": [
+     52,
+     40
+    ],
+    "2": [
+     60,
+     61
+    ],
+    "7": [
+     76,
+     65
+    ]
+   },
+   "tegen": {
+    "S1": [
+     40,
+     34
+    ],
+    "S2": [
+     42,
+     20
+    ],
+    "M1": [
+     57,
+     10
+    ],
+    "M2": [
+     56,
+     24
+    ],
+    "M3": [
+     60,
+     34
+    ],
+    "M4": [
+     62,
+     46
+    ],
+    "V1": [
+     72,
+     16
+    ],
+    "V2": [
+     74,
+     28
+    ],
+    "V3": [
+     76,
+     40
+    ],
+    "V4": [
+     80,
+     51
+    ]
+   },
+   "bal": "2",
+   "pijlen": [
+    [
+     "dribbel",
+     [
+      60,
+      61
+     ],
+     [
+      74,
+      57
+     ]
+    ],
+    [
+     "loop",
+     [
+      80,
+      51
+     ],
+     [
+      85,
+      51
+     ]
+    ],
+    [
+     "loop",
+     [
+      66,
+      66
+     ],
+     [
+      76,
+      65
+     ]
+    ]
+   ],
+   "ringen": [
+    "2",
+    "7"
+   ]
+  }
+ ]
+}
