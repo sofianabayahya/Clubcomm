@@ -21,6 +21,7 @@ Laatst bijgewerkt: 3 december 2026 (t/m Besluit 186)
 
 | Nr | Spoor | Onderwerp | Status | Herzien |
 |---|---|---|---|---|
+| NNN | 3 | Gesprekstijden alleen voor wie ze aangaan, en verwijderen alleen door de staf: nieuwe scope `gesprekslot` (een ouder ziet alleen vrije tijden en die van zijn eigen kind, en kiest of geeft alleen een tijd voor zijn eigen kind); alleen de staf maakt, verschuift of verwijdert tijden; wedstrijden/activiteiten, taken en gesprekstijden verwijdert alleen de staf (migratie 037) | ✅ geldt |  |
 | 186 | 3 | Berichten: ontvangers (ook ouders) kunnen weer lezen, antwoorden en archiveren. De bewaker liet bij een bericht van een ander alleen *gelezen* en *antw* toe, terwijl `bericht_bij` ook *gelezenOp* en *archief* schrijft; daardoor werd elke poging geweigerd en meldde de app steeds *Geen verbinding*. Migratie 036: `bericht_bij` mag het (alleen eigen id, alleen dit bericht); een rechtstreekse wijziging blijft beperkt. De app probeert een geweigerde berichtwijziging niet eindeloos opnieuw | ✅ geldt |  |
 | 185 | 3 | Uitleg via ⓘ uit het opleidingsprofiel: in de trainingskaart naast het voetbalprobleem, gereedschap A en B en de leerniveaus, en naast *Leerniveau* in het venster van een plek (daar klapt de uitleg ter plekke open). De tekst komt alleen uit het profiel: geen invoer, geen kopie; zonder tekst geen ⓘ. Niet bij filters en keuzes | ✅ geldt | |
 | 184 | 3 | Wedstrijd verplaatsen of afgelasten, één wedstrijd met drie standen: (1) zelfde dag, andere tijd: afmeldingen en taken blijven, verzamelen schuift mee, binnen 7 dagen *Opslaan en ouders inlichten*; (2) andere dag of *verplaatst, datum volgt*: afmeldingen, taken en vervoer van de oude dag vervallen (bewaard, niet gewist) en de ouders krijgen altijd een bericht; (3) afgelast via Teams en via de teamleider hetzelfde, met bericht. De teamleider kan datum en aftrap zelf aanpassen. Label *Gewijzigd · was …* / *Verplaatst · was …* bij de ouder | ✅ geldt |  |
@@ -721,6 +722,38 @@ Doel: de HJO voert niet elke training in; het werk ligt waar het hoort.
 
 ### Vuistregel voor nieuwe ideeën
 Een idee komt in de app als het (1) helpt bij monitoren, signaleren of oplossen, (2) duidelijk maakt wie het doet, (3) de ouder geen extra werk kost en (4) klein is of als module aan/uit kan. Anders gaat het naar "Later / ideeën".
+
+---
+
+## Besluit NNN — Gesprekstijden alleen voor wie ze aangaan; verwijderen alleen door de staf (Spoor 3, maat L)
+> Voorstel 10 december 2026, gevonden op 3 december bij de voorjaarsgesprekken van DCG. Vult Besluit 69–72 (gesprekken plannen en kiezen) en de rechten van Besluit 119 aan.
+
+**Wat er mis is (lokaal bewezen, `supabase/tests/lokaal/gesprekstijden.sql`, zonder de oplossing 8 echte fouten).** Gesprekstijden (`ontwGesprek`) hadden de scope *team*. Daardoor kon elke ouder van het team via de database:
+- de tijd van een ander kind **zien** (welk kind welke tijd; het scherm toont het niet);
+- de tijd van een ander kind **vrijmaken** of een ander kind **op een vrije tijd zetten**;
+- een tijd **verschuiven**, **zelf maken** of **verwijderen**;
+- én een **wedstrijd** of een **taak van een andere ouder verwijderen** (scope *team* gold ook voor verwijderen).
+
+In de app kan dat allemaal niet; met technische kennis wel.
+
+**Wat.**
+1. **Nieuwe scope `gesprekslot`:**
+   - de **staf** van het team mag alles;
+   - een **ouder** ziet alleen de **vrije tijden** en de tijd van **zijn eigen kind**, en kiest of geeft alleen een tijd voor **zijn eigen kind**;
+   - bij wijzigen geldt dat voor de oude én de nieuwe stand, dus een tijd van een ander kind is niet te pakken.
+2. **Alleen de staf** maakt nieuwe tijden en verschuift datum, tijd of plek (`priv.cc_bewaak`). Een ouder wijzigt alleen *spelerId*.
+3. **Verwijderen** van wedstrijden/activiteiten, taken en gesprekstijden: alleen de staf van het team of een beheerder (regel `rij_weg_staf`).
+   - Ouders verwijderen in de app alleen **vervoer** (eigen rit-aanbod, een plek als chauffeur); dat blijft zoals het was.
+4. **App:** `opslag.js` slaat gesprekstijden op met scope `gesprekslot`. Het scherm verandert niet: ouders zagen al alleen vrije tijden en hun eigen tijd.
+5. **Kiest een andere ouder net dezelfde tijd**, dan weigert de database nu het overschrijven. De ouder krijgt een melding in plaats van stil de tijd van een ander kind te pakken.
+
+**Gegevens en rechten (maat L).**
+- **Welke gegevens:** per gesprekstijd datum, tijd, plek en welk kind. Er komt niets bij.
+- **Wie ziet wat:** de staf van het team alles; een ouder alleen vrije tijden en die van zijn eigen kind; ouders van andere teams niets.
+- **Hoe lang:** zoals nu (de automaat ruimt oude tijden op).
+- **Rechtentest lokaal:** `gesprekstijden.sql` 16 van 16 met migratie 037 (ook: ouder trekt eigen rit-aanbod in = mag). Daarnaast alle bestaande rechtentests en de clubscheiding groen.
+- **Toepassen:** migratie **037** en de app moeten **tegelijk** live. Volgorde: migratie toepassen, dan meteen samenvoegen. In de tussentijd weigert de database het opslaan van een gesprekstijd met de oude scope; dat duurt een paar minuten.
+- Pas na akkoord van de gebruiker.
 
 ---
 

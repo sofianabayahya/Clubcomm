@@ -41,7 +41,8 @@
     ['mails', 'hjo', () => ({})],
     ['trainerLog', 'teamstaf', (r) => ({ team: r.teamId, act: r.actId })],
     ['trainerGesprekken', 'hjo', () => ({})],
-    ['ontwGesprek', 'team', (r) => ({ team: r.teamId, speler: r.spelerId || null })],
+    // Besluit NNN: ouders zien alleen vrije tijden en de tijd van hun eigen kind (migratie 037)
+    ['ontwGesprek', 'gesprekslot', (r) => ({ team: r.teamId, speler: r.spelerId || null })],
     // Besluit 128 en 134: eigen oefenvormen en trainingen van de trainer. Alleen de maker schrijft. Trainingen (niet de weekplannen)
     // en de vormen die in een training staan zijn 'trainerplan': ook een begeleider van zijn bouw leest ze, als de club meekijken
     // aanzet en de trainer een traject heeft (migratie 032 en 034). De rest van de vormenbank blijft 'eigen'.

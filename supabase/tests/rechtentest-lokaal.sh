@@ -48,6 +48,7 @@ rapport "meekijken per werkgebied (Besluit 134, 154)" "$("${PSQL[@]}" -tAF'|' -f
 rapport "timekeeper slaat op met upsert (Besluit 181)" "$("${PSQL[@]}" -tAF'|' -f supabase/tests/lokaal/timekeeper-upsert.sql | grep '|')"
 rapport "wedstrijd naar andere dag (Besluit 184)" "$("${PSQL[@]}" -tAF'|' -f supabase/tests/lokaal/wedstrijd-verplaatsen.sql | grep '|')"
 rapport "berichten lezen, antwoorden, archiveren (Besluit 186)" "$("${PSQL[@]}" -tAF'|' -f supabase/tests/lokaal/bericht-bij.sql | grep '|')"
+rapport "gesprekstijden en verwijderen (Besluit NNN)" "$("${PSQL[@]}" -tAF'|' -f supabase/tests/lokaal/gesprekstijden.sql | grep '|')"
 # Extra controles (bijv. een onderzoek): EXTRA_SQL="pad/naar/bestand.sql" npm run test:veilig
 for x in ${EXTRA_SQL:-}; do rapport "extra: $(basename "$x")" "$("${PSQL[@]}" -tAF'|' -f "$x" | grep '|')"; done
 [ "$fout" -eq 0 ] && echo "Alle automatische beveiligingscontroles goed. Privacy (welke gegevens, wie ziet ze, hoe lang) blijft een handmatige stap: zie docs/kaart.md." || echo "Er zijn afwijkingen: niet samenvoegen."

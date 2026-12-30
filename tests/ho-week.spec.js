@@ -82,6 +82,8 @@ test('TC met werkgebied Bovenbouw: Home · Trainers · Berichten en alleen zijn 
   const fouten = volgFouten(page);
   await club(page); await inloggen(page, 'tc@test.nl');
   await expect(page.locator('nav.nav button[data-tab]')).toHaveText(['Home', 'Trainers', /^Berichten/]);
+  const melding = page.getByRole('dialog', { name: 'Mis niets van het team' });
+  await page.addLocatorHandler(melding, async () => { await melding.getByRole('button', { name: 'Later' }).click(); });
   await page.locator('#app [data-view="hoWeek"]').click();
   await expect(page.locator('#app .lijst .rij')).toHaveCount(1); await expect(page.locator('#app .lijst .rij').first()).toContainText('JO17-1 · Dirk Duin');
   await page.locator('nav.nav button[data-tab="trainers"]').click();
