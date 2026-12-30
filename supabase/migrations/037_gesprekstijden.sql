@@ -2,12 +2,12 @@
 -- Gevonden 03-12-2026 (voorjaarsgesprekken DCG): gesprekstijden (soort ontwGesprek) hadden scope 'team'. Daardoor kon elke ouder
 -- van het team via de database alle tijden lezen (welk kind welke tijd), de tijd van een ander kind vrijmaken of overnemen,
 -- tijden verschuiven, maken en verwijderen. En een ouder kon rijen van het team verwijderen, ook wedstrijden en taken.
--- In de app kon dat niet; met technische kennis wel. Lokaal bewezen: supabase/tests/lokaal/gesprekstijden.sql (zonder 037: 8 fout).
+-- In de app kon dat niet; met technische kennis wel. Lokale test: supabase/tests/lokaal/gesprekstijden.sql.
 -- Wat:
 --   1. Nieuwe scope 'gesprekslot' (priv.cc_mag): staf alles; een ouder ziet alleen vrije tijden en die van zijn eigen kind,
 --      en kiest of geeft alleen een tijd voor zijn eigen kind. Bestaande tijden krijgen deze scope; de app slaat ze zo op.
 --   2. priv.cc_bewaak: een ouder maakt geen nieuwe tijden en wijzigt alleen spelerId (niet datum, tijd, plek of team).
---   3. Regel rij_weg_staf: wedstrijden/activiteiten, taken en gesprekstijden verwijdert alleen de staf (of een beheerder).
+--   3. Regel rij_weg_staf: wedstrijden/activiteiten, taken en gesprekstijden verwijdert alleen de staf (HJO/beheerder telt als staf).
 --      Ouders verwijderen in de app alleen vervoer (eigen aanbod, plek als chauffeur); dat blijft zoals het was.
 -- Pas toepassen na akkoord van de gebruiker (maat L), en tegelijk met de app (opslag.js: scope 'gesprekslot').
 
@@ -46,7 +46,9 @@ begin
     -- Besluit NNN: gesprekstijden. Staf: alles. Ouders van het team: alleen vrije tijden en de tijd van hun eigen kind (lezen),
     -- en alleen een tijd kiezen of vrijgeven voor hun eigen kind (schrijven; bij wijzigen geldt dit voor de oude én de nieuwe rij).
     -- Nieuwe tijden maken, verschuiven en verwijderen: alleen staf (priv.cc_bewaak en de regel rij_weg_staf).
-    when 'gesprekslot' then return p_team = any(staf) or (p_team = any(kidteams) and (p_speler is null or p_speler = any(kids)));
+    -- Voor ouders moeten kolommen en data hetzelfde zeggen: een oude, scheve rij blijft voor hen dicht.
+    when 'gesprekslot' then return p_team = any(staf) or (p_team = any(kidteams) and (p_speler is null or p_speler = any(kids))
+      and p_data->>'teamId' is not distinct from p_team and nullif(p_data->>'spelerId', '') is not distinct from p_speler);
     when 'trainerplan' then return p_persoon = ik or (not p_schrijven and priv.cc_begeleider() and priv.cc_kijktmee() and priv.cc_traject_seizoen(p_persoon));
     -- Besluit 134: clubbank. Lezen: trainers, HO en TC van de club. Schrijven: alleen wie de vorm deelt, en alleen als trainer, HO of TC.
     when 'clubbank' then return exists (select 1 from priv.cc_rollen() r where r->>'rol' in ('trainer','hjo','tc')) and (not p_schrijven or p_persoon = ik);
@@ -78,6 +80,26 @@ begin
   if tg_op = 'UPDATE' and (new.scope <> old.scope or new.club_id <> old.club_id) and not priv.cc_admin() then
     raise exception 'Scope wijzigen mag niet';
   end if;
+  -- Soort en id liggen vast: anders wordt een taak of activiteit via een andere soort toch verwijderbaar, of een tijd een nieuwe tijd
+  if tg_op = 'UPDATE' and (new.soort <> old.soort or new.id <> old.id)
+     and (old.soort in ('acts', 'taken', 'ontwGesprek') or new.soort in ('acts', 'taken', 'ontwGesprek')) then
+    raise exception 'Soort en id wijzigen mag niet' using errcode = '23514';
+  end if;
+  -- Een gesprekstijd: kolommen, data en scope zeggen hetzelfde (zoals opslag.js ze opslaat); geldt ook voor de staf
+  if new.soort = 'ontwGesprek' or new.scope = 'gesprekslot' then
+    if new.soort <> 'ontwGesprek' or new.scope <> 'gesprekslot' or new.team_id is null or new.persoon_id is not null or new.act_id is not null
+       or new.data->>'id' is distinct from new.id or new.data->>'teamId' is distinct from new.team_id
+       or nullif(new.data->>'spelerId', '') is distinct from new.speler_id then
+      raise exception 'Gesprekstijd is niet consistent' using errcode = '23514';
+    end if;
+    -- Een nieuw gekoppeld kind speelt in het team van de tijd (een bestaande koppeling blijft opslaanbaar na een teamwissel)
+    if new.speler_id is not null
+       and not exists (select 1 from public.rij r where r.club_id = new.club_id and r.soort = 'ontwGesprek' and r.id = new.id
+                         and r.speler_id = new.speler_id and r.team_id = new.team_id)
+       and not exists (select 1 from public.rij r where r.club_id = new.club_id and r.soort = 'players' and r.id = new.speler_id and r.team_id = new.team_id) then
+      raise exception 'Dit kind hoort niet bij het team van deze gesprekstijd' using errcode = '23514';
+    end if;
+  end if;
   if new.soort = 'people' then
     if not priv.cc_admin() and
        coalesce((select jsonb_agg(r order by r::text) from jsonb_array_elements(coalesce(new.data->'rollen','[]')) r where r->>'rol' <> 'ouder'), '[]')
@@ -93,7 +115,7 @@ begin
         and not exists (select 1 from public.rij r where r.club_id = new.club_id and r.soort = 'acts' and r.id = new.id) then
     raise exception 'Alleen staf kan activiteiten toevoegen';
   -- Besluit NNN: gesprekstijden maakt en verschuift alleen de staf; een ouder kiest of geeft alleen een tijd (spelerId)
-  elsif new.soort = 'ontwGesprek' and not (new.team_id = any(priv.cc_staf_teams()) or priv.cc_admin()) then
+  elsif new.soort = 'ontwGesprek' and not (new.team_id = any(priv.cc_staf_teams())) then
     if tg_op = 'INSERT' and not exists (select 1 from public.rij r where r.club_id = new.club_id and r.soort = 'ontwGesprek' and r.id = new.id) then
       raise exception 'Alleen staf maakt gesprekstijden';
     end if;
@@ -120,10 +142,11 @@ begin
   return new;
 end $$;
 
--- 3. Verwijderen van wedstrijden/activiteiten, taken en gesprekstijden: alleen staf van het team of een beheerder
+-- 3. Verwijderen van wedstrijden/activiteiten, taken en gesprekstijden: alleen staf van het team
+--    (HJO en beheerder zijn via priv.cc_staf_teams al staf van elk team van de club)
 drop policy if exists rij_weg_staf on public.rij;
 create policy rij_weg_staf on public.rij as restrictive for delete to authenticated
-  using (soort not in ('acts', 'taken', 'ontwGesprek') or team_id = any(priv.cc_staf_teams()) or priv.cc_admin());
+  using (soort not in ('acts', 'taken', 'ontwGesprek') or team_id = any((select priv.cc_staf_teams())::text[]));
 
 -- 1. Bestaande gesprekstijden krijgen de nieuwe scope (de server; de bewaker slaat zichzelf over zonder ingelogde gebruiker)
 update public.rij set scope = 'gesprekslot' where soort = 'ontwGesprek' and scope = 'team';
